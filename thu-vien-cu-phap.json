@@ -1,0 +1,8838 @@
+[
+ {
+  "id": "bai01-001",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“口红断货”是___短语。",
+  "options": [
+   "主谓",
+   "动宾",
+   "偏正",
+   "中补"
+  ],
+  "answer": "主谓",
+  "explain": "“口红” là đối tượng được trần thuật, “断货” nói nó thế nào: quan hệ trần thuật nên là cụm chủ vị.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-002",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“室友小兰”是___短语。",
+  "options": [
+   "同位",
+   "联合",
+   "中补",
+   "主谓"
+  ],
+  "answer": "同位",
+  "explain": "Hai phần khác từ ngữ nhưng cùng chỉ một người, không chèn được “和”, nên là cụm đồng vị.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-003",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“劝她退货”是___短语。",
+  "options": [
+   "兼语",
+   "连谓",
+   "主谓",
+   "同位"
+  ],
+  "answer": "兼语",
+  "explain": "“她” vừa là tân ngữ của “劝” vừa là chủ ngữ của “退货”.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-004",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "汉语的词组成短语，主要的语法手段是___。",
+  "options": [
+   "语序和虚词",
+   "词形变化和重音",
+   "声调和停顿",
+   "词缀和重叠"
+  ],
+  "answer": "语序和虚词",
+  "explain": "Ví dụ đổi trật tự “意义重大/重大意义”, đổi hư từ “猎人和狗/猎人的狗” thì quan hệ ngữ pháp đổi theo.",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-005",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "下列短语中，因结构关系不同而产生多义的是___。",
+  "options": [
+   "“进口香水”",
+   "“新口红”",
+   "“非常香”",
+   "“洗干净”"
+  ],
+  "answer": "“进口香水”",
+  "explain": "“进口香水” có thể là động tân (nhập khẩu cái gì) hoặc chính phụ (loại nước hoa nào).",
+  "source": "Trang 10"
+ },
+ {
+  "id": "bai01-006",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "用扩展法检验，下列单位中属于词而不是短语的是___。",
+  "options": [
+   "白菜",
+   "白猫",
+   "看书",
+   "讲清"
+  ],
+  "answer": "白菜",
+  "explain": "“白猫” chèn được thành “白的猫”; “白菜” không thể thành “白的菜” mà giữ nguyên nghĩa, nên là từ.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-007",
+  "topic": "多义短语",
+  "type": "fill",
+  "question": "“学习文件”可以理解为偏正短语（什么文件），也可以理解为___短语（学什么）。",
+  "answer": [
+   "动宾",
+   "述宾"
+  ],
+  "explain": "Hiểu là “học cái gì” thì “学习” chi phối “文件”: cụm động tân.",
+  "source": "Trang 10"
+ },
+ {
+  "id": "bai01-008",
+  "topic": "短语的结构类型",
+  "type": "fill",
+  "question": "“上街买口红”由两个谓词性词语连用，中间没有停顿，也不用关联词语，它是___短语。",
+  "answer": [
+   "连谓",
+   "连动"
+  ],
+  "explain": "Các vị từ dùng liên tiếp, không ngắt, không từ nối: cụm liên vị (连谓, còn gọi 连动).",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-009",
+  "topic": "短语的分析",
+  "type": "fill",
+  "question": "按功能分类，“卖花的”“所见”这类短语的功能相当于名词，都是___性短语。",
+  "answer": [
+   "名词",
+   "体词"
+  ],
+  "explain": "Chức năng giống danh từ thì xếp vào cụm mang tính danh từ. Cụm chữ “所” và cụm chữ “的” đều thuộc loại này.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-010",
+  "topic": "短语的结构类型",
+  "type": "word_bank",
+  "question": "“晒得很黑”是___短语。",
+  "bank": [
+   "中补",
+   "动宾",
+   "主谓",
+   "联合",
+   "同位"
+  ],
+  "answer": "中补",
+  "explain": "Có “得”, phần sau bổ sung cho “晒”: cụm trung bổ.",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-011",
+  "topic": "多义短语",
+  "type": "word_bank",
+  "question": "“三个客人的意见”有歧义，原因是结构___不同。",
+  "bank": [
+   "层次",
+   "语气",
+   "声调",
+   "停顿"
+  ],
+  "answer": "层次",
+  "explain": "Tách “三个 | 客人的意见” hay “三个客人的 | 意见”: khác tầng cấu trúc, cùng là quan hệ chính phụ.",
+  "source": "Trang 9"
+ },
+ {
+  "id": "bai01-012",
+  "topic": "短语的分析",
+  "type": "word_bank",
+  "question": "层次分析法一般把短语一分为二，所以又叫___。",
+  "bank": [
+   "二分法",
+   "扩展法",
+   "提问法",
+   "朗读法"
+  ],
+  "answer": "二分法",
+  "explain": "Mỗi lần cố gắng tách thành hai thành phần trực tiếp nên gọi là 二分法.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-013",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu có cụm kiêm ngữ (兼语)",
+  "words": [
+   "这条消息",
+   "让",
+   "她",
+   "很高兴"
+  ],
+  "answer": [
+   "这条消息让她很高兴"
+  ],
+  "explain": "“她” là tân ngữ của “让”, đồng thời là chủ ngữ của “很高兴”.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-014",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu có cụm liên vị, bắt đầu bằng “她” (xuống lầu trước, lấy hàng sau)",
+  "words": [
+   "下楼",
+   "她",
+   "快递",
+   "取"
+  ],
+  "answer": [
+   "她下楼取快递"
+  ],
+  "explain": "Hai động từ nối tiếp theo thứ tự thời gian: 下楼 → 取快递.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-015",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu bắt đầu bằng cụm đồng vị “我们……”",
+  "words": [
+   "来自",
+   "几位",
+   "我们",
+   "河内",
+   "新生",
+   "都"
+  ],
+  "answer": [
+   "我们几位新生都来自河内"
+  ],
+  "explain": "“我们” và “几位新生” cùng chỉ một nhóm người nên là đồng vị.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-016",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“那支口红被弟弟弄断了。”这句话的主语是___主语。",
+  "options": [
+   "受事",
+   "施事",
+   "中性",
+   "谓词性"
+  ],
+  "answer": "受事",
+  "explain": "“那支口红” chịu tác động của “弄断” nên là chủ ngữ thụ thể (受事).",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-017",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“她笑得直不起腰。”中的“直不起腰”是___补语。",
+  "options": [
+   "情态",
+   "结果",
+   "趋向",
+   "数量"
+  ],
+  "answer": "情态",
+  "explain": "Sau “得”, miêu tả trạng thái do “笑” gây ra: bổ ngữ tình thái.",
+  "source": "Trang 29"
+ },
+ {
+  "id": "bai01-018",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“妹妹摔碎了粉饼。”中，补语“碎”在语义上指向___。",
+  "options": [
+   "宾语“粉饼”",
+   "主语“妹妹”",
+   "动词“摔”",
+   "助词“了”"
+  ],
+  "answer": "宾语“粉饼”",
+  "explain": "Cái bị vỡ là hộp phấn: 妹妹摔粉饼，粉饼碎了.",
+  "source": "Trang 29"
+ },
+ {
+  "id": "bai01-019",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "可能补语“洗得干净”的否定式是___。",
+  "options": [
+   "洗不干净",
+   "洗得不干净",
+   "没洗干净",
+   "不洗干净"
+  ],
+  "answer": "洗不干净",
+  "explain": "Bổ ngữ khả năng phủ định bằng “不” thay chỗ “得”. “洗得不干净” là phủ định của bổ ngữ tình thái.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-020",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "下列句子中，带谓词性宾语的是___。",
+  "options": [
+   "她打算换一家店。",
+   "她开了一家店。",
+   "她路过一家店。",
+   "她找到了一家店。"
+  ],
+  "answer": "她打算换一家店。",
+  "explain": "“换一家店” là cụm động từ làm tân ngữ của “打算”; ba câu kia có tân ngữ danh từ.",
+  "source": "Trang 20"
+ },
+ {
+  "id": "bai01-021",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“我们聊了两个小时。”中的“两个小时”是___。",
+  "options": [
+   "补语",
+   "宾语",
+   "状语",
+   "定语"
+  ],
+  "answer": "补语",
+  "explain": "Chỉ khoảng thời gian động tác kéo dài, không nói “把两个小时聊了” theo ý gốc được, nên là bổ ngữ.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-022",
+  "topic": "状语",
+  "type": "fill",
+  "question": "她认真___核对了每一张订单。（trợ từ đánh dấu trạng ngữ）",
+  "answer": [
+   "地"
+  ],
+  "explain": "“地” là dấu hiệu của trạng ngữ, đứng trước trung tâm ngữ “核对”.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-023",
+  "topic": "补语",
+  "type": "fill",
+  "question": "眼妆花___像只小熊猫。（trợ từ đánh dấu bổ ngữ）",
+  "answer": [
+   "得"
+  ],
+  "explain": "“得” là dấu hiệu của bổ ngữ; phần sau miêu tả lớp trang điểm lem đến mức nào.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-024",
+  "topic": "补语",
+  "type": "fill",
+  "question": "听到敲门声，她从沙发上站___，跑去开门。（đứng dậy）",
+  "answer": [
+   "起来",
+   "起身",
+   "了起来",
+   "起身来"
+  ],
+  "explain": "“起来” là bổ ngữ xu hướng, chỉ hướng di chuyển từ dưới lên.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-025",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "这款面霜好用___了，我一个月就用完了一瓶。",
+  "bank": [
+   "极",
+   "很",
+   "非常",
+   "得"
+  ],
+  "answer": "极",
+  "explain": "“极” làm bổ ngữ mức độ, phải có “了” phía sau. “很” làm bổ ngữ mức độ thì cần “得”: 好用得很.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-026",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "这本小说我看了三___，每次都哭。",
+  "bank": [
+   "遍",
+   "本",
+   "支",
+   "瓶"
+  ],
+  "answer": "遍",
+  "explain": "“三遍” dùng động lượng từ, chỉ số lần nên là bổ ngữ số lượng.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-027",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "她出生___一个小渔村。",
+  "bank": [
+   "在",
+   "把",
+   "被",
+   "得"
+  ],
+  "answer": "在",
+  "explain": "Cụm giới từ “在一个小渔村” làm bổ ngữ chỉ nơi chốn.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-028",
+  "topic": "定语",
+  "type": "order",
+  "question": "Sắp xếp thành cụm danh từ theo thứ tự nhiều định ngữ thông thường trong tài liệu",
+  "words": [
+   "羊毛",
+   "刚织好的",
+   "围巾",
+   "两条",
+   "奶奶的",
+   "漂亮的"
+  ],
+  "answer": [
+   "奶奶的两条刚织好的漂亮的羊毛围巾"
+  ],
+  "explain": "Thứ tự: sở hữu → số lượng → động từ → tính từ → chất liệu → danh từ trung tâm.",
+  "source": "Trang 25"
+ },
+ {
+  "id": "bai01-029",
+  "topic": "状语",
+  "type": "order",
+  "question": "Sắp xếp thành câu bắt đầu bằng “他们”, theo thứ tự nhiều trạng ngữ thông thường trong tài liệu",
+  "words": [
+   "耐心地",
+   "都",
+   "沟通",
+   "在咖啡馆",
+   "他们",
+   "跟客户",
+   "昨晚"
+  ],
+  "answer": [
+   "他们昨晚在咖啡馆都耐心地跟客户沟通"
+  ],
+  "explain": "Thứ tự: thời gian → nơi chốn → phạm vi → tình thái → đối tượng → trung tâm ngữ.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-030",
+  "topic": "补语",
+  "type": "order",
+  "question": "Sắp xếp thành câu bắt đầu bằng “妈妈”, “桌子” làm tân ngữ",
+  "words": [
+   "桌子",
+   "干净了",
+   "妈妈",
+   "擦"
+  ],
+  "answer": [
+   "妈妈擦干净了桌子"
+  ],
+  "explain": "Bổ ngữ kết quả “干净” đứng sát động từ, trước tân ngữ: động + bổ + tân.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-031",
+  "topic": "“把”字句",
+  "type": "mcq",
+  "question": "下列句子中，正确的是___。",
+  "options": [
+   "别把这个消息告诉他。",
+   "我把这个消息没告诉他。",
+   "我把这个消息知道了。",
+   "我把这个消息能告诉他。"
+  ],
+  "answer": "别把这个消息告诉他。",
+  "explain": "Từ phủ định và động từ năng nguyện phải đứng trước “把”; “知道” không có tính xử trí nên không dùng với “把”.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-032",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“这款香水，留香时间很长。”是___。",
+  "options": [
+   "主谓谓语句",
+   "名词谓语句",
+   "双宾句",
+   "存现句"
+  ],
+  "answer": "主谓谓语句",
+  "explain": "Vị ngữ “留香时间很长” là cụm chủ vị; đại chủ ngữ và tiểu chủ ngữ có quan hệ sở hữu theo nghĩa rộng.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-033",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“桌上摆着一束桂花。”是___。",
+  "options": [
+   "存现句",
+   "连谓句",
+   "双宾句",
+   "兼语句"
+  ],
+  "answer": "存现句",
+  "explain": "Nơi chốn + động từ + “着” + vật tồn tại: câu tồn hiện.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-034",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“她问了店员两个问题。”是___。",
+  "options": [
+   "双宾句",
+   "兼语句",
+   "连谓句",
+   "存现句"
+  ],
+  "answer": "双宾句",
+  "explain": "“店员” là tân ngữ gần (chỉ người), “两个问题” là tân ngữ xa (chỉ vật).",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-035",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“你到底买不买？”是___。",
+  "options": [
+   "正反问",
+   "是非问",
+   "特指问",
+   "选择问"
+  ],
+  "answer": "正反问",
+  "explain": "Dạng “V不V” đặt khẳng định và phủ định cạnh nhau: câu hỏi chính phản.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-036",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“真甜啊，这杯奶茶！”是___。",
+  "options": [
+   "倒装句",
+   "省略句",
+   "紧缩句",
+   "存现句"
+  ],
+  "answer": "倒装句",
+  "explain": "Vị ngữ đưa lên trước chủ ngữ; khôi phục được thành “这杯奶茶真甜啊！”.",
+  "source": "Trang 54"
+ },
+ {
+  "id": "bai01-037",
+  "topic": "“把”字句",
+  "type": "fill",
+  "question": "请___湿毛巾挂到阳台上。",
+  "answer": [
+   "把",
+   "将"
+  ],
+  "explain": "Động từ có bổ ngữ nơi chốn “到阳台上”, đối tượng xử trí do “把/将” dẫn ra.",
+  "source": "Trang 47"
+ },
+ {
+  "id": "bai01-038",
+  "topic": "“被”字句",
+  "type": "fill",
+  "question": "我的雨伞___大风吹坏了。（giới từ bị động）",
+  "answer": [
+   "被",
+   "给",
+   "叫",
+   "让"
+  ],
+  "explain": "“被” dẫn ra tác nhân “大风”; tài liệu nêu “给、叫、让” cũng dùng được như vậy.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-039",
+  "topic": "句类和变式句",
+  "type": "fill",
+  "question": "明天你坐地铁去，___骑车去？（hay là）",
+  "answer": [
+   "还是"
+  ],
+  "explain": "Câu hỏi lựa chọn nối các vế bằng “是、还是”.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-040",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "老师___我们每天写一段日记。",
+  "bank": [
+   "鼓励",
+   "给以",
+   "进行",
+   "属于"
+  ],
+  "answer": "鼓励",
+  "explain": "“鼓励” có nghĩa sai khiến, tạo câu kiêm ngữ: 老师鼓励我们，我们写日记.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-041",
+  "topic": "“被”字句",
+  "type": "word_bank",
+  "question": "这次他___被困难吓倒。",
+  "bank": [
+   "没有",
+   "把",
+   "得",
+   "地"
+  ],
+  "answer": "没有",
+  "explain": "Từ phủ định phải đặt trước “被”.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-042",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "墙上挂___一幅旧地图。",
+  "bank": [
+   "着",
+   "得",
+   "地",
+   "的"
+  ],
+  "answer": "着",
+  "explain": "Động từ trong câu tồn tại thường mang trợ từ “着”.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-043",
+  "topic": "“把”字句",
+  "type": "order",
+  "question": "Sắp xếp thành câu chữ “把” đúng",
+  "words": [
+   "班长",
+   "把",
+   "交给",
+   "请",
+   "这封信"
+  ],
+  "answer": [
+   "请把这封信交给班长"
+  ],
+  "explain": "“把” + đối tượng xác định + động từ + thành phần khác.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-044",
+  "topic": "“被”字句",
+  "type": "order",
+  "question": "Sắp xếp thành câu chữ “被” đúng (con mèo tha mất con cá)",
+  "words": [
+   "走了",
+   "被",
+   "小鱼",
+   "叼",
+   "邻居家的猫"
+  ],
+  "answer": [
+   "小鱼被邻居家的猫叼走了"
+  ],
+  "explain": "Thụ thể + 被 + tác nhân + động từ + bổ ngữ.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-045",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu hai tân ngữ, bắt đầu bằng “姐姐”",
+  "words": [
+   "毛笔",
+   "我",
+   "姐姐",
+   "一套",
+   "送了"
+  ],
+  "answer": [
+   "姐姐送了我一套毛笔"
+  ],
+  "explain": "Tân ngữ gần chỉ người đứng sát động từ, tân ngữ xa chỉ vật đứng sau.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-046",
+  "topic": "成分残缺",
+  "type": "mcq",
+  "question": "“通过这次实习，使我学会了记账。”的语病是___。",
+  "options": [
+   "主语残缺",
+   "宾语残缺",
+   "状语多余",
+   "定语多余"
+  ],
+  "answer": "主语残缺",
+  "explain": "Lạm dụng giới từ làm mất chủ ngữ. Bỏ “通过” hoặc bỏ “使” là được.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "bai01-047",
+  "topic": "搭配不当",
+  "type": "mcq",
+  "question": "“小店的销量正在不断发展。”的语病是___。",
+  "options": [
+   "主语和谓语搭配不当",
+   "主语残缺",
+   "宾语残缺",
+   "定语多余"
+  ],
+  "answer": "主语和谓语搭配不当",
+  "explain": "“销量” là số lượng, đi với “提高/增加”, không đi với “发展”.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "bai01-048",
+  "topic": "搭配不当",
+  "type": "mcq",
+  "question": "“这种苹果含维生素丰富。”的语病是___。",
+  "options": [
+   "动语和宾语搭配不当",
+   "主语残缺",
+   "状语多余",
+   "补语多余"
+  ],
+  "answer": "动语和宾语搭配不当",
+  "explain": "“含” cần tân ngữ danh từ: 含丰富的维生素.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-049",
+  "topic": "成分残缺",
+  "type": "mcq",
+  "question": "“我们要养成节约用水。”的语病是___。",
+  "options": [
+   "宾语残缺",
+   "主语残缺",
+   "定语多余",
+   "状语多余"
+  ],
+  "answer": "宾语残缺",
+  "explain": "Thiếu trung tâm tân ngữ, cần thêm “的习惯”.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-050",
+  "topic": "成分多余",
+  "type": "mcq",
+  "question": "“勤俭是优秀的美德。”的语病是___。",
+  "options": [
+   "定语多余",
+   "主语残缺",
+   "宾语残缺",
+   "补语多余"
+  ],
+  "answer": "定语多余",
+  "explain": "“美德” đã có nghĩa tốt đẹp, “优秀” lặp nghĩa nên bỏ.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "bai01-051",
+  "topic": "搭配不当",
+  "type": "mcq",
+  "question": "下列句子中，没有语病的是___。",
+  "options": [
+   "我们承担了宣传任务。",
+   "我们挑起了宣传任务。",
+   "我们正在进行宣传任务。",
+   "由于我们的努力，使任务完成了。"
+  ],
+  "answer": "我们承担了宣传任务。",
+  "explain": "“任务” đi với “承担/完成”; “挑起” đi với “担子”; “进行” cần tân ngữ vị từ; câu cuối thiếu chủ ngữ.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-052",
+  "topic": "成分残缺",
+  "type": "fill",
+  "question": "“由于天气的好转，为采茶提供了条件。”这句话缺主语，应删去介词“___”。",
+  "answer": [
+   "由于"
+  ],
+  "explain": "Bỏ “由于” thì “天气的好转” trở thành chủ ngữ.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "bai01-053",
+  "topic": "成分多余",
+  "type": "fill",
+  "question": "“李明在大家的帮助下，他通过了考试。”这句话主语重复，应删去代词“___”。",
+  "answer": [
+   "他"
+  ],
+  "explain": "“李明” và “他” cùng là chủ ngữ nên thừa “他”.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-054",
+  "topic": "成分残缺",
+  "type": "fill",
+  "question": "“这位老师被授予优秀教师。”这句话缺宾语中心，应在句末加上“的___”。（danh hiệu）",
+  "answer": [
+   "称号",
+   "荣誉称号"
+  ],
+  "explain": "Thứ được trao là danh hiệu, không phải con người: 授予……的称号.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-055",
+  "topic": "搭配不当",
+  "type": "word_bank",
+  "question": "老师沉思了___，才开口回答。",
+  "bank": [
+   "片刻",
+   "少许",
+   "许多",
+   "几个"
+  ],
+  "answer": "片刻",
+  "explain": "“沉思” đo bằng thời gian nên bổ ngữ là “片刻”; “少许” chỉ số lượng ít.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-056",
+  "topic": "搭配不当",
+  "type": "word_bank",
+  "question": "会上，大家对这个方案进行了认真的___。",
+  "bank": [
+   "讨论",
+   "任务",
+   "计划书",
+   "教室"
+  ],
+  "answer": "讨论",
+  "explain": "“进行” là động từ hình thức, cần tân ngữ mang tính vị từ như “讨论”.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-057",
+  "topic": "搭配不当",
+  "type": "word_bank",
+  "question": "这个长期有争议的问题终于得到了___。",
+  "bank": [
+   "解决",
+   "提高",
+   "扩大",
+   "组成"
+  ],
+  "answer": "解决",
+  "explain": "“问题” đi với “得到解决”.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "bai01-058",
+  "topic": "成分残缺",
+  "type": "order",
+  "question": "Sắp xếp thành câu bắt đầu bằng “她”, “好习惯” làm trung tâm tân ngữ",
+  "words": [
+   "的",
+   "养成了",
+   "好习惯",
+   "她",
+   "早睡早起"
+  ],
+  "answer": [
+   "她养成了早睡早起的好习惯"
+  ],
+  "explain": "Có đủ trung tâm tân ngữ “好习惯” nên không bị thiếu tân ngữ.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-059",
+  "topic": "成分残缺",
+  "type": "order",
+  "question": "Sắp xếp thành câu không thiếu chủ ngữ",
+  "words": [
+   "使",
+   "写作水平",
+   "这次培训",
+   "提高了",
+   "大家"
+  ],
+  "answer": [
+   "这次培训使大家提高了写作水平",
+   "这次培训使大家写作水平提高了"
+  ],
+  "explain": "“这次培训” trực tiếp làm chủ ngữ, không thêm “通过” ở đầu.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "bai01-060",
+  "topic": "搭配不当",
+  "type": "order",
+  "question": "Sắp xếp thành câu động từ và tân ngữ kết hợp đúng",
+  "words": [
+   "丰富的",
+   "含有",
+   "蛋白质",
+   "这种豆子"
+  ],
+  "answer": [
+   "这种豆子含有丰富的蛋白质"
+  ],
+  "explain": "“含有” đi với tân ngữ danh từ “丰富的蛋白质”, không nói “含有蛋白质丰富”.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-061",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "___下雨，运动会也照常举行。",
+  "options": [
+   "即使",
+   "因为",
+   "只有",
+   "既然"
+  ],
+  "answer": "即使",
+  "explain": "“即使……也……”: giả thiết trái chiều, kết quả không đổi dù giả thiết xảy ra.",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-062",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "与其在家刷手机，___出去走走。",
+  "options": [
+   "不如",
+   "就是",
+   "而且",
+   "所以"
+  ],
+  "answer": "不如",
+  "explain": "“与其A，不如B”: câu lựa chọn, bỏ A lấy B.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-063",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "你把地址写清楚，___快递员送错。",
+  "options": [
+   "以免",
+   "以便",
+   "为的是",
+   "好让"
+  ],
+  "answer": "以免",
+  "explain": "“以免” chỉ mục đích tránh điều không mong muốn; ba từ kia dùng cho điều muốn đạt được.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-064",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“既然你已经答应了，就要做到。”是___关系的复句。",
+  "options": [
+   "因果",
+   "转折",
+   "目的",
+   "并列"
+  ],
+  "answer": "因果",
+  "explain": "“既然……就……” là quan hệ nhân quả suy luận.",
+  "source": "Trang 93"
+ },
+ {
+  "id": "bai01-065",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“虽然这本小说很长，但是她两天就看完了。”是___关系的复句。",
+  "options": [
+   "转折",
+   "因果",
+   "目的",
+   "条件"
+  ],
+  "answer": "转折",
+  "explain": "“虽然……但是……” là chuyển ngoặt mạnh (重转).",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-066",
+  "topic": "紧缩句",
+  "type": "mcq",
+  "question": "“我一躺下就睡着。”是___。",
+  "options": [
+   "紧缩句",
+   "连谓句",
+   "兼语句",
+   "双宾句"
+  ],
+  "answer": "紧缩句",
+  "explain": "Có cặp từ nối “一……就”, không ngắt giọng giữa hai vế: câu rút gọn từ câu phức.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-067",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "___明天有台风，我们就不出海了。（nếu）",
+  "answer": [
+   "如果",
+   "假如",
+   "假使",
+   "假若",
+   "假设",
+   "倘若",
+   "倘使",
+   "若是",
+   "若",
+   "如若",
+   "要是",
+   "若要是",
+   "万一",
+   "如"
+  ],
+  "explain": "Vế trước nêu giả thiết, đi với “就” ở vế sau.",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-068",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "只有亲自尝一口，你___知道它有多酸。（mới）",
+  "answer": [
+   "才"
+  ],
+  "explain": "“只有……才……” nêu điều kiện cần.",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-069",
+  "topic": "联合复句",
+  "type": "fill",
+  "question": "要么坐船去，___坐飞机去，没有第三种办法。（cùng dạng với vế trước）",
+  "answer": [
+   "要么"
+  ],
+  "explain": "“要么A，要么B”: chọn một trong hai, từ nối phải dùng thành cặp.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-070",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "___谁来敲门，奶奶都会先问一声。",
+  "bank": [
+   "不管",
+   "既然",
+   "虽然",
+   "因为",
+   "如果"
+  ],
+  "answer": "不管",
+  "explain": "“不管……都……”: câu điều kiện không giới hạn.",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-071",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "他宁可自己熬夜，___决不把工作推给别人。",
+  "bank": [
+   "也",
+   "才",
+   "又",
+   "所以"
+  ],
+  "answer": "也",
+  "explain": "“宁可A，也决不B”: lấy A bỏ B, từ nối dùng thành cặp.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-072",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "她一边听广播，___包饺子。",
+  "bank": [
+   "一边",
+   "一旦",
+   "一向",
+   "一共"
+  ],
+  "answer": "一边",
+  "explain": "“一边……一边……” là quan hệ song song.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-073",
+  "topic": "偏正复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu nhân quả (tắc đường nên đến muộn)",
+  "words": [
+   "所以",
+   "她",
+   "路上堵车",
+   "因为",
+   "迟到了"
+  ],
+  "answer": [
+   "因为路上堵车，所以她迟到了",
+   "她因为路上堵车，所以迟到了"
+  ],
+  "explain": "“因为” nêu nguyên nhân, “所以” nêu kết quả.",
+  "source": "Trang 92"
+ },
+ {
+  "id": "bai01-074",
+  "topic": "联合复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu lựa chọn bắt đầu bằng “他”",
+  "words": [
+   "就是",
+   "在操场",
+   "他",
+   "在图书馆",
+   "不是"
+  ],
+  "answer": [
+   "他不是在图书馆，就是在操场",
+   "他不是在操场，就是在图书馆"
+  ],
+  "explain": "“不是A，就是B”: một trong hai, hai nơi đổi chỗ được.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-075",
+  "topic": "紧缩句",
+  "type": "order",
+  "question": "Sắp xếp thành câu rút gọn (trời sáng trước, cô ấy ra khỏi nhà sau)",
+  "words": [
+   "就",
+   "亮",
+   "她",
+   "一",
+   "天",
+   "出门"
+  ],
+  "answer": [
+   "天一亮她就出门",
+   "她天一亮就出门"
+  ],
+  "explain": "“一……就……” nối hai việc xảy ra liền nhau.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-076",
+  "topic": "语素、词和短语",
+  "type": "tf",
+  "question": "短语是大于词、本身还不成句的语法单位。",
+  "answer": "对",
+  "explain": "Cụm từ lớn hơn từ, thêm ngữ điệu mới có thể thành câu.",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-077",
+  "topic": "语素、词和短语",
+  "type": "tf",
+  "question": "汉语的词组成短语主要靠词形变化。",
+  "answer": "错",
+  "explain": "Chủ yếu nhờ trật tự từ (语序) và hư từ (虚词).",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-078",
+  "topic": "语素、词和短语",
+  "type": "tf",
+  "question": "“白菜”能扩展成“白的菜”而意思不变，所以是短语。",
+  "answer": "错",
+  "explain": "Mở rộng ra thì nghĩa thay đổi, nên “白菜” là từ.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-079",
+  "topic": "语素、词和短语",
+  "type": "tf",
+  "question": "“洗澡”合起来算一个词，扩展以后算两个词。",
+  "answer": "对",
+  "explain": "Đây là từ ly hợp (离合词), không nên dùng phép mở rộng để xét.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-080",
+  "topic": "语素、词和短语",
+  "type": "tf",
+  "question": "能说“美什么丽”，说明“美丽”是短语。",
+  "answer": "错",
+  "explain": "Chèn “什么” để phủ định/không đồng ý, không phải phép mở rộng.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-081",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "“桌子上”和“桌子上面”都是方位短语。",
+  "answer": "错",
+  "explain": "“桌子上面” chèn được “的” nên là cụm định trung; chỉ “桌子上” là cụm phương vị.",
+  "source": "Trang 6"
+ },
+ {
+  "id": "bai01-082",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "同位短语的前后两项所指的是同一个人或事物。",
+  "answer": "对",
+  "explain": "Khác từ ngữ nhưng cùng chỉ một đối tượng.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-083",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "同位短语中间可以插入虚词“和”。",
+  "answer": "错",
+  "explain": "Cụm liên hợp mới chèn được; cụm đồng vị thì không.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-084",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "主谓短语按功能分类都是谓词性短语。",
+  "answer": "错",
+  "explain": "Nếu trung tâm vị ngữ là danh từ (鲁迅绍兴人) thì là cụm danh từ tính.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-085",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "“所”字短语都是名词性短语。",
+  "answer": "对",
+  "explain": "“所” + động từ chỉ đối tượng mà động từ chi phối.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-086",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "“孩子们的到来”以动词“到来”为中心语，所以是动词性短语。",
+  "answer": "错",
+  "explain": "Đây là cụm định trung đặc biệt, mang tính danh từ.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-087",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "连谓短语的各项之间没有语音停顿，也不用关联词语。",
+  "answer": "对",
+  "explain": "Có ngắt hoặc có từ nối thì không còn là cụm liên vị.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-088",
+  "topic": "多义短语",
+  "type": "tf",
+  "question": "只用层次分析法，不能分化“鱼不吃了”这类多义短语。",
+  "answer": "对",
+  "explain": "Hai nghĩa có cùng tầng và cùng quan hệ, phải dùng phân tích ngữ nghĩa.",
+  "source": "Trang 11"
+ },
+ {
+  "id": "bai01-089",
+  "topic": "短语的分析",
+  "type": "tf",
+  "question": "层次分析法对任何短语都只能一分为二。",
+  "answer": "错",
+  "explain": "Cụm kiêm ngữ, liên vị và liên hợp nhiều hạng mục phải cắt nhiều phần.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-090",
+  "topic": "短语的分析",
+  "type": "tf",
+  "question": "层次分析时，结构助词“的”“地”“得”算作句法成分。",
+  "answer": "错",
+  "explain": "Chúng chỉ là dấu hiệu/chất kết dính (trừ “的” trong cụm chữ “的”).",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-091",
+  "topic": "主语",
+  "type": "tf",
+  "question": "动词性词语也可以充当主语。",
+  "answer": "对",
+  "explain": "Gọi là chủ ngữ vị từ tính, ví dụ “浪费可耻”.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-092",
+  "topic": "主语",
+  "type": "tf",
+  "question": "主语和话题是同一个概念。",
+  "answer": "错",
+  "explain": "Chủ ngữ là khái niệm cú pháp, chủ đề là khái niệm ngữ dụng.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-093",
+  "topic": "主语",
+  "type": "tf",
+  "question": "主语一定是动作的发出者。",
+  "answer": "错",
+  "explain": "Còn có chủ ngữ thụ thể và trung tính.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-094",
+  "topic": "宾语",
+  "type": "tf",
+  "question": "宾语都是动作的承受者。",
+  "answer": "错",
+  "explain": "Còn có tân ngữ thi thể (来了客人) và trung tính (回南方).",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-095",
+  "topic": "宾语",
+  "type": "tf",
+  "question": "“来了一位客人”中的“一位客人”是施事宾语。",
+  "answer": "对",
+  "explain": "“客人” là người thực hiện “来”.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-096",
+  "topic": "宾语",
+  "type": "tf",
+  "question": "有宾语就必有动语，动语和宾语共现共存。",
+  "answer": "对",
+  "explain": "Hai thành phần đi đôi với nhau.",
+  "source": "Trang 20"
+ },
+ {
+  "id": "bai01-097",
+  "topic": "定语",
+  "type": "tf",
+  "question": "定语在语义上都指向后面的中心语。",
+  "answer": "错",
+  "explain": "Một số chỉ ngược về trước: 他熬过了一个苦闷的夜晚 (他苦闷).",
+  "source": "Trang 23"
+ },
+ {
+  "id": "bai01-098",
+  "topic": "定语",
+  "type": "tf",
+  "question": "“英雄的母亲”和“英雄母亲”意思不同。",
+  "answer": "对",
+  "explain": "Có “的” chỉ sở hữu; không “的” chỉ tính chất.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-099",
+  "topic": "状语",
+  "type": "tf",
+  "question": "“关于”组成的介词短语作状语时只能放在句首。",
+  "answer": "对",
+  "explain": "Đúng, không đặt giữa chủ ngữ và vị ngữ.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-100",
+  "topic": "状语",
+  "type": "tf",
+  "question": "状语后面都必须加“地”。",
+  "answer": "错",
+  "explain": "Phó từ đơn âm, danh từ thời gian, cụm giới từ… không thêm “地”.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-101",
+  "topic": "补语",
+  "type": "tf",
+  "question": "结果补语前面必须用助词“得”。",
+  "answer": "错",
+  "explain": "Bổ ngữ kết quả không dùng “得”: 写错, 打破.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-102",
+  "topic": "补语",
+  "type": "tf",
+  "question": "“我等了三个小时”中的“三个小时”是宾语。",
+  "answer": "错",
+  "explain": "Chỉ thời lượng, không đưa lên trước bằng “把” được, nên là bổ ngữ.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-103",
+  "topic": "补语",
+  "type": "tf",
+  "question": "“心情显得很沉重”里有“得”，所以“很沉重”是补语。",
+  "answer": "错",
+  "explain": "“得” ở đây là ngữ tố trong từ “显得”; phần sau là tân ngữ.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-104",
+  "topic": "补语",
+  "type": "tf",
+  "question": "程度补语没有否定形式。",
+  "answer": "对",
+  "explain": "Ví dụ “好极了” không có dạng phủ định tương ứng.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-105",
+  "topic": "补语",
+  "type": "tf",
+  "question": "“这个字写得好”中的“好”可能是情态补语，也可能是可能补语。",
+  "answer": "对",
+  "explain": "Phân biệt bằng cách thêm “很”: thêm được là bổ ngữ tình thái.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-106",
+  "topic": "中心语和独立语",
+  "type": "tf",
+  "question": "独立语不与句内其他成分发生结构关系。",
+  "answer": "对",
+  "explain": "Nó nằm trong câu nhưng không có thành phần đi đôi.",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-107",
+  "topic": "中心语和独立语",
+  "type": "tf",
+  "question": "与宾语配对的成分是谓语。",
+  "answer": "错",
+  "explain": "Đi đôi với tân ngữ là 动语 (述语).",
+  "source": "Trang 36"
+ },
+ {
+  "id": "bai01-108",
+  "topic": "中心语和独立语",
+  "type": "tf",
+  "question": "中心语只能由名词性词语充当。",
+  "answer": "错",
+  "explain": "Trung tâm của trạng ngữ, bổ ngữ thường là vị từ; trung tâm định ngữ cũng có thể là vị từ.",
+  "source": "Trang 33"
+ },
+ {
+  "id": "bai01-109",
+  "topic": "句型",
+  "type": "tf",
+  "question": "“下雨了。”省略了主语，所以是省略句。",
+  "answer": "错",
+  "explain": "Đây là câu phi chủ vị, không cần và không thể bổ sung chủ ngữ.",
+  "source": "Trang 45"
+ },
+ {
+  "id": "bai01-110",
+  "topic": "句型",
+  "type": "tf",
+  "question": "名词谓语句一般只有肯定形式。",
+  "answer": "对",
+  "explain": "Muốn phủ định phải thêm động từ: 今天不是星期六.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-111",
+  "topic": "句型",
+  "type": "tf",
+  "question": "句型和句类都是根据语气分出来的。",
+  "answer": "错",
+  "explain": "句型 dựa vào cấu trúc, 句类 dựa vào ngữ khí.",
+  "source": "Trang 43"
+ },
+ {
+  "id": "bai01-112",
+  "topic": "“把”字句",
+  "type": "tf",
+  "question": "能愿动词和否定词应该放在“把”字短语和动词之间。",
+  "answer": "错",
+  "explain": "Phải đặt trước “把”.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-113",
+  "topic": "“把”字句",
+  "type": "tf",
+  "question": "“把”的宾语一般是有定的、已知的人或事物。",
+  "answer": "对",
+  "explain": "Nên hay có “这、那” đi trước.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-114",
+  "topic": "“把”字句",
+  "type": "tf",
+  "question": "“把”字句里的“把”都表示处置。",
+  "answer": "错",
+  "explain": "Có câu mang nghĩa khiến, làm cho: 怎么把奶奶病了.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-115",
+  "topic": "“被”字句",
+  "type": "tf",
+  "question": "“被”字句只能表示不如意的事情。",
+  "answer": "错",
+  "explain": "Đa số không như ý, nhưng cũng có như ý (被表扬) và trung tính.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-116",
+  "topic": "“被”字句",
+  "type": "tf",
+  "question": "“信寄出去了”是被动句，但不是“被”字句。",
+  "answer": "对",
+  "explain": "Chủ ngữ là thụ thể nhưng không có “被”.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-117",
+  "topic": "其他句式",
+  "type": "tf",
+  "question": "兼语句的兼语既是前一动词的宾语，又是后一谓语的主语。",
+  "answer": "对",
+  "explain": "Đây là đặc điểm định nghĩa của kiêm ngữ.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-118",
+  "topic": "其他句式",
+  "type": "tf",
+  "question": "“我知道他来”是兼语句。",
+  "answer": "错",
+  "explain": "“他来” là cụm chủ vị làm tân ngữ; chèn được ngắt giọng/trạng ngữ sau “知道”.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-119",
+  "topic": "其他句式",
+  "type": "tf",
+  "question": "连谓句中的几个谓词一般按时间先后排列。",
+  "answer": "对",
+  "explain": "Hành động xảy ra trước đứng trước.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-120",
+  "topic": "其他句式",
+  "type": "tf",
+  "question": "双宾句中离动词近的宾语一般指事物。",
+  "answer": "错",
+  "explain": "Tân ngữ gần thường chỉ người, tân ngữ xa chỉ vật.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-121",
+  "topic": "其他句式",
+  "type": "tf",
+  "question": "“主席团坐在台上”是存现句。",
+  "answer": "错",
+  "explain": "Câu tồn hiện phải có nơi chốn đứng đầu: 台上坐着主席团.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-122",
+  "topic": "句类和变式句",
+  "type": "tf",
+  "question": "特指问句末可以用语气词“吗”。",
+  "answer": "错",
+  "explain": "“吗” chỉ dùng trong câu hỏi phải trái (是非问).",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-123",
+  "topic": "句类和变式句",
+  "type": "tf",
+  "question": "有疑问代词的句子都是特指问句。",
+  "answer": "错",
+  "explain": "Đại từ nghi vấn có thể dùng nhậm chỉ/hư chỉ: 他什么都不要吗？",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-124",
+  "topic": "句类和变式句",
+  "type": "tf",
+  "question": "“他不敢不来”和“他敢来”意思不一样。",
+  "answer": "对",
+  "explain": "“不敢不来” là đành phải đến.",
+  "source": "Trang 57"
+ },
+ {
+  "id": "bai01-125",
+  "topic": "句类和变式句",
+  "type": "tf",
+  "question": "反问句无疑而问，不要求回答。",
+  "answer": "对",
+  "explain": "Hỏi để khẳng định/phủ định mạnh hơn.",
+  "source": "Trang 60"
+ },
+ {
+  "id": "bai01-126",
+  "topic": "语法分析",
+  "type": "tf",
+  "question": "分析施事、受事属于语义分析。",
+  "answer": "对",
+  "explain": "Đó là quan hệ giữa động tác và sự vật.",
+  "source": "Trang 65"
+ },
+ {
+  "id": "bai01-127",
+  "topic": "语法分析",
+  "type": "tf",
+  "question": "短语也有倒装和省略。",
+  "answer": "错",
+  "explain": "Đảo và tỉnh lược chỉ có ở câu.",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-128",
+  "topic": "语病的检查和修改",
+  "type": "tf",
+  "question": "修改病句应当符合原意，并尽量少改。",
+  "answer": "对",
+  "explain": "Hai nguyên tắc sửa câu sai trong tài liệu.",
+  "source": "Trang 79"
+ },
+ {
+  "id": "bai01-129",
+  "topic": "复句概说",
+  "type": "tf",
+  "question": "凡是有“只有……才……”的句子都是复句。",
+  "answer": "错",
+  "explain": "“只有热爱工作的人，才能热爱生活” là câu đơn: các phần vẫn làm thành phần cú pháp của nhau.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-130",
+  "topic": "复句概说",
+  "type": "tf",
+  "question": "复句的各分句之间互不作句法成分。",
+  "answer": "对",
+  "explain": "Nếu làm thành phần của nhau thì chỉ là câu đơn.",
+  "source": "Trang 84"
+ },
+ {
+  "id": "bai01-131",
+  "topic": "联合复句",
+  "type": "tf",
+  "question": "递进复句可以不用关联词语。",
+  "answer": "错",
+  "explain": "Quan hệ tăng tiến bắt buộc dùng từ nối.",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-132",
+  "topic": "联合复句",
+  "type": "tf",
+  "question": "顺承复句的分句次序一般不能随意变换。",
+  "answer": "对",
+  "explain": "Các phân câu nối tiếp theo thứ tự logic, khác câu song song.",
+  "source": "Trang 87"
+ },
+ {
+  "id": "bai01-133",
+  "topic": "偏正复句",
+  "type": "tf",
+  "question": "“尽管”的转折语气比“虽然”重。",
+  "answer": "对",
+  "explain": "Đổi “虽然” thành “尽管” thì ngữ khí mạnh hơn.",
+  "source": "Trang 95"
+ },
+ {
+  "id": "bai01-134",
+  "topic": "偏正复句",
+  "type": "tf",
+  "question": "“即使”引出的是已经实现的事实。",
+  "answer": "错",
+  "explain": "“即使” nêu giả thiết chưa xảy ra; “虽然” mới nêu sự thật.",
+  "source": "Trang 92"
+ },
+ {
+  "id": "bai01-135",
+  "topic": "紧缩句",
+  "type": "tf",
+  "question": "“她一坐下来就看书”是连谓句。",
+  "answer": "错",
+  "explain": "Có “一……就” nên là câu rút gọn. “她坐下来看书” mới là câu liên vị.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-136",
+  "topic": "复句层次分析",
+  "type": "tf",
+  "question": "只要分句多，就是多重复句。",
+  "answer": "错",
+  "explain": "Phải có từ hai tầng trở lên; nhiều phân câu cùng một tầng vẫn là câu phức một tầng.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-137",
+  "topic": "句群",
+  "type": "tf",
+  "question": "句群的构成单位是句子，复句的构成单位是分句。",
+  "answer": "对",
+  "explain": "Khác biệt đầu tiên giữa 句群 và 复句.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "bai01-138",
+  "topic": "语素、词和短语",
+  "type": "concept",
+  "question": "词组成短语的语法手段是语序和___。",
+  "answer": [
+   "虚词"
+  ],
+  "explain": "Tổ hợp trực tiếp dùng trật tự, tổ hợp gián tiếp dùng hư từ.",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-139",
+  "topic": "语素、词和短语",
+  "type": "concept",
+  "question": "短语又叫___。",
+  "answer": [
+   "词组"
+  ],
+  "explain": "Hai tên gọi cùng một khái niệm.",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-140",
+  "topic": "语素、词和短语",
+  "type": "concept",
+  "question": "区分短语和词，常用的方法是___法。",
+  "answer": [
+   "扩展",
+   "扩展法",
+   "插入"
+  ],
+  "explain": "Chèn thêm từ vào giữa, nói được mà nghĩa không đổi thì là cụm từ.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-141",
+  "topic": "短语的结构类型",
+  "type": "concept",
+  "question": "按内部结构关系给短语分出的类叫结构类，按充当句法成分的能力分出的类叫___类。",
+  "answer": [
+   "功能"
+  ],
+  "explain": "结构类 nhìn vào trong, 功能类 nhìn ra ngoài.",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-142",
+  "topic": "短语的结构类型",
+  "type": "concept",
+  "question": "主谓短语的两个成分之间是___关系。",
+  "answer": [
+   "陈述"
+  ],
+  "explain": "主谓: 陈述关系.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-143",
+  "topic": "短语的结构类型",
+  "type": "concept",
+  "question": "动宾短语的两个成分之间是___关系。",
+  "answer": [
+   "支配",
+   "支配、涉及",
+   "支配涉及"
+  ],
+  "explain": "动宾: 支配关系.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-144",
+  "topic": "短语的结构类型",
+  "type": "concept",
+  "question": "偏正短语的两个成分之间是___关系。",
+  "answer": [
+   "修饰"
+  ],
+  "explain": "偏正: 修饰关系.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-145",
+  "topic": "短语的结构类型",
+  "type": "concept",
+  "question": "中补短语的两个成分之间是___关系。",
+  "answer": [
+   "补充"
+  ],
+  "explain": "中补: 补充关系.",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-146",
+  "topic": "短语的结构类型",
+  "type": "concept",
+  "question": "偏正短语可以分为定中短语和___短语。",
+  "answer": [
+   "状中"
+  ],
+  "explain": "Hai loại nhỏ của cụm chính phụ.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-147",
+  "topic": "短语的结构类型",
+  "type": "concept",
+  "question": "同位短语前后项有互相说明的复指关系，所以又叫___短语。",
+  "answer": [
+   "复指"
+  ],
+  "explain": "同位短语 = 复指短语.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-148",
+  "topic": "多义短语",
+  "type": "concept",
+  "question": "不止一个意义的短语叫___短语。",
+  "answer": [
+   "多义"
+  ],
+  "explain": "Ngược với 单义短语.",
+  "source": "Trang 9"
+ },
+ {
+  "id": "bai01-149",
+  "topic": "短语的分析",
+  "type": "concept",
+  "question": "层次分析法包括两方面的内容：一是切分，二是___。",
+  "answer": [
+   "定性"
+  ],
+  "explain": "定性 là gọi tên quan hệ của các đơn vị vừa cắt.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-150",
+  "topic": "主语",
+  "type": "concept",
+  "question": "主语表示动作行为的发出者，叫___主语。",
+  "answer": [
+   "施事"
+  ],
+  "explain": "Chủ ngữ là chủ thể thực hiện.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-151",
+  "topic": "主语",
+  "type": "concept",
+  "question": "主语表示动作行为所涉及的对象，叫___主语。",
+  "answer": [
+   "受事"
+  ],
+  "explain": "Chủ ngữ là đối tượng chịu tác động.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-152",
+  "topic": "主语",
+  "type": "concept",
+  "question": "主语是句法概念，话题是___概念。",
+  "answer": [
+   "语用"
+  ],
+  "explain": "Chủ đề thuộc bình diện ngữ dụng.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-153",
+  "topic": "宾语",
+  "type": "concept",
+  "question": "只能带谓词性宾语的动词叫___动词。",
+  "answer": [
+   "谓宾"
+  ],
+  "explain": "Ví dụ: 打算, 认为, 主张.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-154",
+  "topic": "宾语",
+  "type": "concept",
+  "question": "能带受事宾语的动词叫___动词。",
+  "answer": [
+   "及物"
+  ],
+  "explain": "Ngược lại là 不及物动词.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-155",
+  "topic": "定语",
+  "type": "concept",
+  "question": "从表义作用看，定语可以分为限制性定语和___性定语。",
+  "answer": [
+   "描写"
+  ],
+  "explain": "Hai loại định ngữ.",
+  "source": "Trang 22"
+ },
+ {
+  "id": "bai01-156",
+  "topic": "状语",
+  "type": "concept",
+  "question": "状语的书面标志是助词“___”。",
+  "answer": [
+   "地"
+  ],
+  "explain": "Định ngữ: 的; trạng ngữ: 地; bổ ngữ: 得.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-157",
+  "topic": "补语",
+  "type": "concept",
+  "question": "用“极”“很”“慌”“坏”等表示程度的补语叫___补语。",
+  "answer": [
+   "程度"
+  ],
+  "explain": "Ví dụ: 好极了, 闹得慌.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-158",
+  "topic": "补语",
+  "type": "concept",
+  "question": "数量补语包括动量补语和___补语。",
+  "answer": [
+   "时量"
+  ],
+  "explain": "动量 chỉ số lần, 时量 chỉ thời lượng.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-159",
+  "topic": "中心语和独立语",
+  "type": "concept",
+  "question": "独立语包括插入语、称呼语、感叹语和___语。",
+  "answer": [
+   "拟声"
+  ],
+  "explain": "Bốn loại thành phần độc lập.",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-160",
+  "topic": "句型",
+  "type": "concept",
+  "question": "主谓句按谓语核心分为动词谓语句、形容词谓语句和___谓语句。",
+  "answer": [
+   "名词"
+  ],
+  "explain": "Ba loại câu chủ vị.",
+  "source": "Trang 43"
+ },
+ {
+  "id": "bai01-161",
+  "topic": "句型",
+  "type": "concept",
+  "question": "分不出主语和谓语的单句叫___句。",
+  "answer": [
+   "非主谓"
+  ],
+  "explain": "Do từ đơn hoặc cụm không phải chủ vị tạo thành.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-162",
+  "topic": "“把”字句",
+  "type": "concept",
+  "question": "“把”字句又叫___式。",
+  "answer": [
+   "处置"
+  ],
+  "explain": "Biểu thị xử trí đối với sự vật.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-163",
+  "topic": "其他句式",
+  "type": "concept",
+  "question": "存现句分为存在句和___句两种。",
+  "answer": [
+   "隐现"
+  ],
+  "explain": "Câu ẩn hiện nói về sự xuất hiện hoặc biến mất.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-164",
+  "topic": "其他句式",
+  "type": "concept",
+  "question": "主谓短语充当谓语的句子叫___句。",
+  "answer": [
+   "主谓谓语"
+  ],
+  "explain": "Trong câu có đại chủ ngữ và tiểu chủ ngữ.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-165",
+  "topic": "其他句式",
+  "type": "concept",
+  "question": "双宾句的动词必须是___价动词。",
+  "answer": [
+   "三",
+   "3"
+  ],
+  "explain": "Có ba thành phần bắt buộc: 施事, 与事, 受事.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-166",
+  "topic": "句类和变式句",
+  "type": "concept",
+  "question": "变式句可以分为省略句和___句。",
+  "answer": [
+   "倒装",
+   "易位"
+  ],
+  "explain": "倒装句 còn gọi là 易位句.",
+  "source": "Trang 54"
+ },
+ {
+  "id": "bai01-167",
+  "topic": "句类和变式句",
+  "type": "concept",
+  "question": "句子按语气分为陈述句、疑问句、祈使句和___句。",
+  "answer": [
+   "感叹"
+  ],
+  "explain": "Bốn loại 句类.",
+  "source": "Trang 56"
+ },
+ {
+  "id": "bai01-168",
+  "topic": "句类和变式句",
+  "type": "concept",
+  "question": "疑问句分为是非问、特指问、选择问和___问。",
+  "answer": [
+   "正反",
+   "反复"
+  ],
+  "explain": "正反问 còn gọi 反复问.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-169",
+  "topic": "语法分析",
+  "type": "concept",
+  "question": "语法分析的三个层面是句法、语义和___。",
+  "answer": [
+   "语用"
+  ],
+  "explain": "Còn gọi là “三个平面”.",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-170",
+  "topic": "语法分析",
+  "type": "concept",
+  "question": "句法结构中某个成分在语义上与哪个成分有联系，这叫作语义___。",
+  "answer": [
+   "指向"
+  ],
+  "explain": "Ví dụ “只” trong “只有一个弟弟” chỉ tới tân ngữ.",
+  "source": "Trang 66"
+ },
+ {
+  "id": "bai01-171",
+  "topic": "复句概说",
+  "type": "concept",
+  "question": "根据分句间的意义关系，复句分为联合复句和___复句。",
+  "answer": [
+   "偏正",
+   "主从"
+  ],
+  "explain": "偏正复句 còn gọi 主从复句.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-172",
+  "topic": "复句概说",
+  "type": "concept",
+  "question": "不用关联词语、直接组合分句的方法叫___法。",
+  "answer": [
+   "意合"
+  ],
+  "explain": "Ngược với 关联法.",
+  "source": "Trang 84"
+ },
+ {
+  "id": "bai01-173",
+  "topic": "联合复句",
+  "type": "concept",
+  "question": "联合复句分为并列、顺承、解说、选择和___五小类。",
+  "answer": [
+   "递进"
+  ],
+  "explain": "Năm loại câu phức liên hợp.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-174",
+  "topic": "偏正复句",
+  "type": "concept",
+  "question": "偏正复句分为条件、假设、因果、目的和___五小类。",
+  "answer": [
+   "转折"
+  ],
+  "explain": "Năm loại câu phức chính phụ.",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-175",
+  "topic": "偏正复句",
+  "type": "concept",
+  "question": "条件关系分为有条件和___条件两类。",
+  "answer": [
+   "无"
+  ],
+  "explain": "无条件: 无论……都…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-176",
+  "topic": "紧缩句",
+  "type": "concept",
+  "question": "由复句压缩而成、分句间没有语音停顿的句子叫___句。",
+  "answer": [
+   "紧缩",
+   "紧缩复"
+  ],
+  "explain": "“紧” là bỏ ngắt giọng, “缩” là lược bớt từ.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-177",
+  "topic": "语病的检查和修改",
+  "type": "concept",
+  "question": "先检查句子主干，再检查枝叶的方法叫___法。",
+  "answer": [
+   "简缩"
+  ],
+  "explain": "Các cách khác: 朗读法, 类比法.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "bai01-178",
+  "topic": "语素、词和短语",
+  "type": "classify",
+  "question": "判断下列单位是词还是短语。",
+  "options": [
+   "词",
+   "短语"
+  ],
+  "items": [
+   {
+    "text": "小姐",
+    "answer": "词"
+   },
+   {
+    "text": "小猫",
+    "answer": "短语"
+   },
+   {
+    "text": "白菜",
+    "answer": "词"
+   },
+   {
+    "text": "白猫",
+    "answer": "短语"
+   },
+   {
+    "text": "看书",
+    "answer": "短语"
+   },
+   {
+    "text": "司令",
+    "answer": "词"
+   }
+  ],
+  "explain": "“小猫” đối lập với “大猫” nên tách được: 小的猫. “小” trong “小姐” chỉ là ngữ tố, không có “小的姐”.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-179",
+  "topic": "语素、词和短语",
+  "type": "classify",
+  "question": "判断下列单位是词还是短语（用扩展法）。",
+  "options": [
+   "词",
+   "短语"
+  ],
+  "items": [
+   {
+    "text": "动员",
+    "answer": "词"
+   },
+   {
+    "text": "关门",
+    "answer": "短语"
+   },
+   {
+    "text": "证明",
+    "answer": "词"
+   },
+   {
+    "text": "讲清",
+    "answer": "短语"
+   },
+   {
+    "text": "钢笔",
+    "answer": "词"
+   },
+   {
+    "text": "新书",
+    "answer": "短语"
+   }
+  ],
+  "explain": "关了门, 讲得清, 新的书 đều chèn được; 动员, 证明, 钢笔 thì không.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-180",
+  "topic": "语素、词和短语",
+  "type": "classify",
+  "question": "判断加引号的“小”是词还是语素。",
+  "options": [
+   "词",
+   "语素（不成词）"
+  ],
+  "items": [
+   {
+    "text": "“小”狗（跟大狗相对）",
+    "answer": "词"
+   },
+   {
+    "text": "“小”姐",
+    "answer": "语素（不成词）"
+   },
+   {
+    "text": "“小”碗（跟大碗相对）",
+    "answer": "词"
+   },
+   {
+    "text": "“小”说",
+    "answer": "语素（不成词）"
+   }
+  ],
+  "explain": "Tách được thành 小的狗, 小的碗 thì “小” là từ; trong 小姐, 小说 nó chỉ là một phần cấu tạo từ."
+ },
+ {
+  "id": "bai01-181",
+  "topic": "短语的结构类型",
+  "type": "classify",
+  "question": "判断下列短语的结构类型。",
+  "options": [
+   "主谓",
+   "动宾",
+   "定中",
+   "状中",
+   "中补"
+  ],
+  "items": [
+   {
+    "text": "头疼",
+    "answer": "主谓"
+   },
+   {
+    "text": "买菜",
+    "answer": "动宾"
+   },
+   {
+    "text": "旧照片",
+    "answer": "定中"
+   },
+   {
+    "text": "慢慢走",
+    "answer": "状中"
+   },
+   {
+    "text": "走得快",
+    "answer": "中补"
+   }
+  ],
+  "explain": "Hỏi từng phần: ai thế nào / làm gì / cái gì như thế nào / làm ra sao.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-182",
+  "topic": "短语的结构类型",
+  "type": "classify",
+  "question": "判断下列短语的结构类型。",
+  "options": [
+   "联合",
+   "连谓",
+   "兼语",
+   "同位"
+  ],
+  "items": [
+   {
+    "text": "讨论并通过",
+    "answer": "联合"
+   },
+   {
+    "text": "上街买菜",
+    "answer": "连谓"
+   },
+   {
+    "text": "派他出差",
+    "answer": "兼语"
+   },
+   {
+    "text": "我们学生",
+    "answer": "同位"
+   }
+  ],
+  "explain": "联合 chèn được 和/并; 兼语 có một từ vừa làm tân vừa làm chủ; 同位 hai phần chỉ một đối tượng.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-183",
+  "topic": "短语的结构类型",
+  "type": "classify",
+  "question": "判断下列短语的结构类型。",
+  "options": [
+   "方位",
+   "介词",
+   "量词",
+   "定中"
+  ],
+  "items": [
+   {
+    "text": "桌子上",
+    "answer": "方位"
+   },
+   {
+    "text": "在桌子上",
+    "answer": "介词"
+   },
+   {
+    "text": "三本",
+    "answer": "量词"
+   },
+   {
+    "text": "桌子上面",
+    "answer": "定中"
+   }
+  ],
+  "explain": "Có giới từ đứng đầu là cụm giới từ; “桌子的上面” chèn được “的” nên là định trung.",
+  "source": "Trang 6"
+ },
+ {
+  "id": "bai01-184",
+  "topic": "短语的结构类型",
+  "type": "classify",
+  "question": "判断下列短语的功能类。",
+  "options": [
+   "名词性",
+   "动词性",
+   "形容词性"
+  ],
+  "items": [
+   {
+    "text": "卖菜的",
+    "answer": "名词性"
+   },
+   {
+    "text": "看不看",
+    "answer": "动词性"
+   },
+   {
+    "text": "又甜又香",
+    "answer": "形容词性"
+   },
+   {
+    "text": "我们大家",
+    "answer": "名词性"
+   },
+   {
+    "text": "请你看",
+    "answer": "动词性"
+   },
+   {
+    "text": "香得很",
+    "answer": "形容词性"
+   }
+  ],
+  "explain": "Xét cụm đó có chức năng giống loại từ nào.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-185",
+  "topic": "补语",
+  "type": "classify",
+  "question": "判断动词后面的成分是宾语还是补语。",
+  "options": [
+   "宾语",
+   "补语"
+  ],
+  "items": [
+   {
+    "text": "看了三本",
+    "answer": "宾语"
+   },
+   {
+    "text": "看了三次",
+    "answer": "补语"
+   },
+   {
+    "text": "爱干净",
+    "answer": "宾语"
+   },
+   {
+    "text": "扫干净",
+    "answer": "补语"
+   },
+   {
+    "text": "等了一天",
+    "answer": "补语"
+   },
+   {
+    "text": "浪费了一天",
+    "answer": "宾语"
+   }
+  ],
+  "explain": "名量词 → tân ngữ, 动量词/thời lượng → bổ ngữ. “把一天浪费了” được, “把一天等了” không được.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-186",
+  "topic": "补语",
+  "type": "classify",
+  "question": "判断动词后面的成分是宾语还是补语。",
+  "options": [
+   "宾语",
+   "补语"
+  ],
+  "items": [
+   {
+    "text": "觉得很累",
+    "answer": "宾语"
+   },
+   {
+    "text": "累得很",
+    "answer": "补语"
+   },
+   {
+    "text": "走进教室（“教室”）",
+    "answer": "宾语"
+   },
+   {
+    "text": "来自河内（“自河内”）",
+    "answer": "补语"
+   },
+   {
+    "text": "喜欢安静",
+    "answer": "宾语"
+   },
+   {
+    "text": "睡得安稳",
+    "answer": "补语"
+   }
+  ],
+  "explain": "“得” trong 觉得 là ngữ tố của từ; 累得很, 睡得安稳 mới có trợ từ “得”.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-187",
+  "topic": "补语",
+  "type": "classify",
+  "question": "判断下列补语的语义类型。",
+  "options": [
+   "结果",
+   "趋向",
+   "数量",
+   "程度",
+   "可能",
+   "情态"
+  ],
+  "items": [
+   {
+    "text": "听懂了",
+    "answer": "结果"
+   },
+   {
+    "text": "跑出去",
+    "answer": "趋向"
+   },
+   {
+    "text": "看了两遍",
+    "answer": "数量"
+   },
+   {
+    "text": "高兴极了",
+    "answer": "程度"
+   },
+   {
+    "text": "搬不动",
+    "answer": "可能"
+   },
+   {
+    "text": "讲得有声有色",
+    "answer": "情态"
+   }
+  ],
+  "explain": "Bổ ngữ khả năng có 得/不 chèn giữa; bổ ngữ tình thái đứng sau “得”, miêu tả trạng thái.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-188",
+  "topic": "补语",
+  "type": "classify",
+  "question": "判断补语在语义上指向哪个成分。",
+  "options": [
+   "主语",
+   "宾语",
+   "动词"
+  ],
+  "items": [
+   {
+    "text": "我们打赢了球（赢）",
+    "answer": "主语"
+   },
+   {
+    "text": "我们打破了球（破）",
+    "answer": "宾语"
+   },
+   {
+    "text": "我们打完了球（完）",
+    "answer": "动词"
+   },
+   {
+    "text": "孩子哭累了（累）",
+    "answer": "主语"
+   }
+  ],
+  "explain": "Tách câu ra để thử: ai/cái gì mang trạng thái đó?",
+  "source": "Trang 29"
+ },
+ {
+  "id": "bai01-189",
+  "topic": "主语",
+  "type": "classify",
+  "question": "判断主语的语义类型。",
+  "options": [
+   "施事",
+   "受事",
+   "中性"
+  ],
+  "items": [
+   {
+    "text": "猫叼走了鱼。",
+    "answer": "施事"
+   },
+   {
+    "text": "鱼被猫叼走了。",
+    "answer": "受事"
+   },
+   {
+    "text": "他是我的邻居。",
+    "answer": "中性"
+   },
+   {
+    "text": "作业写完了。",
+    "answer": "受事"
+   }
+  ],
+  "explain": "Vị ngữ không chỉ động tác (是, 有…) thì chủ ngữ là trung tính.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-190",
+  "topic": "宾语",
+  "type": "classify",
+  "question": "判断宾语的语义类型。",
+  "options": [
+   "受事",
+   "施事",
+   "中性"
+  ],
+  "items": [
+   {
+    "text": "割麦子",
+    "answer": "受事"
+   },
+   {
+    "text": "出太阳",
+    "answer": "施事"
+   },
+   {
+    "text": "回老家",
+    "answer": "中性"
+   },
+   {
+    "text": "来客人",
+    "answer": "施事"
+   },
+   {
+    "text": "躲雨",
+    "answer": "中性"
+   },
+   {
+    "text": "洗衣服",
+    "answer": "受事"
+   }
+  ],
+  "explain": "回老家 là nơi chốn, 躲雨 là nguyên nhân: đều thuộc loại trung tính.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-191",
+  "topic": "句型",
+  "type": "classify",
+  "question": "判断下列句子的句型。",
+  "options": [
+   "动词谓语句",
+   "形容词谓语句",
+   "名词谓语句",
+   "非主谓句"
+  ],
+  "items": [
+   {
+    "text": "今天星期五。",
+    "answer": "名词谓语句"
+   },
+   {
+    "text": "这儿真安静。",
+    "answer": "形容词谓语句"
+   },
+   {
+    "text": "他买了一把伞。",
+    "answer": "动词谓语句"
+   },
+   {
+    "text": "起风了！",
+    "answer": "非主谓句"
+   }
+  ],
+  "explain": "Xét trung tâm vị ngữ là loại từ gì.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-192",
+  "topic": "其他句式",
+  "type": "classify",
+  "question": "判断下列句子的句式。",
+  "options": [
+   "连谓句",
+   "兼语句",
+   "双宾句",
+   "存现句"
+  ],
+  "items": [
+   {
+    "text": "他去邮局寄信。",
+    "answer": "连谓句"
+   },
+   {
+    "text": "老师叫他回答。",
+    "answer": "兼语句"
+   },
+   {
+    "text": "奶奶给我一个苹果。",
+    "answer": "双宾句"
+   },
+   {
+    "text": "门口停着一辆车。",
+    "answer": "存现句"
+   }
+  ],
+  "explain": "连谓: cùng một chủ thể; 兼语: đổi chủ thể ở động từ sau.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-193",
+  "topic": "其他句式",
+  "type": "classify",
+  "question": "判断是兼语句还是主谓短语作宾语。",
+  "options": [
+   "兼语句",
+   "主谓短语作宾语"
+  ],
+  "items": [
+   {
+    "text": "我请他来。",
+    "answer": "兼语句"
+   },
+   {
+    "text": "我知道他来。",
+    "answer": "主谓短语作宾语"
+   },
+   {
+    "text": "经理派小陈出差。",
+    "answer": "兼语句"
+   },
+   {
+    "text": "我希望你成功。",
+    "answer": "主谓短语作宾语"
+   }
+  ],
+  "explain": "Thử thêm “明天” hoặc ngắt giọng sau động từ thứ nhất: được → cụm chủ vị làm tân ngữ.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-194",
+  "topic": "句类和变式句",
+  "type": "classify",
+  "question": "判断疑问句的类型。",
+  "options": [
+   "是非问",
+   "特指问",
+   "选择问",
+   "正反问"
+  ],
+  "items": [
+   {
+    "text": "你明天来吗？",
+    "answer": "是非问"
+   },
+   {
+    "text": "你什么时候来？",
+    "answer": "特指问"
+   },
+   {
+    "text": "你今天来还是明天来？",
+    "answer": "选择问"
+   },
+   {
+    "text": "你来不来？",
+    "answer": "正反问"
+   }
+  ],
+  "explain": "吗 → 是非; từ để hỏi → 特指; 还是 → 选择; V不V → 正反.",
+  "source": "Trang 60"
+ },
+ {
+  "id": "bai01-195",
+  "topic": "语法分析",
+  "type": "classify",
+  "question": "判断下列内容属于哪一种分析。",
+  "options": [
+   "句法分析",
+   "语义分析",
+   "语用分析"
+  ],
+  "items": [
+   {
+    "text": "找出主语和谓语",
+    "answer": "句法分析"
+   },
+   {
+    "text": "说明施事和受事",
+    "answer": "语义分析"
+   },
+   {
+    "text": "说明话题和焦点",
+    "answer": "语用分析"
+   },
+   {
+    "text": "说明语义指向",
+    "answer": "语义分析"
+   }
+  ],
+  "explain": "Ba bình diện: cấu trúc, ý nghĩa, sử dụng.",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-196",
+  "topic": "复句概说",
+  "type": "classify",
+  "question": "判断复句的大类。",
+  "options": [
+   "联合复句",
+   "偏正复句"
+  ],
+  "items": [
+   {
+    "text": "不但漂亮，而且实用。",
+    "answer": "联合复句"
+   },
+   {
+    "text": "虽然贵，但是实用。",
+    "answer": "偏正复句"
+   },
+   {
+    "text": "要么买，要么不买。",
+    "answer": "联合复句"
+   },
+   {
+    "text": "只要便宜，我就买。",
+    "answer": "偏正复句"
+   }
+  ],
+  "explain": "联合: 并列, 顺承, 解说, 选择, 递进. 偏正: 条件, 假设, 因果, 目的, 转折.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-197",
+  "topic": "偏正复句",
+  "type": "classify",
+  "question": "判断偏正复句的小类。",
+  "options": [
+   "条件",
+   "假设",
+   "因果",
+   "目的",
+   "转折"
+  ],
+  "items": [
+   {
+    "text": "只有努力，才能进步。",
+    "answer": "条件"
+   },
+   {
+    "text": "如果下雨，就不去。",
+    "answer": "假设"
+   },
+   {
+    "text": "既然来了，就坐会儿吧。",
+    "answer": "因果"
+   },
+   {
+    "text": "快走吧，省得迟到。",
+    "answer": "目的"
+   },
+   {
+    "text": "东西不错，只是太贵。",
+    "answer": "转折"
+   }
+  ],
+  "explain": "Dựa vào từ nối: 只有…才, 如果…就, 既然…就, 省得, 只是.",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-198",
+  "topic": "联合复句",
+  "type": "classify",
+  "question": "判断联合复句的小类。",
+  "options": [
+   "并列",
+   "顺承",
+   "解说",
+   "选择",
+   "递进"
+  ],
+  "items": [
+   {
+    "text": "他一边吃，一边看手机。",
+    "answer": "并列"
+   },
+   {
+    "text": "他先开门，然后开灯。",
+    "answer": "顺承"
+   },
+   {
+    "text": "不是你错，就是我错。",
+    "answer": "选择"
+   },
+   {
+    "text": "他不仅会写，还会画。",
+    "answer": "递进"
+   },
+   {
+    "text": "颜色有两种：一种红，一种蓝。",
+    "answer": "解说"
+   }
+  ],
+  "explain": "Lưu ý “不是A，就是B” là lựa chọn, “不是A，而是B” là song song.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-199",
+  "topic": "复句概说",
+  "type": "classify",
+  "question": "判断是单句、一般复句还是紧缩句。",
+  "options": [
+   "单句",
+   "一般复句",
+   "紧缩句"
+  ],
+  "items": [
+   {
+    "text": "只有勤奋的人才能成功。",
+    "answer": "单句"
+   },
+   {
+    "text": "只有你去，他才放心。",
+    "answer": "一般复句"
+   },
+   {
+    "text": "你不说我也知道。",
+    "answer": "紧缩句"
+   },
+   {
+    "text": "他坐下来看报。",
+    "answer": "单句"
+   },
+   {
+    "text": "一问就明白。",
+    "answer": "紧缩句"
+   }
+  ],
+  "explain": "Câu rút gọn không ngắt giọng nhưng còn quan hệ câu phức; câu liên vị vẫn là câu đơn.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-200",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他的姐姐是一名优秀的医生",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "他（的）",
+    "姐姐"
+   ],
+   [
+    "动宾",
+    "是",
+    [
+     "定中",
+     "一名",
+     [
+      "定中",
+      "优秀（的）",
+      "医生"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Vị ngữ cắt sau “是”; định ngữ cắt từ ngoài vào trong.",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-201",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我昨天买了一本词典",
+  "tree": [
+   "主谓",
+   "我",
+   [
+    "状中",
+    "昨天",
+    [
+     "动宾",
+     "买了",
+     [
+      "定中",
+      "一本",
+      "词典"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Có trạng ngữ và tân ngữ: cắt trạng ngữ trước (拖状后讲).",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-202",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：她把房间打扫得很干净",
+  "tree": [
+   "主谓",
+   "她",
+   [
+    "状中",
+    "把房间",
+    [
+     "中补",
+     "打扫（得）",
+     [
+      "状中",
+      "很",
+      "干净"
+     ]
+    ]
+   ]
+  ],
+  "explain": "“把房间” là trạng ngữ, “很干净” là bổ ngữ, không phải tân ngữ.",
+  "source": "Trang 47"
+ },
+ {
+  "id": "bai01-203",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：妈妈让我买酱油",
+  "tree": [
+   "主谓",
+   "妈妈",
+   [
+    "兼语",
+    "让",
+    "我",
+    [
+     "动宾",
+     "买",
+     "酱油"
+    ]
+   ]
+  ],
+  "explain": "“我” là kiêm ngữ nên cắt một lần thành ba phần.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-204",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：老师请小王回答问题",
+  "tree": [
+   "主谓",
+   "老师",
+   [
+    "兼语",
+    "请",
+    "小王",
+    [
+     "动宾",
+     "回答",
+     "问题"
+    ]
+   ]
+  ],
+  "explain": "“小王” vừa là tân ngữ của 请 vừa là chủ ngữ của 回答.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-205",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他推开门走出教室",
+  "tree": [
+   "主谓",
+   "他",
+   [
+    "连谓",
+    [
+     "动宾",
+     [
+      "中补",
+      "推",
+      "开"
+     ],
+     "门"
+    ],
+    [
+     "动宾",
+     [
+      "中补",
+      "走",
+      "出"
+     ],
+     "教室"
+    ]
+   ]
+  ],
+  "explain": "Hai động tác cùng một chủ thể: 连谓. “推开门”: cụm trung bổ rồi mới mang tân ngữ.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-206",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：弟弟吃完了饭",
+  "tree": [
+   "主谓",
+   "弟弟",
+   [
+    "动宾",
+    [
+     "中补",
+     "吃",
+     "完了"
+    ],
+    "饭"
+   ]
+  ],
+  "explain": "Cụm trung bổ “吃完” mang tân ngữ, nên cắt “吃完了｜饭” trước.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-207",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我们等了三个小时",
+  "tree": [
+   "主谓",
+   "我们",
+   [
+    "中补",
+    "等了",
+    [
+     "定中",
+     "三个",
+     "小时"
+    ]
+   ]
+  ],
+  "explain": "“三个小时” chỉ thời lượng nên là bổ ngữ. Đây là chỗ hay nhầm với tân ngữ.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-208",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：她看了三本小说",
+  "tree": [
+   "主谓",
+   "她",
+   [
+    "动宾",
+    "看了",
+    [
+     "定中",
+     "三本",
+     "小说"
+    ]
+   ]
+  ],
+  "explain": "“三本小说” là tân ngữ, so sánh với “看了三遍” (bổ ngữ).",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-209",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：这部电影非常感人",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "这部",
+    "电影"
+   ],
+   [
+    "状中",
+    "非常",
+    "感人"
+   ]
+  ],
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-210",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：北京和上海是大城市",
+  "tree": [
+   "主谓",
+   [
+    "联合",
+    "北京（和）",
+    "上海"
+   ],
+   [
+    "动宾",
+    "是",
+    [
+     "定中",
+     "大",
+     "城市"
+    ]
+   ]
+  ],
+  "explain": "“和” chỉ là dấu hiệu nối, không thuộc thành phần nào.",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-211",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我们不看恐怖电影",
+  "tree": [
+   "主谓",
+   "我们",
+   [
+    "状中",
+    "不",
+    [
+     "动宾",
+     "看",
+     [
+      "定中",
+      "恐怖",
+      "电影"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Tài liệu chọn cắt trạng ngữ trước: 不｜看恐怖电影.",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-212",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：这件事大家都知道",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "这件",
+    "事"
+   ],
+   [
+    "主谓",
+    "大家",
+    [
+     "状中",
+     "都",
+     "知道"
+    ]
+   ]
+  ],
+  "explain": "Câu vị ngữ chủ vị: tầng 1 và tầng 2 đều là 主谓.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-213",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他身体很好",
+  "tree": [
+   "主谓",
+   "他",
+   [
+    "主谓",
+    "身体",
+    [
+     "状中",
+     "很",
+     "好"
+    ]
+   ]
+  ],
+  "explain": "Đại chủ ngữ “他”, tiểu chủ ngữ “身体”.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-214",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我知道他喜欢音乐",
+  "tree": [
+   "主谓",
+   "我",
+   [
+    "动宾",
+    "知道",
+    [
+     "主谓",
+     "他",
+     [
+      "动宾",
+      "喜欢",
+      "音乐"
+     ]
+    ]
+   ]
+  ],
+  "explain": "“他喜欢音乐” là cụm chủ vị làm tân ngữ, không phải câu kiêm ngữ.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-215",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：喜欢音乐的孩子都已经来了",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    [
+     "动宾",
+     "喜欢",
+     "音乐（的）"
+    ],
+    "孩子"
+   ],
+   [
+    "状中",
+    "都",
+    [
+     "状中",
+     "已经",
+     "来了"
+    ]
+   ]
+  ],
+  "explain": "Cụm động tân “喜欢音乐” làm định ngữ.",
+  "source": "Trang 39"
+ },
+ {
+  "id": "bai01-216",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：窗台上摆着两盆兰花",
+  "tree": [
+   "主谓",
+   "窗台上",
+   [
+    "动宾",
+    "摆着",
+    [
+     "定中",
+     "两盆",
+     "兰花"
+    ]
+   ]
+  ],
+  "explain": "Câu tồn hiện: nơi chốn làm chủ ngữ, vật tồn tại làm tân ngữ.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-217",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我的杯子被他打碎了",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "我（的）",
+    "杯子"
+   ],
+   [
+    "状中",
+    "被他",
+    [
+     "中补",
+     "打",
+     "碎了"
+    ]
+   ]
+  ],
+  "explain": "“被他” là trạng ngữ, “碎” là bổ ngữ kết quả.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-218",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：班长小李负责这项工作",
+  "tree": [
+   "主谓",
+   [
+    "同位",
+    "班长",
+    "小李"
+   ],
+   [
+    "动宾",
+    "负责",
+    [
+     "定中",
+     "这项",
+     "工作"
+    ]
+   ]
+  ],
+  "explain": "“班长” và “小李” chỉ cùng một người: 同位, không phải 定中.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-219",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：她高兴得跳了起来",
+  "tree": [
+   "主谓",
+   "她",
+   [
+    "中补",
+    "高兴（得）",
+    [
+     "中补",
+     "跳了",
+     "起来"
+    ]
+   ]
+  ],
+  "explain": "Sau “得” là bổ ngữ tình thái; bên trong lại có bổ ngữ xu hướng.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-220",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：认真学习很重要",
+  "tree": [
+   "主谓",
+   [
+    "状中",
+    "认真",
+    "学习"
+   ],
+   [
+    "状中",
+    "很",
+    "重要"
+   ]
+  ],
+  "explain": "Chủ ngữ là cụm động từ (谓词性主语).",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-221",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：老师的三本新书",
+  "tree": [
+   "定中",
+   "老师（的）",
+   [
+    "定中",
+    "三本",
+    [
+     "定中",
+     "新",
+     "书"
+    ]
+   ]
+  ],
+  "explain": "Nhiều tầng định ngữ: cắt từ trái sang phải.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-222",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我朋友的妹妹的老师",
+  "tree": [
+   "定中",
+   [
+    "定中",
+    [
+     "定中",
+     "我",
+     "朋友（的）"
+    ],
+    "妹妹（的）"
+   ],
+   "老师"
+  ],
+  "explain": "Đây không phải nhiều định ngữ, mà một định ngữ phức tạp: (我朋友的妹妹)的老师.",
+  "source": "Trang 25"
+ },
+ {
+  "id": "bai01-223",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：打扫和整理房间",
+  "tree": [
+   "动宾",
+   [
+    "联合",
+    "打扫（和）",
+    "整理"
+   ],
+   "房间"
+  ],
+  "explain": "Cụm liên hợp làm động ngữ, dùng chung một tân ngữ.",
+  "source": "Trang 20"
+ },
+ {
+  "id": "bai01-224",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：同学们选她当组长",
+  "tree": [
+   "主谓",
+   "同学们",
+   [
+    "兼语",
+    "选",
+    "她",
+    [
+     "动宾",
+     "当",
+     "组长"
+    ]
+   ]
+  ],
+  "explain": "Câu kiêm ngữ loại 选定式.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-225",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他昨天在图书馆认真地复习语法",
+  "tree": [
+   "主谓",
+   "他",
+   [
+    "状中",
+    "昨天",
+    [
+     "状中",
+     "在图书馆",
+     [
+      "状中",
+      "认真（地）",
+      [
+       "动宾",
+       "复习",
+       "语法"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "explain": "Nhiều trạng ngữ: mỗi trạng ngữ bổ nghĩa cho toàn bộ phần bên phải.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-226",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：爷爷戴上眼镜看报纸",
+  "tree": [
+   "主谓",
+   "爷爷",
+   [
+    "连谓",
+    [
+     "动宾",
+     [
+      "中补",
+      "戴",
+      "上"
+     ],
+     "眼镜"
+    ],
+    [
+     "动宾",
+     "看",
+     "报纸"
+    ]
+   ]
+  ],
+  "explain": "Hai động tác nối tiếp của cùng một người: 连谓.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-227",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：有个同学找你",
+  "tree": [
+   "兼语",
+   "有",
+   [
+    "定中",
+    "个",
+    "同学"
+   ],
+   [
+    "动宾",
+    "找",
+    "你"
+   ]
+  ],
+  "explain": "Câu phi chủ vị dạng kiêm ngữ loại “有”.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-228",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他买的苹果香蕉和葡萄都很甜",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    [
+     "主谓",
+     "他",
+     "买（的）"
+    ],
+    [
+     "联合",
+     "苹果",
+     "香蕉（和）",
+     "葡萄"
+    ]
+   ],
+   [
+    "状中",
+    "都",
+    [
+     "状中",
+     "很",
+     "甜"
+    ]
+   ]
+  ],
+  "explain": "“苹果、香蕉和葡萄” liên hợp ba hạng mục, cắt cùng lúc hai vạch.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-229",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：学好汉语需要坚持练习",
+  "tree": [
+   "主谓",
+   [
+    "动宾",
+    [
+     "中补",
+     "学",
+     "好"
+    ],
+    "汉语"
+   ],
+   [
+    "动宾",
+    "需要",
+    [
+     "动宾",
+     "坚持",
+     "练习"
+    ]
+   ]
+  ],
+  "explain": "“需要” mang tân ngữ vị từ tính.",
+  "source": "Trang 20"
+ },
+ {
+  "id": "bai01-230",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "因果",
+   [
+    "并列",
+    "①因为风很大，",
+    "②雨也很大，"
+   ],
+   "③所以航班取消了。"
+  ],
+  "explain": "“因为” quản cả ① và ②.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-231",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "转折",
+   [
+    "并列",
+    "①虽然工作很忙，",
+    "②家里的事情也多，"
+   ],
+   "③但是她每天坚持学习。"
+  ],
+  "explain": "“虽然” quản ①②, “但是” mở ra tầng thứ nhất.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-232",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "假设",
+   "①如果明天下雨，",
+   [
+    "并列",
+    "②我们就不去爬山，",
+    "③而是去看电影。"
+   ]
+  ],
+  "explain": "“如果……就……” là tầng 1; “不……而是……” là song song đối lập.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-233",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "因果",
+   [
+    "递进",
+    "①因为他不但会唱歌，",
+    "②而且会跳舞，"
+   ],
+   "③所以大家都喜欢他。"
+  ],
+  "explain": "Từ nối tầng ngoài: 因为……所以; tầng trong: 不但……而且.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-234",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "因果",
+   [
+    "因果",
+    [
+     "并列",
+     "①因为天黑了，",
+     "②路又滑，"
+    ],
+    "③我们走得很慢，"
+   ],
+   "④因此到家时已经半夜了。"
+  ],
+  "explain": "Ba tầng. Đi chậm là kết quả của ①②, đồng thời là nguyên nhân của ④.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-235",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "因果",
+   [
+    "顺承",
+    "①她先去银行取钱，",
+    "②然后去商场买东西，"
+   ],
+   "③因为明天是妈妈的生日。"
+  ],
+  "explain": "Kết quả trước, nguyên nhân sau.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-236",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "因果",
+   [
+    "假设",
+    "①即使大家都反对，",
+    "②他也会坚持下去，"
+   ],
+   "③因为他相信自己是对的。"
+  ],
+  "explain": "“即使……也……” là giả thiết, không phải chuyển ngoặt.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-237",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "目的",
+   "①你把地址写清楚，",
+   [
+    "并列",
+    "②以免快递送错，",
+    "③也省得人家再打电话。"
+   ]
+  ],
+  "explain": "②③ cùng nêu mục đích tránh điều không mong muốn.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-238",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "解说",
+   "①学外语有两个好办法：",
+   [
+    "并列",
+    "②一个是多听，",
+    "③一个是多说。"
+   ]
+  ],
+  "explain": "Tổng trước, phân sau: 解说.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-239",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "转折",
+   [
+    "选择",
+    "①我们要么坐火车，",
+    "②要么坐飞机，"
+   ],
+   "③不过坐飞机比较贵。"
+  ],
+  "explain": "“不过” là chuyển ngoặt nhẹ ở tầng ngoài.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-240",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "转折",
+   "①他很想帮忙，",
+   [
+    "并列",
+    "②可是自己没有经验，",
+    "③又怕给别人添麻烦。"
+   ]
+  ],
+  "explain": "“可是” quản cả ② và ③.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-241",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "因果",
+   [
+    "并列",
+    "①这本书内容丰富，",
+    "②语言生动，"
+   ],
+   [
+    "假设",
+    "③所以如果你有时间，",
+    "④就应该读一读。"
+   ]
+  ],
+  "explain": "“所以” quản ③④; bên trong là “如果……就……”.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-242",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "目的",
+   [
+    "并列",
+    "①她一边听录音，",
+    "②一边记笔记，"
+   ],
+   "③以便课后复习。"
+  ],
+  "explain": "①② là hành vi, ③ là mục đích.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-243",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "假设",
+   [
+    "并列",
+    "①如果你不去，",
+    "②他也不去，"
+   ],
+   "③那么活动就只好取消。"
+  ],
+  "explain": "“如果” quản ①②.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-244",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "转折",
+   [
+    "并列",
+    "①尽管困难很多，",
+    "②条件也很差，"
+   ],
+   [
+    "条件",
+    "③但是只要大家齐心，",
+    "④就一定能成功。"
+   ]
+  ],
+  "explain": "Bốn phân câu, hai tầng; “但是” quản ③④.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-245",
+  "topic": "复句层次分析",
+  "type": "complex",
+  "question": "分析这个多重复句的层次和关系",
+  "tree": [
+   "因果",
+   [
+    "递进",
+    "①因为他生病了，",
+    "②而且病得很重，"
+   ],
+   "③所以没来上课。"
+  ],
+  "explain": "Tầng 1 nhân quả, tầng 2 tăng tiến.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-246",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "这个月小店的销量正在大踏步地发展。",
+  "kind": "主语和谓语搭配不当",
+  "answer": "这个月小店的销量正在大幅度地提高。",
+  "explain": "“销量” là số lượng: tăng/giảm, không “发展”.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "bai01-247",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "这次参加比赛的代表由三名学生组成。",
+  "kind": "主语和谓语搭配不当",
+  "answer": "这次参加比赛的代表是三名学生。／这次参加比赛的代表队由三名学生组成。",
+  "explain": "“组成” đòi hỏi chủ ngữ là tập thể.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "bai01-248",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "起床的闹钟是新一天开始的信号。",
+  "kind": "主语和宾语搭配不当",
+  "answer": "闹钟响起是新一天开始的信号。",
+  "explain": "“闹钟” là đồ vật, không thể “是信号”; việc chuông reo mới là tín hiệu.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "bai01-249",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "他挑起了整理资料的任务。",
+  "kind": "动语和宾语搭配不当",
+  "answer": "他承担了整理资料的任务。／他挑起了整理资料的担子。",
+  "explain": "挑起 + 担子; 承担/完成 + 任务.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-250",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "牛奶含蛋白质丰富。",
+  "kind": "动语和宾语搭配不当",
+  "answer": "牛奶含丰富的蛋白质。",
+  "explain": "“含” cần tân ngữ danh từ tính.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-251",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "他沉思了少许，才开口说话。",
+  "kind": "补语和中心语搭配不当",
+  "answer": "他沉思了片刻，才开口说话。",
+  "explain": "“沉思” tính bằng thời gian, không tính bằng số lượng.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-252",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "晚会上演出了合唱、舞蹈、跳高等文艺节目。",
+  "kind": "联合短语的一部分与配对成分搭配不当",
+  "answer": "晚会上演出了合唱、舞蹈等文艺节目。",
+  "explain": "“跳高” không phải tiết mục văn nghệ.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-253",
+  "topic": "搭配不当",
+  "type": "fix",
+  "question": "经过治理，这里基本上根除了污染。",
+  "kind": "状语和中心语搭配不当",
+  "answer": "经过治理，这里基本上消除了污染。／经过治理，这里根除了污染。",
+  "explain": "“基本上” là đại thể, “根除” là triệt để: mâu thuẫn nhau.",
+  "source": "Trang 78"
+ },
+ {
+  "id": "bai01-254",
+  "topic": "成分残缺",
+  "type": "fix",
+  "question": "通过这次比赛，使我增强了信心。",
+  "kind": "主语残缺",
+  "answer": "通过这次比赛，我增强了信心。／这次比赛使我增强了信心。",
+  "explain": "Dùng cả “通过” và “使” làm mất chủ ngữ; bỏ một trong hai.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "bai01-255",
+  "topic": "成分残缺",
+  "type": "fix",
+  "question": "在老师的帮助下，使他很快适应了大学生活。",
+  "kind": "主语残缺",
+  "answer": "在老师的帮助下，他很快适应了大学生活。／老师的帮助使他很快适应了大学生活。",
+  "explain": "Bỏ “在……下” hoặc bỏ “使”.",
+  "source": "Trang 82"
+ },
+ {
+  "id": "bai01-256",
+  "topic": "成分残缺",
+  "type": "fix",
+  "question": "这种水稻产量高，而且更强的抗病能力。",
+  "kind": "谓语残缺",
+  "answer": "这种水稻产量高，而且具有更强的抗病能力。",
+  "explain": "Phân câu sau thiếu động từ “具有”.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-257",
+  "topic": "成分残缺",
+  "type": "fix",
+  "question": "这位医生被授予先进工作者。",
+  "kind": "宾语残缺",
+  "answer": "这位医生被授予先进工作者的称号。",
+  "explain": "Thứ được trao là danh hiệu.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-258",
+  "topic": "成分残缺",
+  "type": "fix",
+  "question": "我们要树立依靠科学发展生产。",
+  "kind": "宾语残缺",
+  "answer": "我们要树立依靠科学发展生产的思想。",
+  "explain": "“树立” chỉ mang tân ngữ danh từ.",
+  "source": "Trang 79"
+ },
+ {
+  "id": "bai01-259",
+  "topic": "成分残缺",
+  "type": "fix",
+  "question": "在今后相当时间内，我们都要重视这个问题。",
+  "kind": "定语残缺不全",
+  "answer": "在今后相当长的时间内，我们都要重视这个问题。",
+  "explain": "“相当” phải đi với “长”.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-260",
+  "topic": "成分多余",
+  "type": "fix",
+  "question": "小明在大家的鼓励下，他终于站了起来。",
+  "kind": "主语多余",
+  "answer": "小明在大家的鼓励下，终于站了起来。",
+  "explain": "“他” lặp chủ ngữ “小明”.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-261",
+  "topic": "成分多余",
+  "type": "fix",
+  "question": "多年的习惯使他对早起感到习以为常。",
+  "kind": "谓语多余",
+  "answer": "多年的习惯使他对早起习以为常。",
+  "explain": "“习以为常” đã làm vị ngữ, thừa “感到”.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "bai01-262",
+  "topic": "成分多余",
+  "type": "fix",
+  "question": "助人为乐是优秀的美德。",
+  "kind": "定语多余",
+  "answer": "助人为乐是美德。",
+  "explain": "“美德” đã bao hàm nghĩa tốt.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "bai01-263",
+  "topic": "成分多余",
+  "type": "fix",
+  "question": "这个问题短期内不可能很快解决。",
+  "kind": "状语多余",
+  "answer": "这个问题短期内不可能解决。／这个问题不可能很快解决。",
+  "explain": "“短期内” và “很快” trùng nghĩa.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "bai01-264",
+  "topic": "成分多余",
+  "type": "fix",
+  "question": "村里最近发生出了一件怪事。",
+  "kind": "补语多余",
+  "answer": "村里最近发生了一件怪事。",
+  "explain": "“发生” đã có nghĩa xuất hiện.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "bai01-265",
+  "topic": "语序不当",
+  "type": "fix",
+  "question": "我国瓷器的出口深受各国顾客欢迎。",
+  "kind": "定语和中心语错位",
+  "answer": "我国出口的瓷器深受各国顾客欢迎。",
+  "explain": "Thứ được yêu thích là đồ sứ, không phải việc xuất khẩu.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "bai01-266",
+  "topic": "语序不当",
+  "type": "fix",
+  "question": "躺在床上，她一连串想起白天发生的事情。",
+  "kind": "定语错放在状语位置",
+  "answer": "躺在床上，她想起白天发生的一连串事情。",
+  "explain": "“一连串” bổ nghĩa cho “事情”.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "bai01-267",
+  "topic": "语序不当",
+  "type": "fix",
+  "question": "爷爷活灵活现讲三国故事。",
+  "kind": "状语错放在补语前的位置（状语、补语错位）",
+  "answer": "爷爷讲三国故事讲得活灵活现。",
+  "explain": "“活灵活现” là kết quả của việc kể nên phải làm bổ ngữ.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "bai01-268",
+  "topic": "语序不当",
+  "type": "fix",
+  "question": "我们要把产量用新技术提高上去。",
+  "kind": "多层状语语序不当",
+  "answer": "我们要用新技术把产量提高上去。",
+  "explain": "Trạng ngữ công cụ đứng trước trạng ngữ đối tượng.",
+  "source": "Trang 76"
+ },
+ {
+  "id": "bai01-269",
+  "topic": "句式杂糅",
+  "type": "fix",
+  "question": "这种路灯靠的是利用太阳能来发电的。",
+  "kind": "两种说法混杂",
+  "answer": "这种路灯靠的是太阳能。／这种路灯是利用太阳能发电的。",
+  "explain": "Trộn “靠的是……” với “是利用……的”.",
+  "source": "Trang 76"
+ },
+ {
+  "id": "bai01-270",
+  "topic": "句式杂糅",
+  "type": "fix",
+  "question": "我们听到他勇救落水儿童的事迹对我们教育很大。",
+  "kind": "前后牵连",
+  "answer": "我们听到他勇救落水儿童的事迹，受到很大教育。",
+  "explain": "Tân ngữ câu trước bị dùng luôn làm chủ ngữ câu sau.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "bai01-271",
+  "topic": "句式杂糅",
+  "type": "fix",
+  "question": "天气越热也要注意锻炼。",
+  "kind": "两种格式杂糅",
+  "answer": "天气越热越要注意锻炼。／天气再热也要注意锻炼。",
+  "explain": "Trộn “越……越……” với “再……也……”.",
+  "source": "Trang 79"
+ },
+ {
+  "id": "bai01-272",
+  "topic": "“把”字句",
+  "type": "fix",
+  "question": "他把自己的想法没有说出来。",
+  "kind": "否定词位置不当",
+  "answer": "他没有把自己的想法说出来。",
+  "explain": "Từ phủ định phải đứng trước “把”.",
+  "source": "Trang 78"
+ },
+ {
+  "id": "bai01-273",
+  "topic": "“被”字句",
+  "type": "fix",
+  "question": "他被困难从来没有吓倒过。",
+  "kind": "能愿动词、否定词位置不当",
+  "answer": "他从来没有被困难吓倒过。",
+  "explain": "Phủ định và phó từ thời gian đặt trước “被”.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-274",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "无论走到哪里，他就带着那本词典。",
+  "kind": "关联词语搭配不当",
+  "answer": "无论走到哪里，他都带着那本词典。",
+  "explain": "“无论” đi với “都/也/总/还”, không đi với “就”.",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-275",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "因为他没有复习，反而考得很差。",
+  "kind": "关联词语搭配不当",
+  "answer": "因为他没有复习，所以考得很差。",
+  "explain": "“因为” nêu nguyên nhân, phải đi với “所以”.",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-276",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "这种茶不仅颜色好看，味道特别清香。",
+  "kind": "缺少必要的关联词语",
+  "answer": "这种茶不仅颜色好看，而且味道特别清香。",
+  "explain": "“不仅” cần “而且” hô ứng.",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-277",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "尽管天气多么冷，他都坚持跑步。",
+  "kind": "错用关联词语",
+  "answer": "不管天气多么冷，他都坚持跑步。／尽管天气这么冷，他还是坚持跑步。",
+  "explain": "“尽管” không đi với “多么”; “不管” mới đi với từ để hỏi/lựa chọn.",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-278",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "不管那里条件十分艰苦，他们还是留了下来。",
+  "kind": "错用关联词语",
+  "answer": "尽管那里条件十分艰苦，他们还是留了下来。",
+  "explain": "“不管” phải đi với nội dung mang tính lựa chọn; ở đây là sự thật nên dùng “尽管”.",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-279",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "她性格内向，不爱说话，所以喜欢吃甜的。",
+  "kind": "滥用关联词语（关联词多余）",
+  "answer": "她性格内向，不爱说话，喜欢吃甜的。",
+  "explain": "Không có quan hệ nhân quả nên bỏ “所以”.",
+  "source": "Trang 102"
+ },
+ {
+  "id": "bai01-280",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "不但他会说汉语，而且会说英语。",
+  "kind": "关联词语位置不对",
+  "answer": "他不但会说汉语，而且会说英语。",
+  "explain": "Hai phân câu cùng chủ ngữ: từ nối đứng sau chủ ngữ.",
+  "source": "Trang 102"
+ },
+ {
+  "id": "bai01-281",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "学校一方面提供场地，另一方面学生自己准备器材。",
+  "kind": "关联词语位置不对",
+  "answer": "一方面学校提供场地，另一方面学生自己准备器材。",
+  "explain": "Hai chủ ngữ khác nhau: từ nối đứng trước chủ ngữ.",
+  "source": "Trang 102"
+ },
+ {
+  "id": "bai01-282",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "我们要遵守规则，了解规则。",
+  "kind": "分句间次序混乱",
+  "answer": "我们要了解规则，遵守规则。",
+  "explain": "Phải hiểu rồi mới tuân thủ được.",
+  "source": "Trang 100"
+ },
+ {
+  "id": "bai01-283",
+  "topic": "复句语病",
+  "type": "fix",
+  "question": "如果不认真学语文，就不会有健康的身体。",
+  "kind": "分句间缺乏逻辑联系",
+  "answer": "如果不认真学语文，就不会有较高的写作能力。",
+  "explain": "Giả thiết và kết quả phải có liên hệ logic.",
+  "source": "Trang 100"
+ },
+ {
+  "id": "bai01-284",
+  "topic": "语素、词和短语",
+  "type": "term",
+  "question": "名词解释：短语",
+  "answer": "由语法上能够搭配的词组合起来、没有句调的语言单位，也叫词组。它比词大，但还不成句。例如“喝热茶”。",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-285",
+  "topic": "语素、词和短语",
+  "type": "term",
+  "question": "名词解释：扩展法",
+  "answer": "在一个单位中间插入别的词，看能不能说、意思变不变，用来区分词和短语。能扩展的是短语（白猫→白的猫），不能扩展的是词（白菜）。",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-286",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：主谓短语",
+  "answer": "由有陈述关系的两个成分组成：前面是主语，说明谈的是谁或什么；后面是谓语，说明主语怎么样或是什么。例如“阳光灿烂”。",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-287",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：动宾短语",
+  "answer": "由有支配、涉及关系的两个成分组成：前面是动语，后面是宾语。例如“盖被子”。",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-288",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：偏正短语",
+  "answer": "由有修饰关系的两部分组成：修饰语在前，中心语在后。分为定中短语（新书）和状中短语（刚回来）。",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-289",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：中补短语",
+  "answer": "由有补充关系的两个成分组成：前面是中心语，后面是补语，有的用“得”连接。例如“学得好”。",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-290",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：联合短语",
+  "answer": "由语法地位平等的两项或几项组成，各项之间有并列、递进、选择等关系。例如“柴米油盐”“讨论并通过”。",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-291",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：连谓短语",
+  "answer": "几个谓词性词语连用，中间没有语音停顿，不用关联词语，也没有五种基本结构关系。例如“上街买菜”。",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-292",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：兼语短语",
+  "answer": "前一个动语的宾语同时又是后一个谓语的主语，由动宾短语和主谓短语套在一起形成。例如“请他进来”，“他”是兼语。",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-293",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：同位短语",
+  "answer": "前后两项词语不同、所指相同，共同作一个成分，又叫复指短语。例如“首都北京”。",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-294",
+  "topic": "短语的结构类型",
+  "type": "term",
+  "question": "名词解释：“的”字短语",
+  "answer": "由助词“的”附在实词或短语后面构成，指称人或事物，是名词性短语，可以作主语、宾语。例如“卖菜的”。",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-295",
+  "topic": "多义短语",
+  "type": "term",
+  "question": "名词解释：多义短语",
+  "answer": "有不止一个意义的短语。多义可能来自结构层次不同、结构关系不同或语义关系不同。例如“进口香水”。",
+  "source": "Trang 9"
+ },
+ {
+  "id": "bai01-296",
+  "topic": "短语的分析",
+  "type": "term",
+  "question": "名词解释：层次分析法",
+  "answer": "逐层找出短语或句子的直接组成成分，并确定它们之间关系的方法。内容是切分和定性，因为尽量一分为二，又叫二分法。",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-297",
+  "topic": "主语",
+  "type": "term",
+  "question": "名词解释：施事主语",
+  "answer": "表示动作、行为发出者的主语，语义结构是“施事+动作”。例如“猫抓老鼠”中的“猫”。",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-298",
+  "topic": "主语",
+  "type": "term",
+  "question": "名词解释：受事主语",
+  "answer": "表示动作、行为所涉及对象的主语，语义结构是“受事+动作”。例如“作业写完了”中的“作业”。",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-299",
+  "topic": "中心语和独立语",
+  "type": "term",
+  "question": "名词解释：独立语",
+  "answer": "身在句内、又不与其他成分发生结构关系、没有配对成分的特殊句子成分，有插入语、称呼语、感叹语、拟声语四种。",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-300",
+  "topic": "句型",
+  "type": "term",
+  "question": "名词解释：句型",
+  "answer": "根据句子的整体结构格局分出来的类，如主谓句、非主谓句。",
+  "source": "Trang 43"
+ },
+ {
+  "id": "bai01-301",
+  "topic": "句类和变式句",
+  "type": "term",
+  "question": "名词解释：句类",
+  "answer": "根据全句的语气分出来的类，有陈述句、疑问句、祈使句、感叹句。",
+  "source": "Trang 56"
+ },
+ {
+  "id": "bai01-302",
+  "topic": "句型",
+  "type": "term",
+  "question": "名词解释：非主谓句",
+  "answer": "分不出主语和谓语的单句，由单个词或主谓短语以外的短语加上句调构成。例如“下雨了！”“好香啊！”。",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-303",
+  "topic": "其他句式",
+  "type": "term",
+  "question": "名词解释：主谓谓语句",
+  "answer": "由主谓短语充当谓语的句子。全句的主语叫大主语，主谓短语里的主语叫小主语。例如“他性格开朗”。",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-304",
+  "topic": "“把”字句",
+  "type": "term",
+  "question": "名词解释：“把”字句",
+  "answer": "在谓语中心词前用介词“把（将）”组成介词短语作状语的主谓句，多数表示处置，又叫处置式。例如“把窗户关上”。",
+  "source": "Trang 47"
+ },
+ {
+  "id": "bai01-305",
+  "topic": "“被”字句",
+  "type": "term",
+  "question": "名词解释：“被”字句",
+  "answer": "在谓语中心词前用“被（给、叫、让）”引出施事，或单用“被”表示被动的主谓句。例如“伞被风吹跑了”。",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-306",
+  "topic": "其他句式",
+  "type": "term",
+  "question": "名词解释：连谓句",
+  "answer": "由连谓短语充当谓语或独立成句的句子，几个谓词可以分别与同一个施事发生关系。例如“他骑车去学校”。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-307",
+  "topic": "其他句式",
+  "type": "term",
+  "question": "名词解释：兼语句",
+  "answer": "由兼语短语充当谓语或独立成句的句子。例如“老师叫我回答问题”。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-308",
+  "topic": "其他句式",
+  "type": "term",
+  "question": "名词解释：双宾句",
+  "answer": "动词后有指人和指事物两层宾语的句子。近宾语一般指人，远宾语一般指事物。例如“他送我一本书”。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-309",
+  "topic": "其他句式",
+  "type": "term",
+  "question": "名词解释：存现句",
+  "answer": "表示何处存在、出现或消失何人何物的句式，分存在句和隐现句。例如“桌上放着一本书”“前面来了一个人”。",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-310",
+  "topic": "句类和变式句",
+  "type": "term",
+  "question": "名词解释：变式句",
+  "answer": "因为修辞或语用需要，省去句法成分或调换成分位置的句子，分为省略句和倒装句。",
+  "source": "Trang 54"
+ },
+ {
+  "id": "bai01-311",
+  "topic": "语法分析",
+  "type": "term",
+  "question": "名词解释：语义指向",
+  "answer": "句法结构中某个成分与另一个成分有语义联系，以及这种联系所指的方向。例如“我只有一个弟弟”，“只”指向“一个弟弟”。",
+  "source": "Trang 66"
+ },
+ {
+  "id": "bai01-312",
+  "topic": "语法分析",
+  "type": "term",
+  "question": "名词解释：语义特征",
+  "answer": "词语在句法结构中互相比较时显出的语义特点。例如“树”有[+生物]，“木头”是[-生物]，所以能说“树死了”，不能说“木头死了”。",
+  "source": "Trang 66"
+ },
+ {
+  "id": "bai01-313",
+  "topic": "复句概说",
+  "type": "term",
+  "question": "名词解释：复句",
+  "answer": "由两个或两个以上意义相关、互不作句法成分的分句，加上贯通全句的句调构成的句子。",
+  "source": "Trang 84"
+ },
+ {
+  "id": "bai01-314",
+  "topic": "复句概说",
+  "type": "term",
+  "question": "名词解释：意合法",
+  "answer": "不用关联词语、直接组合分句的方法。例如“天晴了，我们出发吧”。",
+  "source": "Trang 84"
+ },
+ {
+  "id": "bai01-315",
+  "topic": "复句概说",
+  "type": "term",
+  "question": "名词解释：多重复句",
+  "answer": "有两个或两个以上结构层次的复句，如二重复句、三重复句。",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-316",
+  "topic": "紧缩句",
+  "type": "term",
+  "question": "名词解释：紧缩句",
+  "answer": "由复句紧缩而成的特殊句子：分句间没有语音停顿，有些词语被压缩，但仍有假设、条件等复句关系。例如“一看就懂”。",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-317",
+  "topic": "联合复句",
+  "type": "term",
+  "question": "名词解释：联合复句",
+  "answer": "各分句意义上平等、没有主从之分的复句，分并列、顺承、解说、选择、递进五小类。",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-318",
+  "topic": "偏正复句",
+  "type": "term",
+  "question": "名词解释：偏正复句",
+  "answer": "分句意义有主有从、有正句也有偏句的复句，分条件、假设、因果、目的、转折五小类。",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-319",
+  "topic": "句群",
+  "type": "term",
+  "question": "名词解释：句群",
+  "answer": "由前后连贯、共同表示一个中心意思的几个句子组成的语言单位，又叫句组。",
+  "source": "Trang 104"
+ },
+ {
+  "id": "bai01-320",
+  "topic": "“把”字句",
+  "type": "short",
+  "question": "简述“把”字句的结构特点（四个）。",
+  "answer": "1. 动词一般不单独出现，尤其是单音节动词，后面常有补语、宾语、动态助词，或用重叠式：把茶喝了。\n2. “把”的宾语一般是有定的、已知的：把那本书拿来。\n3. 动词一般有处置性，不用不及物动词、能愿动词、判断动词和“有、没有”等。\n4. 能愿动词、否定词放在“把”前：没有把门关上。",
+  "explain": "Bốn từ khóa: động từ không đứng một mình, 有定, 处置性, vị trí của phủ định/năng nguyện.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-321",
+  "topic": "“被”字句",
+  "type": "short",
+  "question": "简述“被”字句的构成和应用条件。",
+  "answer": "1. 动词一般有处置性，后面多有补语或别的成分；只用一个双音节动词时，前面要有状语。\n2. 主语表示的受事必须是有定的：这本书被他弄丢了。\n3. 能愿动词和表示否定、时间等的副词放在“被”前：他没有被吓倒。",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-322",
+  "topic": "“被”字句",
+  "type": "short",
+  "question": "“把”字句和“被”字句有什么相同点和不同点？",
+  "answer": "相同：动词一般都有处置性，不能只有一个光杆动词；受事一般是有定的；否定词、能愿动词放在“把/被”前。\n不同：“把”引出受事，主语多是施事，是主动句；“被”引出施事，主语是受事，是被动句。“被”字句多带有不如意的色彩。",
+  "explain": "Tổng hợp từ trang 47–50.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-323",
+  "topic": "其他句式",
+  "type": "short",
+  "question": "主谓谓语句有哪五种类型？各举一例。",
+  "answer": "1. 大主语是受事，小主语是施事：这件事大家都赞成。\n2. 大主语是施事，小主语是受事：他什么书都看。\n3. 大主语和小主语有广义的领属关系：她眼睛很大。\n4. 谓语里有复指大主语的成分：这孩子，我也疼他。\n5. 大主语前暗含“对、对于、关于”等介词：这件事我有经验。",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-324",
+  "topic": "其他句式",
+  "type": "short",
+  "question": "兼语句按前一动词的意义可以分为哪几类？各举一例。",
+  "answer": "1. 使令式（请、让、派、叫）：老师让我回答。\n2. 爱恨式（夸、骂、喜欢、嫌）：妈妈夸我懂事。\n3. 选定式（选、称、说）：大家选他当班长。\n4. “有”字式（有、轮）：他有个妹妹很能干。",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-325",
+  "topic": "其他句式",
+  "type": "short",
+  "question": "兼语句和主谓短语作宾语的句子怎么区别？",
+  "answer": "以“我请他来”和“我知道他来”为例：\n1. 停顿和加状语的位置：兼语句第一个动词后不能停顿、不能加状语；主谓短语作宾语时可以（我知道明天他来）。\n2. 动词性质：兼语句的动词多有使令意义，支配人；后者是认知、言说类动词，支配一件事。\n3. 变换：能说“他来，我知道”，不能说“他来，我请”。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-326",
+  "topic": "其他句式",
+  "type": "short",
+  "question": "连谓句和兼语句有什么区别？",
+  "answer": "连谓句的几个谓词可以分别与同一个施事发生关系：他去图书馆借书（去、借都是“他”）。\n兼语句的后一个谓词陈述兼语，不是陈述全句主语：老师叫他回答（“回答”的是“他”）。",
+  "explain": "Điểm mấu chốt: động từ sau do ai làm.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-327",
+  "topic": "其他句式",
+  "type": "short",
+  "question": "简述双宾句的特点。",
+  "answer": "1. 动词有“给出、取进、询问、称说”等意义。\n2. 近宾语一般指人，靠近动词，前面没有停顿；远宾语一般指事物，前面可以有停顿，结构可以比较复杂。\n3. 有的可以变换为非双宾的同义句：他给我一本书→他把那本书给了我。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-328",
+  "topic": "其他句式",
+  "type": "short",
+  "question": "存现句分哪两类？它的三段结构是什么？",
+  "answer": "分为存在句（墙上挂着画）和隐现句（前面来了一个人；村里死了一头牛）。\n前段是处所词语；中段是不及物动词或“有、是”等，常带“着、了”；后段是存现宾语，大都有施事性或不确指性。",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-329",
+  "topic": "补语",
+  "type": "short",
+  "question": "怎样区分补语和宾语？",
+  "answer": "1. 看标记：有助词“得”或能插入“得”的是补语；但“觉得、获得”中的“得”是构词成分。\n2. 看关系，用提问法：回答“什么”的是宾语（爱干净），回答“怎么样”的是补语（扫干净）。\n3. 看词性：名量词短语是宾语（看了三本），动量词短语是补语（看了三次）；表时段的词语用“把”字检验，能提前的是宾语（浪费了三个小时），否则是补语（等了三个小时）。",
+  "explain": "Đây là lỗi hay nhầm nhất khi cắt tầng.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-330",
+  "topic": "补语",
+  "type": "short",
+  "question": "补语按意义分为哪几类？各举一例。",
+  "answer": "结果补语：写错；情态补语：讲得很生动；趋向补语：站起来；数量补语：看三遍、等一天；\n时地补语：生于1990年、来自河内；可能补语：洗得干净、搬不动；程度补语：好极了。",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-331",
+  "topic": "补语",
+  "type": "short",
+  "question": "怎样区分可能补语和情态补语？",
+  "answer": "1. 扩展：补语前能加“很”的是情态补语（写得很好），不能加的是可能补语。\n2. 否定形式不同：可能补语是“写不好”，情态补语是“写得不好”。",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-332",
+  "topic": "定语",
+  "type": "short",
+  "question": "多层定语的一般次序是什么？",
+  "answer": "从最外层算起：领属→时间、处所→量词短语或指示代词→动词性词语、主谓短语→形容词性词语→质料、属性、范围。\n例如：我们学校的一位有经验的优秀语文老师。\n与中心语关系越密切的定语越靠近中心语；量词短语的位置比较灵活。",
+  "source": "Trang 25"
+ },
+ {
+  "id": "bai01-333",
+  "topic": "状语",
+  "type": "short",
+  "question": "多层状语的大致次序是什么？",
+  "answer": "条件→时间→处所→语气→范围→否定→程度→情态→对象。\n例如：他昨天在教室里都热情地跟同学说话。\n次序不很固定，位置不同意思可能不同：都不去／不都去。",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-334",
+  "topic": "短语的分析",
+  "type": "short",
+  "question": "层次分析法的切分要满足哪三个条件？",
+  "answer": "1. 结构上：切出的每一部分都是语法单位（词或短语，或其省略形式）。\n2. 功能上：切出的两部分有语法关系，能够搭配。\n3. 意义上：每部分有意义，合起来符合原意。",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-335",
+  "topic": "短语的分析",
+  "type": "short",
+  "question": "哪些短语不能一分为二？为什么？",
+  "answer": "兼语短语、连谓短语和多项的联合短语。\n兼语同时属于前后两个结构，连谓短语和多项联合短语的各项处在同一层次，所以要多分。",
+  "explain": "Cụm liên vị hoặc liên hợp chỉ có hai hạng mục thì vẫn ra hai phần. Lý do ở dòng hai là phần giải thích thêm.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-336",
+  "topic": "短语的结构类型",
+  "type": "short",
+  "question": "同位短语和联合短语有什么区别？",
+  "answer": "1. 同位短语前后项异名同物；联合短语各项异名异物。\n2. 同位短语中间不能插入虚词；联合短语可以。\n3. 同位短语是名词性的；联合短语有名词性的，也有其他词性的。",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-337",
+  "topic": "多义短语",
+  "type": "short",
+  "question": "造成短语多义的原因有哪些？怎样消除歧义？",
+  "answer": "原因：结构层次不同（三个客人的意见）；结构关系不同（学习文件）；语义关系不同（鱼不吃了）；结构关系和语义关系都不同（咬死了农民的狗）。\n办法：增加实词；增加虚词或改变结构；口语里用轻重音和停顿；依靠上下文。",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-338",
+  "topic": "句型",
+  "type": "short",
+  "question": "名词谓语句受哪些条件限制？",
+  "answer": "1. 只能是肯定句。\n2. 只能是短句。\n3. 一般是口语句式。\n4. 限于说明时间、天气、籍贯、年龄、容貌、数量等。",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-339",
+  "topic": "句型",
+  "type": "short",
+  "question": "非主谓句和省略句有什么区别？",
+  "answer": "非主谓句不需要特定语境就能表达完整的意思，不用补出、也无法确定地补出主语或谓语：下雨了！\n省略句离开语境意思就不清楚，能明确补出省去的成分：（谁来了？）小李。",
+  "source": "Trang 45"
+ },
+ {
+  "id": "bai01-340",
+  "topic": "句类和变式句",
+  "type": "short",
+  "question": "疑问句按结构特点分为哪几类？各举一例。",
+  "answer": "是非问：你明天来吗？\n特指问：你什么时候来？\n选择问：你喝茶还是喝咖啡？\n正反问：你来不来？",
+  "source": "Trang 58"
+ },
+ {
+  "id": "bai01-341",
+  "topic": "语法分析",
+  "type": "short",
+  "question": "句子和短语有什么区别？",
+  "answer": "1. 句子有语气、句调，短语没有。\n2. 句子比短语多一种成分：独立语。\n3. 句子有倒装和省略，短语没有。\n4. 句子是交际单位、动态单位；短语是造句的备用单位、静态单位。",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-342",
+  "topic": "语法分析",
+  "type": "short",
+  "question": "语法分析的三个层面各研究什么？",
+  "answer": "句法分析：找出句法成分、结构关系和句子的类型。\n语义分析：说明动作与施事、受事、工具、处所等的关系，以及语义指向、语义特征。\n语用分析：说明话题、焦点、语境、省略和倒装、语气语调等。",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-343",
+  "topic": "语病的检查和修改",
+  "type": "short",
+  "question": "检查语病有哪些方法？修改语病有哪些原则？",
+  "answer": "方法：朗读法、简缩法、类比法。\n原则：分析和修改相结合；符合原意；保持原句的结构；不要顾此失彼；小改比大改好。",
+  "explain": "Phần nguyên tắc ở trang 79–80.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "bai01-344",
+  "topic": "复句概说",
+  "type": "short",
+  "question": "单句和复句怎么区别？",
+  "answer": "1. 复句有两个或以上的分句，分句之间互不作句法成分；单句的各部分互为句法成分。\n2. 不能只看关联词语：“只有努力的人才能成功”是单句，“只有”强调的是主语。",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-345",
+  "topic": "联合复句",
+  "type": "short",
+  "question": "并列复句和递进复句的主要区别是什么？",
+  "answer": "并列复句的分句意义平等，说明几件事或几个方面；递进复句后一分句比前一分句更进一层。\n形式上主要看关联词语：并列用“既……又……”，递进用“不但……而且……”。递进关系必须用关联词语。",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-346",
+  "topic": "偏正复句",
+  "type": "short",
+  "question": "条件复句和假设复句有什么区别？",
+  "answer": "条件复句的偏句提出条件：只要、只有、无论。\n假设复句的偏句提出假设：如果……就……、即使……也……。",
+  "explain": "Hai loại đều có vế nêu điều kiện, khác ở chỗ vế phụ là điều kiện hay giả thiết.",
+  "source": "Trang 92"
+ },
+ {
+  "id": "bai01-347",
+  "topic": "偏正复句",
+  "type": "short",
+  "question": "“虽然……但是……”和“即使……也……”有什么区别？",
+  "answer": "“虽然”引出已经实现的事实，是转折复句：虽然下雨，但是他来了。\n“即使”引出还没有实现的假设，是假设复句：即使下雨，他也会来。",
+  "source": "Trang 92"
+ },
+ {
+  "id": "bai01-348",
+  "topic": "紧缩句",
+  "type": "short",
+  "question": "紧缩句和连谓句有什么区别？",
+  "answer": "1. 紧缩句常有关联词语（一……就……），连谓句没有。\n2. 紧缩句有假设、条件等复句关系，连谓句没有。\n例如：他一坐下来就看书（紧缩句）；他坐下来看书（连谓句）。",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-349",
+  "topic": "复句语病",
+  "type": "short",
+  "question": "复句中关联词语常见的错误有哪些？",
+  "answer": "1. 搭配不当：无论……就……。\n2. 缺少必要的关联词语：不仅……，（缺“而且”）……。\n3. 错用：尽管……多么……。\n4. 滥用（多余）：没有因果关系却用“所以”。\n5. 位置不对：不但他……，而且……。",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-350",
+  "topic": "复句层次分析",
+  "type": "short",
+  "question": "分析多重复句的步骤是什么？",
+  "answer": "1. 通读全句，确定分句的界限和数目，给分句编号。\n2. 找关联词语，看每个词语管几个分句，找出第一层，写明关系。\n3. 再逐层切分，写明关系，直到每部分都是单个分句。",
+  "source": "Trang 97"
+ },
+ {
+  "id": "bai01-351",
+  "topic": "句群",
+  "type": "short",
+  "question": "句群和复句有什么区别？",
+  "answer": "1. 构成单位不同：句群由句子构成，复句由分句构成。\n2. 关联词语不同：复句中成对使用的关联词语，在句群中大都不能成对使用。",
+  "source": "Trang 104"
+ },
+ {
+  "id": "bai01-352",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“大家的支持”是___短语。",
+  "options": [
+   "主谓",
+   "动宾",
+   "定中",
+   "状中"
+  ],
+  "answer": "定中",
+  "explain": "“大家” + 的 làm định ngữ, “支持” là trung tâm ngữ.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-353",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“马上出发”是___短语。",
+  "options": [
+   "中补",
+   "动宾",
+   "定中",
+   "状中"
+  ],
+  "answer": "状中",
+  "explain": "“马上” bổ nghĩa cho động từ “出发”.",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-354",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“聪明又勤快”是___短语。",
+  "options": [
+   "中补",
+   "同位",
+   "联合",
+   "连谓"
+  ],
+  "answer": "联合",
+  "explain": "Hai tính từ ngang hàng, nối bằng “又”.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-355",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“在仓库里”是___短语。",
+  "options": [
+   "介词",
+   "动宾",
+   "定中",
+   "方位"
+  ],
+  "answer": "介词",
+  "explain": "Giới từ “在” đứng trước “仓库里”.",
+  "source": "Trang 6"
+ },
+ {
+  "id": "bai01-356",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“花瓣似的”是___短语。",
+  "options": [
+   "介词",
+   "方位",
+   "比况",
+   "量词"
+  ],
+  "answer": "比况",
+  "explain": "“似的、一样、一般” tạo cụm so sánh.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-357",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“开车的来了。”中的“开车的”是___。",
+  "options": [
+   "“所”字短语",
+   "“的”字短语",
+   "定中短语",
+   "方位短语"
+  ],
+  "answer": "“的”字短语",
+  "explain": "Chỉ người lái xe, làm chủ ngữ.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-358",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，属于同位短语的是___。",
+  "options": [
+   "咱们学生",
+   "学生宿舍",
+   "学生的书",
+   "老师和学生"
+  ],
+  "answer": "咱们学生",
+  "explain": "“咱们” và “学生” cùng chỉ một nhóm.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-359",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“用筷子吃面”中，介词短语表示动作的___。",
+  "options": [
+   "工具",
+   "施事",
+   "时间",
+   "目的"
+  ],
+  "answer": "工具",
+  "explain": "“用筷子” nêu công cụ.",
+  "source": "Trang 6"
+ },
+ {
+  "id": "bai01-360",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "加上句调能独立成句的短语叫___短语。",
+  "options": [
+   "单义",
+   "固定",
+   "自由",
+   "黏着"
+  ],
+  "answer": "自由",
+  "explain": "Ngược lại là cụm phụ thuộc (黏着短语).",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-361",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "“鱼不吃了”有歧义，因为“鱼”可以是施事，也可以是___。",
+  "options": [
+   "受事",
+   "处所",
+   "工具",
+   "时间"
+  ],
+  "answer": "受事",
+  "explain": "Cá không ăn nữa / không ăn cá nữa.",
+  "source": "Trang 10"
+ },
+ {
+  "id": "bai01-362",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "“老师的回忆”有两种意思，两种意思的___不同。",
+  "options": [
+   "结构层次",
+   "结构类型",
+   "词语次序",
+   "语义关系"
+  ],
+  "answer": "语义关系",
+  "explain": "Đều là cụm chính phụ; “老师” có thể là người nhớ hoặc người được nhớ.",
+  "source": "Trang 10"
+ },
+ {
+  "id": "bai01-363",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "“咬伤了邻居的猫”有两种意思，它们___。",
+  "options": [
+   "只有词类不同",
+   "只有语义关系不同",
+   "只有语气不同",
+   "结构关系和语义关系都不同"
+  ],
+  "answer": "结构关系和语义关系都不同",
+  "explain": "Động tân (mèo bị cắn) hoặc chính phụ (con mèo đã cắn hàng xóm).",
+  "source": "Trang 11"
+ },
+ {
+  "id": "bai01-364",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "“两个朋友送的花瓶”有歧义。要表明送花瓶的人有两个，可以把“两个”换成“___”。",
+  "options": [
+   "两件",
+   "两位",
+   "两只",
+   "两次"
+  ],
+  "answer": "两位",
+  "explain": "“两位” chỉ dùng cho người: phương pháp thay thế.",
+  "source": "Trang 26"
+ },
+ {
+  "id": "bai01-365",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "用层次分析法切分时，不能一分为二的是___短语。",
+  "options": [
+   "主谓",
+   "偏正",
+   "兼语",
+   "动宾"
+  ],
+  "answer": "兼语",
+  "explain": "Cụm kiêm ngữ phải cắt nhiều phần.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-366",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "按本书的切分原则，“不买口红”第一层应切成___。",
+  "options": [
+   "不买口｜红",
+   "不买｜口红",
+   "不｜买口红",
+   "不｜买｜口红"
+  ],
+  "answer": "不｜买口红",
+  "explain": "Gặp trạng + động + tân thì cắt trạng ngữ trước.",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-367",
+  "topic": "语素、词和短语",
+  "type": "mcq",
+  "question": "下列单位中，属于离合词的是___。",
+  "options": [
+   "司令",
+   "洗澡",
+   "白菜",
+   "证明"
+  ],
+  "answer": "洗澡",
+  "explain": "Gộp lại là một từ, mở rộng (洗了个澡) thì tính hai từ.",
+  "source": "Trang 14"
+ },
+ {
+  "id": "bai01-368",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“墙角放着一把伞。”的主语是___。",
+  "options": [
+   "一把伞",
+   "伞",
+   "墙角",
+   "放着"
+  ],
+  "answer": "墙角",
+  "explain": "Câu tồn hiện, nơi chốn làm chủ ngữ.",
+  "source": "Trang 16"
+ },
+ {
+  "id": "bai01-369",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“昨晚我没睡好。”中的“昨晚”是___。",
+  "options": [
+   "主语",
+   "定语",
+   "宾语",
+   "状语"
+  ],
+  "answer": "状语",
+  "explain": "Đã có “我” là đối tượng được trần thuật, nên “昨晚” là trạng ngữ thời gian.",
+  "source": "Trang 16"
+ },
+ {
+  "id": "bai01-370",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“浪费粮食是可耻的。”的主语是___主语。",
+  "options": [
+   "名词性",
+   "处所",
+   "时间",
+   "谓词性"
+  ],
+  "answer": "谓词性",
+  "explain": "“浪费粮食” là cụm động tân.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-371",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“小猫抓破了沙发。”的主语是___主语。",
+  "options": [
+   "中性",
+   "受事",
+   "施事",
+   "谓词性"
+  ],
+  "answer": "施事",
+  "explain": "Mèo thực hiện hành động.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-372",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“他是我的同学。”的主语是___主语。",
+  "options": [
+   "中性",
+   "受事",
+   "施事",
+   "谓词性"
+  ],
+  "answer": "中性",
+  "explain": "“是” không phải động từ hành động.",
+  "source": "Trang 19"
+ },
+ {
+  "id": "bai01-373",
+  "topic": "谓语",
+  "type": "mcq",
+  "question": "“他性格开朗。”的谓语由___短语充当。",
+  "options": [
+   "主谓",
+   "介词",
+   "动宾",
+   "联合"
+  ],
+  "answer": "主谓",
+  "explain": "“性格开朗” là cụm chủ vị làm vị ngữ.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-374",
+  "topic": "谓语",
+  "type": "mcq",
+  "question": "“后天冬至。”的谓语由___词语充当。",
+  "options": [
+   "介词性",
+   "动词性",
+   "名词性",
+   "形容词性"
+  ],
+  "answer": "名词性",
+  "explain": "“冬至” là danh từ.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-375",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“织毛衣”中的“毛衣”是___宾语。",
+  "options": [
+   "原因",
+   "处所",
+   "工具",
+   "结果"
+  ],
+  "answer": "结果",
+  "explain": "Áo len là kết quả của việc đan.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-376",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“回宿舍”中的“宿舍”是___宾语。",
+  "options": [
+   "受事",
+   "处所",
+   "工具",
+   "结果"
+  ],
+  "answer": "处所",
+  "explain": "Nơi trở về.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-377",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“喝大杯”中的“大杯”是___宾语。",
+  "options": [
+   "工具",
+   "施事",
+   "时间",
+   "结果"
+  ],
+  "answer": "工具",
+  "explain": "Uống bằng cốc to, giống “吃大碗”.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-378",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“躲雨”中的“雨”是___宾语。",
+  "options": [
+   "原因",
+   "受事",
+   "处所",
+   "结果"
+  ],
+  "answer": "原因",
+  "explain": "Vì mưa nên trú.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-379",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“寄快件”中的“快件”是___宾语。",
+  "options": [
+   "原因",
+   "处所",
+   "方式",
+   "施事"
+  ],
+  "answer": "方式",
+  "explain": "Gửi theo hình thức chuyển phát nhanh, giống “寄航空”.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-380",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“昨天来了两位客人。”中的“两位客人”是___宾语。",
+  "options": [
+   "受事",
+   "工具",
+   "施事",
+   "结果"
+  ],
+  "answer": "施事",
+  "explain": "Khách là người đến.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-381",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "下列动词中，只能带名词性宾语的是___。",
+  "options": [
+   "估计",
+   "修理",
+   "打算",
+   "认为"
+  ],
+  "answer": "修理",
+  "explain": "修理 + danh từ; ba từ kia mang tân ngữ vị từ tính.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-382",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "下列动词中，只能带谓词性宾语的是___。",
+  "options": [
+   "修理",
+   "打扫",
+   "打算",
+   "采购"
+  ],
+  "answer": "打算",
+  "explain": "打算去, 打算买…",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-383",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，含有描写性定语的是___。",
+  "options": [
+   "三本词典",
+   "昨天的报纸",
+   "木头房子",
+   "绿油油的麦田"
+  ],
+  "answer": "绿油油的麦田",
+  "explain": "Tính từ trạng thái dùng để miêu tả.",
+  "source": "Trang 23"
+ },
+ {
+  "id": "bai01-384",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，含有限制性定语的是___。",
+  "options": [
+   "如飞的列车",
+   "弯弯曲曲的小路",
+   "教学设备",
+   "绿油油的麦田"
+  ],
+  "answer": "教学设备",
+  "explain": "“教学” phân loại thiết bị.",
+  "source": "Trang 22"
+ },
+ {
+  "id": "bai01-385",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“她熬过了一个焦急的下午。”中，“焦急”在语义上指向___。",
+  "options": [
+   "一个",
+   "下午",
+   "她",
+   "熬"
+  ],
+  "answer": "她",
+  "explain": "Người sốt ruột là “她”: định ngữ chỉ ngược.",
+  "source": "Trang 23"
+ },
+ {
+  "id": "bai01-386",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“他有个中国朋友。”中的“中国”表示___。",
+  "options": [
+   "处所",
+   "性质、属性",
+   "数量",
+   "领属"
+  ],
+  "answer": "性质、属性",
+  "explain": "Không có “的” → tính chất; “中国的朋友” → sở hữu.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-387",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，定语由主谓短语充当的是___。",
+  "options": [
+   "一封长信",
+   "他写的信",
+   "新买的信",
+   "朋友的信"
+  ],
+  "answer": "他写的信",
+  "explain": "“他写” là cụm chủ vị.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-388",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“妈妈开心地收下了花。”中，“开心”在语义上指向___。",
+  "options": [
+   "了",
+   "妈妈",
+   "收下",
+   "花"
+  ],
+  "answer": "妈妈",
+  "explain": "Người vui là mẹ.",
+  "source": "Trang 26"
+ },
+ {
+  "id": "bai01-389",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“她在纸上圆圆地画了一个圈。”中，“圆圆”在语义上指向___。",
+  "options": [
+   "圈",
+   "她",
+   "画",
+   "纸"
+  ],
+  "answer": "圈",
+  "explain": "Tương đương “画了一个圆圆的圈”.",
+  "source": "Trang 26"
+ },
+ {
+  "id": "bai01-390",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "下列介词组成的短语作状语时，只能放在句首的是___。",
+  "options": [
+   "从",
+   "关于",
+   "在",
+   "跟"
+  ],
+  "answer": "关于",
+  "explain": "“关于……” luôn đứng đầu câu.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-391",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“大家不都去。”的意思是___。",
+  "options": [
+   "大家都去",
+   "有人去，有人不去",
+   "没有人想去",
+   "谁都不去"
+  ],
+  "answer": "有人去，有人不去",
+  "explain": "So với “都不去” (không ai đi).",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-392",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“电话购票”中的“电话”是___。",
+  "options": [
+   "主语",
+   "定语",
+   "宾语",
+   "状语"
+  ],
+  "answer": "状语",
+  "explain": "Danh từ chỉ cách thức bổ nghĩa cho động từ.",
+  "source": "Trang 26"
+ },
+ {
+  "id": "bai01-393",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“写错了”中的“错”是___补语。",
+  "options": [
+   "数量",
+   "程度",
+   "结果",
+   "趋向"
+  ],
+  "answer": "结果",
+  "explain": "Kết quả của việc viết.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-394",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“小鸟飞出去了。”中的“出去”是___补语。",
+  "options": [
+   "可能",
+   "程度",
+   "结果",
+   "趋向"
+  ],
+  "answer": "趋向",
+  "explain": "Chỉ hướng di chuyển.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-395",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“住了三天”中的“三天”是___补语。",
+  "options": [
+   "数量",
+   "时地",
+   "程度",
+   "结果"
+  ],
+  "answer": "数量",
+  "explain": "Thời lượng: 时量补语 thuộc bổ ngữ số lượng.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-396",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“这些茶叶来自云南。”中的“自云南”是___补语。",
+  "options": [
+   "情态",
+   "数量",
+   "时地",
+   "结果"
+  ],
+  "answer": "时地",
+  "explain": "Cụm giới từ chỉ nơi chốn sau động từ.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-397",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“这种蘑菇吃不得。”中的“不得”是___补语。",
+  "options": [
+   "可能",
+   "情态",
+   "程度",
+   "结果"
+  ],
+  "answer": "可能",
+  "explain": "Nghĩa là không ăn được.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-398",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“今天可把我累坏了。”中的“坏”是___补语。",
+  "options": [
+   "数量",
+   "程度",
+   "结果",
+   "趋向"
+  ],
+  "answer": "程度",
+  "explain": "“坏” hư hóa, chỉ mức độ cao.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-399",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“大家笑起来了。”中的“起来”表示___。",
+  "options": [
+   "向上移动",
+   "完成",
+   "开始",
+   "继续"
+  ],
+  "answer": "开始",
+  "explain": "Nghĩa mở rộng của bổ ngữ xu hướng.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-400",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“请你说下去。”中的“下去”表示___。",
+  "options": [
+   "向下移动",
+   "开始",
+   "结束",
+   "继续"
+  ],
+  "answer": "继续",
+  "explain": "Tiếp tục nói.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-401",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“这个字写得很好。”中的“很好”是___补语。",
+  "options": [
+   "可能",
+   "情态",
+   "程度",
+   "结果"
+  ],
+  "answer": "情态",
+  "explain": "Thêm được “很” nên là tình thái.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-402",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“他拿出一本书来。”中的“出”和“来”是___。",
+  "options": [
+   "一个动词",
+   "两个宾语",
+   "两个状语",
+   "两个补语"
+  ],
+  "answer": "两个补语",
+  "explain": "Có tân ngữ chen giữa thì tính hai bổ ngữ.",
+  "source": "Trang 33"
+ },
+ {
+  "id": "bai01-403",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“我看了三本。”中的“三本”是___。",
+  "options": [
+   "定语",
+   "宾语",
+   "状语",
+   "补语"
+  ],
+  "answer": "宾语",
+  "explain": "Danh lượng từ → tân ngữ.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-404",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“城市的发展”中的“发展”是___中心语。",
+  "options": [
+   "定语",
+   "宾语",
+   "状语",
+   "补语"
+  ],
+  "answer": "定语",
+  "explain": "Động từ vào khung “定+的+X” thì làm trung tâm của định ngữ.",
+  "source": "Trang 33"
+ },
+ {
+  "id": "bai01-405",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“据说，这家店要搬走了。”中的“据说”表示___。",
+  "options": [
+   "呼唤对方",
+   "强调肯定",
+   "总括上文",
+   "消息来源"
+  ],
+  "answer": "消息来源",
+  "explain": "Thành phần xen vào nêu nguồn tin.",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-406",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“看来，他不会来了。”中的“看来”表示___。",
+  "options": [
+   "举例说明",
+   "呼唤对方",
+   "推测估计",
+   "消息来源"
+  ],
+  "answer": "推测估计",
+  "explain": "Suy đoán, giọng nhẹ.",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-407",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“老板，再来一碗面！”中的“老板”是___。",
+  "options": [
+   "主语",
+   "宾语",
+   "感叹语",
+   "称呼语"
+  ],
+  "answer": "称呼语",
+  "explain": "Dùng để gọi đối phương.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "bai01-408",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“唉，又迟到了。”中的“唉”是___。",
+  "options": [
+   "感叹语",
+   "拟声语",
+   "插入语",
+   "称呼语"
+  ],
+  "answer": "感叹语",
+  "explain": "Thán từ sau có dấu phẩy: thành phần độc lập.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "bai01-409",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“轰隆隆，打雷了。”中的“轰隆隆”是___。",
+  "options": [
+   "感叹语",
+   "拟声语",
+   "插入语",
+   "称呼语"
+  ],
+  "answer": "拟声语",
+  "explain": "Mô phỏng âm thanh.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "bai01-410",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“哈哈！太有趣了！”中的“哈哈！”是___。",
+  "options": [
+   "叹词句",
+   "感叹语",
+   "插入语",
+   "称呼语"
+  ],
+  "answer": "叹词句",
+  "explain": "Có dấu chấm than riêng nên là câu độc lập, không phải thành phần của câu.",
+  "source": "Trang 36"
+ },
+ {
+  "id": "bai01-411",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“她的脸红通通的。”是___。",
+  "options": [
+   "动词谓语句",
+   "名词谓语句",
+   "形容词谓语句",
+   "非主谓句"
+  ],
+  "answer": "形容词谓语句",
+  "explain": "Trung tâm vị ngữ là tính từ.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-412",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“小王河南人。”是___。",
+  "options": [
+   "动词谓语句",
+   "名词谓语句",
+   "形容词谓语句",
+   "非主谓句"
+  ],
+  "answer": "名词谓语句",
+  "explain": "Vị ngữ là danh từ chỉ quê quán.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-413",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“多漂亮的晚霞啊！”是___非主谓句。",
+  "options": [
+   "动词性",
+   "名词性",
+   "形容词性",
+   "拟声词"
+  ],
+  "answer": "名词性",
+  "explain": "Trung tâm là “晚霞”.",
+  "source": "Trang 45"
+ },
+ {
+  "id": "bai01-414",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“禁止吸烟！”是___非主谓句。",
+  "options": [
+   "动词性",
+   "叹词",
+   "名词性",
+   "形容词性"
+  ],
+  "answer": "动词性",
+  "explain": "Do cụm động từ tạo thành.",
+  "source": "Trang 45"
+ },
+ {
+  "id": "bai01-415",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“太棒了！”是___非主谓句。",
+  "options": [
+   "动词性",
+   "叹词",
+   "名词性",
+   "形容词性"
+  ],
+  "answer": "形容词性",
+  "explain": "Trung tâm là tính từ “棒”.",
+  "source": "Trang 45"
+ },
+ {
+  "id": "bai01-416",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“形容词谓语句”又叫___句。",
+  "options": [
+   "判断",
+   "叙述",
+   "描写",
+   "祈使"
+  ],
+  "answer": "描写",
+  "explain": "Dùng để miêu tả; câu vị ngữ động từ gọi là 叙述句.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-417",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“这件事，大家都知道。”的大主语是___。",
+  "options": [
+   "受事",
+   "处所",
+   "工具",
+   "施事"
+  ],
+  "answer": "受事",
+  "explain": "“这件事” là đối tượng của “知道”.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-418",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“他一口饭都没吃。”的小主语是___。",
+  "options": [
+   "受事",
+   "处所",
+   "工具",
+   "施事"
+  ],
+  "answer": "受事",
+  "explain": "“一口饭” là đối tượng của “吃”.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-419",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“他骑车去邮局。”中，前一动作表示后一动作的___。",
+  "options": [
+   "原因",
+   "方式",
+   "目的",
+   "结果"
+  ],
+  "answer": "方式",
+  "explain": "Đạp xe là cách thức đi.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-420",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“我陪她逛街。”是___句。",
+  "options": [
+   "主谓谓语",
+   "兼语连谓兼用",
+   "双宾",
+   "存现"
+  ],
+  "answer": "兼语连谓兼用",
+  "explain": "“逛街” là hành động chung của cả hai.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-421",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“妈妈夸我懂事。”是___兼语句。",
+  "options": [
+   "“有”字式",
+   "使令式",
+   "爱恨式",
+   "选定式"
+  ],
+  "answer": "爱恨式",
+  "explain": "Động từ khen chê, yêu ghét.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-422",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“我们选她当班长。”是___兼语句。",
+  "options": [
+   "“有”字式",
+   "使令式",
+   "爱恨式",
+   "选定式"
+  ],
+  "answer": "选定式",
+  "explain": "选, 称… + 当, 为, 做.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-423",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“村里来了一位医生。”表示___。",
+  "options": [
+   "出现",
+   "处置",
+   "存在",
+   "消失"
+  ],
+  "answer": "出现",
+  "explain": "Câu ẩn hiện.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-424",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“老师教我们书法。”的近宾语是___。",
+  "options": [
+   "书法",
+   "我们",
+   "教",
+   "老师"
+  ],
+  "answer": "我们",
+  "explain": "Tân ngữ gần động từ, chỉ người.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-425",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "下列句子中，属于动态存在句的是___。",
+  "options": [
+   "墙上挂着地图。",
+   "天空中飞着一只鹰。",
+   "山上有座庙。",
+   "桌上放着一本书。"
+  ],
+  "answer": "天空中飞着一只鹰。",
+  "explain": "Con chim ưng đang bay; ba câu kia là trạng thái tĩnh.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-426",
+  "topic": "“把”字句",
+  "type": "mcq",
+  "question": "“怎么把孩子病了？”中的“把”表示___。",
+  "options": [
+   "处置",
+   "工具",
+   "比较",
+   "致使"
+  ],
+  "answer": "致使",
+  "explain": "“孩子” là chủ thể của “病”, câu mang nghĩa khiến cho.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-427",
+  "topic": "“把”字句",
+  "type": "mcq",
+  "question": "下列句子中，正确的是___。",
+  "options": [
+   "我把门没有锁上。",
+   "我把门能锁上。",
+   "我把门锁。",
+   "我没有把门锁上。"
+  ],
+  "answer": "我没有把门锁上。",
+  "explain": "Phủ định đặt trước “把”, động từ phải có thành phần đi kèm.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-428",
+  "topic": "“被”字句",
+  "type": "mcq",
+  "question": "下列句子中，正确的是___。",
+  "options": [
+   "他没有被骗。",
+   "他被已经发现了。",
+   "他被应该批评。",
+   "他被没有骗。"
+  ],
+  "answer": "他没有被骗。",
+  "explain": "Phủ định, năng nguyện, thời gian đều đứng trước “被”.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-429",
+  "topic": "“被”字句",
+  "type": "mcq",
+  "question": "“他被表扬了。”中的“被”字句带有___的色彩。",
+  "options": [
+   "不如意",
+   "命令",
+   "如意",
+   "怀疑"
+  ],
+  "answer": "如意",
+  "explain": "Ít gặp nhưng có câu “被” mang nghĩa như ý.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-430",
+  "topic": "“被”字句",
+  "type": "mcq",
+  "question": "“老师批评了他。”变换成“被”字句是___。",
+  "options": [
+   "他把老师批评了。",
+   "他被老师批评了。",
+   "老师把他批评了。",
+   "老师被他批评了。"
+  ],
+  "answer": "他被老师批评了。",
+  "explain": "Thụ thể làm chủ ngữ, tác nhân đứng sau “被”.",
+  "source": "Trang 55"
+ },
+ {
+  "id": "bai01-431",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“我买了条裙子，蓝色的。”是___后置。",
+  "options": [
+   "主语",
+   "定语",
+   "宾语",
+   "状语"
+  ],
+  "answer": "定语",
+  "explain": "“蓝色的” vốn là định ngữ của “裙子”.",
+  "source": "Trang 55"
+ },
+ {
+  "id": "bai01-432",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“他睡了，已经。”是___后置。",
+  "options": [
+   "定语",
+   "状语",
+   "补语",
+   "谓语"
+  ],
+  "answer": "状语",
+  "explain": "“已经” vốn đứng trước “睡”.",
+  "source": "Trang 55"
+ },
+ {
+  "id": "bai01-433",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“你去过上海吗？”是___。",
+  "options": [
+   "是非问",
+   "正反问",
+   "特指问",
+   "选择问"
+  ],
+  "answer": "是非问",
+  "explain": "Trả lời bằng có/không.",
+  "source": "Trang 58"
+ },
+ {
+  "id": "bai01-434",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“谁拿走了我的伞？”是___。",
+  "options": [
+   "是非问",
+   "正反问",
+   "特指问",
+   "选择问"
+  ],
+  "answer": "特指问",
+  "explain": "Có đại từ nghi vấn thực sự để hỏi.",
+  "source": "Trang 58"
+ },
+ {
+  "id": "bai01-435",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“你喝茶还是喝咖啡？”是___。",
+  "options": [
+   "是非问",
+   "正反问",
+   "特指问",
+   "选择问"
+  ],
+  "answer": "选择问",
+  "explain": "Dùng “还是” nối.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-436",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“他会唱歌，是不是？”是___。",
+  "options": [
+   "是非问",
+   "正反问",
+   "特指问",
+   "选择问"
+  ],
+  "answer": "正反问",
+  "explain": "Câu hỏi phụ thêm (附加问) thuộc chính phản.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-437",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“你想吃点儿什么吗？”是___。",
+  "options": [
+   "是非问",
+   "正反问",
+   "特指问",
+   "选择问"
+  ],
+  "answer": "是非问",
+  "explain": "“什么” dùng hư chỉ, cuối câu có “吗”.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-438",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“难道我会骗你吗？”是___。",
+  "options": [
+   "反问句",
+   "祈使句",
+   "设问句",
+   "询问句"
+  ],
+  "answer": "反问句",
+  "explain": "Không có nghi vấn, không cần trả lời.",
+  "source": "Trang 60"
+ },
+ {
+  "id": "bai01-439",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“什么是幸福？幸福就是有事可做。”用了___。",
+  "options": [
+   "反问句",
+   "感叹句",
+   "祈使句",
+   "设问句"
+  ],
+  "answer": "设问句",
+  "explain": "Tự hỏi tự đáp.",
+  "source": "Trang 60"
+ },
+ {
+  "id": "bai01-440",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“别出声！”是___。",
+  "options": [
+   "感叹句",
+   "疑问句",
+   "祈使句",
+   "陈述句"
+  ],
+  "answer": "祈使句",
+  "explain": "Yêu cầu không làm gì.",
+  "source": "Trang 61"
+ },
+ {
+  "id": "bai01-441",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“这里的夜景真美啊！”是___。",
+  "options": [
+   "感叹句",
+   "疑问句",
+   "祈使句",
+   "陈述句"
+  ],
+  "answer": "感叹句",
+  "explain": "Tình cảm mạnh, cuối câu dấu chấm than.",
+  "source": "Trang 62"
+ },
+ {
+  "id": "bai01-442",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“他不敢不来。”的意思是___。",
+  "options": [
+   "他不想来",
+   "他只好来",
+   "他敢来",
+   "他没有来"
+  ],
+  "answer": "他只好来",
+  "explain": "Phủ định kép này không bằng khẳng định đơn giản.",
+  "source": "Trang 57"
+ },
+ {
+  "id": "bai01-443",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“大家无不高兴。”的意思是___。",
+  "options": [
+   "大家都不高兴",
+   "大家都高兴",
+   "有人不高兴",
+   "没有人高兴"
+  ],
+  "answer": "大家都高兴",
+  "explain": "“无不” nhấn mạnh hơn khẳng định thường.",
+  "source": "Trang 58"
+ },
+ {
+  "id": "bai01-444",
+  "topic": "语法分析",
+  "type": "mcq",
+  "question": "能说“花死了”，不能说“桌子死了”，这可以用___来解释。",
+  "options": [
+   "句类",
+   "语义特征",
+   "语序",
+   "语气"
+  ],
+  "answer": "语义特征",
+  "explain": "“花” [+生物], “桌子” [-生物].",
+  "source": "Trang 66"
+ },
+ {
+  "id": "bai01-445",
+  "topic": "语法分析",
+  "type": "mcq",
+  "question": "“他只有一个妹妹。”中，“只”在语义上指向___。",
+  "options": [
+   "一个妹妹",
+   "他",
+   "全句",
+   "有"
+  ],
+  "answer": "一个妹妹",
+  "explain": "Phạm vi giới hạn là số em gái.",
+  "source": "Trang 66"
+ },
+ {
+  "id": "bai01-446",
+  "topic": "语法分析",
+  "type": "mcq",
+  "question": "句子有、短语没有的是___。",
+  "options": [
+   "主语",
+   "句调",
+   "宾语",
+   "补语"
+  ],
+  "answer": "句调",
+  "explain": "Câu có ngữ khí, ngữ điệu.",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-447",
+  "topic": "语法分析",
+  "type": "mcq",
+  "question": "说明句子的话题和焦点，属于___分析。",
+  "options": [
+   "句法",
+   "层次",
+   "语义",
+   "语用"
+  ],
+  "answer": "语用",
+  "explain": "Liên quan người dùng và ngữ cảnh.",
+  "source": "Trang 65"
+ },
+ {
+  "id": "bai01-448",
+  "topic": "语序不当",
+  "type": "mcq",
+  "question": "“我国茶叶的出口很受欢迎。”的语病是___。",
+  "options": [
+   "主语残缺",
+   "句式杂糅",
+   "定语和中心语错位",
+   "宾语残缺"
+  ],
+  "answer": "定语和中心语错位",
+  "explain": "Nên sửa: 我国出口的茶叶很受欢迎.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "bai01-449",
+  "topic": "语序不当",
+  "type": "mcq",
+  "question": "“我一连串想起今天发生的事情。”的语病是___。",
+  "options": [
+   "主语残缺",
+   "定语错放在状语位置",
+   "状语错放在定语位置",
+   "补语多余"
+  ],
+  "answer": "定语错放在状语位置",
+  "explain": "“一连串” phải bổ nghĩa cho “事情”.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "bai01-450",
+  "topic": "句式杂糅",
+  "type": "mcq",
+  "question": "“这种车靠的是利用电来驱动的。”的语病是___。",
+  "options": [
+   "两种说法混杂",
+   "主语残缺",
+   "前后牵连",
+   "定语多余"
+  ],
+  "answer": "两种说法混杂",
+  "explain": "Trộn “靠的是电” và “是利用电来驱动的”.",
+  "source": "Trang 76"
+ },
+ {
+  "id": "bai01-451",
+  "topic": "句式杂糅",
+  "type": "mcq",
+  "question": "“我听到他救人的事迹对我教育很大。”的语病是___。",
+  "options": [
+   "主语多余",
+   "前后牵连",
+   "定语多余",
+   "宾语残缺"
+  ],
+  "answer": "前后牵连",
+  "explain": "Tân ngữ câu trước dùng luôn làm chủ ngữ câu sau.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "bai01-452",
+  "topic": "成分多余",
+  "type": "mcq",
+  "question": "“家里发生出一件怪事。”的语病是___。",
+  "options": [
+   "主语多余",
+   "宾语残缺",
+   "状语多余",
+   "补语多余"
+  ],
+  "answer": "补语多余",
+  "explain": "“发生” không cần “出”.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "bai01-453",
+  "topic": "成分残缺",
+  "type": "mcq",
+  "question": "“这种玉米产量高，而且更强的抗病能力。”的语病是___。",
+  "options": [
+   "主语残缺",
+   "定语多余",
+   "宾语残缺",
+   "谓语残缺"
+  ],
+  "answer": "谓语残缺",
+  "explain": "Thiếu “具有”.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-454",
+  "topic": "成分残缺",
+  "type": "mcq",
+  "question": "下列句子中，没有语病的是___。",
+  "options": [
+   "在朋友的帮助下，使我进步了。",
+   "在朋友的帮助下，我进步了。",
+   "由于朋友的帮助，使我进步了。",
+   "通过朋友的帮助，使我进步了。"
+  ],
+  "answer": "在朋友的帮助下，我进步了。",
+  "explain": "Ba câu kia thiếu chủ ngữ vì dùng “使”.",
+  "source": "Trang 82"
+ },
+ {
+  "id": "bai01-455",
+  "topic": "语病的检查和修改",
+  "type": "mcq",
+  "question": "仿照原句造几个结构相同的句子来比较，这种检查语病的方法叫___法。",
+  "options": [
+   "扩展",
+   "朗读",
+   "简缩",
+   "类比"
+  ],
+  "answer": "类比",
+  "explain": "So với các câu mô phỏng.",
+  "source": "Trang 78"
+ },
+ {
+  "id": "bai01-456",
+  "topic": "语病的检查和修改",
+  "type": "mcq",
+  "question": "把句子清楚地念出来找毛病，这种方法叫___法。",
+  "options": [
+   "扩展",
+   "朗读",
+   "简缩",
+   "类比"
+  ],
+  "answer": "朗读",
+  "explain": "Dùng cảm giác tai nghe.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "bai01-457",
+  "topic": "语病的检查和修改",
+  "type": "mcq",
+  "question": "修改病句时，应该___。",
+  "options": [
+   "增加原句没有的意思",
+   "尽量大改",
+   "改变原句的结构",
+   "符合原意"
+  ],
+  "answer": "符合原意",
+  "explain": "Giữ ý, giữ cấu trúc, sửa càng ít càng tốt.",
+  "source": "Trang 79"
+ },
+ {
+  "id": "bai01-458",
+  "topic": "复句概说",
+  "type": "mcq",
+  "question": "“只有努力的人才能成功。”是___。",
+  "options": [
+   "假设复句",
+   "单句",
+   "条件复句",
+   "紧缩句"
+  ],
+  "answer": "单句",
+  "explain": "“只有努力的人” là chủ ngữ.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-459",
+  "topic": "复句概说",
+  "type": "mcq",
+  "question": "下列各类中，不属于联合复句的是___复句。",
+  "options": [
+   "假设",
+   "并列",
+   "选择",
+   "递进"
+  ],
+  "answer": "假设",
+  "explain": "Giả thiết thuộc câu phức chính phụ.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-460",
+  "topic": "复句概说",
+  "type": "mcq",
+  "question": "下列各类中，不属于偏正复句的是___复句。",
+  "options": [
+   "因果",
+   "条件",
+   "目的",
+   "递进"
+  ],
+  "answer": "递进",
+  "explain": "Tăng tiến thuộc câu phức liên hợp.",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-461",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "“她不是生气，而是担心。”是___复句。",
+  "options": [
+   "并列",
+   "转折",
+   "选择",
+   "递进"
+  ],
+  "answer": "并列",
+  "explain": "不是A，而是B: song song đối lập.",
+  "source": "Trang 86"
+ },
+ {
+  "id": "bai01-462",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "“他放下书包，然后去洗手。”是___复句。",
+  "options": [
+   "并列",
+   "解说",
+   "递进",
+   "顺承"
+  ],
+  "answer": "顺承",
+  "explain": "Hành động nối tiếp.",
+  "source": "Trang 86"
+ },
+ {
+  "id": "bai01-463",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "“学语言有两个办法：一是多听，二是多说。”是___复句。",
+  "options": [
+   "并列",
+   "解说",
+   "选择",
+   "顺承"
+  ],
+  "answer": "解说",
+  "explain": "Tổng trước phân sau.",
+  "source": "Trang 87"
+ },
+ {
+  "id": "bai01-464",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "“他不但会弹琴，而且会作曲。”是___复句。",
+  "options": [
+   "并列",
+   "选择",
+   "递进",
+   "顺承"
+  ],
+  "answer": "递进",
+  "explain": "Ý sau tiến thêm một bậc.",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-465",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "“小孩子尚且懂这个道理，何况大人呢？”是___关系。",
+  "options": [
+   "一般递进",
+   "对举并列",
+   "弱转",
+   "衬托递进"
+  ],
+  "answer": "衬托递进",
+  "explain": "尚且……何况……: vế trước làm nền.",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-466",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "“宁可走路，也不坐他的车。”属于___。",
+  "options": [
+   "二者选一",
+   "先取后舍",
+   "先舍后取",
+   "数者选一"
+  ],
+  "answer": "先取后舍",
+  "explain": "Chọn A bỏ B.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-467",
+  "topic": "联合复句",
+  "type": "mcq",
+  "question": "“与其等他，不如先走。”属于___。",
+  "options": [
+   "二者选一",
+   "先取后舍",
+   "先舍后取",
+   "数者选一"
+  ],
+  "answer": "先舍后取",
+  "explain": "Bỏ A chọn B.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-468",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“只有用热水泡，茶才香。”中，偏句提出的是___。",
+  "options": [
+   "假设",
+   "充足条件",
+   "必要条件",
+   "无条件"
+  ],
+  "answer": "必要条件",
+  "explain": "Thiếu điều kiện này thì không có kết quả.",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-469",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“只要按时吃饭，胃就不会疼。”中，偏句提出的是___。",
+  "options": [
+   "充足条件",
+   "原因",
+   "必要条件",
+   "无条件"
+  ],
+  "answer": "充足条件",
+  "explain": "Có điều kiện này là đủ.",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-470",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“哪怕只剩一个人，我们也要演完。”是___复句。",
+  "options": [
+   "假设",
+   "因果",
+   "条件",
+   "目的"
+  ],
+  "answer": "假设",
+  "explain": "哪怕……也……: giả thiết trái chiều.",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-471",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“他起晚了，以致误了火车。”是___复句。",
+  "options": [
+   "假设",
+   "因果",
+   "目的",
+   "转折"
+  ],
+  "answer": "因果",
+  "explain": "“以致” dẫn ra kết quả không mong muốn.",
+  "source": "Trang 93"
+ },
+ {
+  "id": "bai01-472",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“早点儿出发，省得路上堵车。”是___复句。",
+  "options": [
+   "假设",
+   "因果",
+   "条件",
+   "目的"
+  ],
+  "answer": "目的",
+  "explain": "“省得”: mục đích tránh điều gì.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-473",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“这双鞋很好看，只是有点儿贵。”的转折属于___。",
+  "options": [
+   "弱转",
+   "让步",
+   "轻转",
+   "重转"
+  ],
+  "answer": "弱转",
+  "explain": "只是, 不过, 倒: chuyển ngoặt yếu.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-474",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“既然产品好用，就一定畅销。”是___因果。",
+  "options": [
+   "假设",
+   "并列",
+   "推论",
+   "说明"
+  ],
+  "answer": "推论",
+  "explain": "既然……就……: suy luận.",
+  "source": "Trang 93"
+ },
+ {
+  "id": "bai01-475",
+  "topic": "紧缩句",
+  "type": "mcq",
+  "question": "“不问不知道。”的两个部分之间是___关系。",
+  "options": [
+   "假设",
+   "并列",
+   "目的",
+   "转折"
+  ],
+  "answer": "假设",
+  "explain": "Nếu không hỏi thì không biết.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-476",
+  "topic": "紧缩句",
+  "type": "mcq",
+  "question": "“想哭又不敢哭。”的两个部分之间是___关系。",
+  "options": [
+   "假设",
+   "条件",
+   "目的",
+   "转折"
+  ],
+  "answer": "转折",
+  "explain": "Muốn khóc nhưng không dám.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "bai01-477",
+  "topic": "紧缩句",
+  "type": "mcq",
+  "question": "“她坐下来看书。”是___。",
+  "options": [
+   "兼语句",
+   "双宾句",
+   "紧缩句",
+   "连谓句"
+  ],
+  "answer": "连谓句",
+  "explain": "Không có từ nối, chỉ là hai hành động liên tiếp.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-478",
+  "topic": "复句层次分析",
+  "type": "mcq",
+  "question": "“天黑了，路又滑，所以我们走得很慢。”第一层是___关系。",
+  "options": [
+   "因果",
+   "并列",
+   "条件",
+   "转折"
+  ],
+  "answer": "因果",
+  "explain": "“所以” tách ①② với ③.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-479",
+  "topic": "复句层次分析",
+  "type": "mcq",
+  "question": "“风很大，雨也很大，所以航班取消了。”第二层是___关系。",
+  "options": [
+   "因果",
+   "并列",
+   "递进",
+   "顺承"
+  ],
+  "answer": "并列",
+  "explain": "Bên trong nhóm nguyên nhân: gió và mưa song song.",
+  "source": "Trang 96"
+ },
+ {
+  "id": "bai01-480",
+  "topic": "复句语病",
+  "type": "mcq",
+  "question": "“虽然他很累，所以坚持工作。”的语病是___。",
+  "options": [
+   "关联词语位置不对",
+   "关联词语多余",
+   "关联词语搭配不当",
+   "分句次序混乱"
+  ],
+  "answer": "关联词语搭配不当",
+  "explain": "“虽然” phải đi với “但是”.",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-481",
+  "topic": "复句语病",
+  "type": "mcq",
+  "question": "下列句子中，关联词语位置正确的是___。",
+  "options": [
+   "不但她会唱歌，而且会跳舞。",
+   "她不但会唱歌，而且会跳舞。",
+   "她会不但唱歌，而且会跳舞。",
+   "她会唱歌不但，而且会跳舞。"
+  ],
+  "answer": "她不但会唱歌，而且会跳舞。",
+  "explain": "Cùng chủ ngữ thì từ nối đứng sau chủ ngữ.",
+  "source": "Trang 102"
+ },
+ {
+  "id": "bai01-482",
+  "topic": "复句语病",
+  "type": "mcq",
+  "question": "___天气这么冷，他还是去游泳了。",
+  "options": [
+   "不管",
+   "只要",
+   "尽管",
+   "除非"
+  ],
+  "answer": "尽管",
+  "explain": "Trời lạnh là sự thật, có “这么” nên dùng “尽管”.",
+  "source": "Trang 101"
+ },
+ {
+  "id": "bai01-483",
+  "topic": "定语",
+  "type": "fill",
+  "question": "这是妹妹___书包。（trợ từ đánh dấu định ngữ）",
+  "answer": [
+   "的"
+  ],
+  "explain": "“的” đánh dấu định ngữ sở hữu.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-484",
+  "topic": "状语",
+  "type": "fill",
+  "question": "他一动___动地坐在窗边。（không nhúc nhích）",
+  "answer": [
+   "不"
+  ],
+  "explain": "Cụm từ “一动不动” làm trạng ngữ.",
+  "source": "Trang 26"
+ },
+ {
+  "id": "bai01-485",
+  "topic": "补语",
+  "type": "fill",
+  "question": "箱子太重了，我一个人搬___动。（không nổi）",
+  "answer": [
+   "不"
+  ],
+  "explain": "Bổ ngữ khả năng dạng phủ định.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-486",
+  "topic": "补语",
+  "type": "fill",
+  "question": "这件事很重要，大意不___。（không được chủ quan）",
+  "answer": [
+   "得"
+  ],
+  "explain": "“不得” làm bổ ngữ khả năng.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-487",
+  "topic": "补语",
+  "type": "fill",
+  "question": "听到这个消息，大家高兴极___。",
+  "answer": [
+   "了"
+  ],
+  "explain": "“极” làm bổ ngữ mức độ bắt buộc có “了”.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-488",
+  "topic": "补语",
+  "type": "fill",
+  "question": "你唱得很好，别停，接着唱___吧！（tiếp tục）",
+  "answer": [
+   "下去"
+  ],
+  "explain": "“下去” biểu thị tiếp tục.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-489",
+  "topic": "补语",
+  "type": "fill",
+  "question": "鲁迅生___1881年。（giới từ, văn viết）",
+  "answer": [
+   "于"
+  ],
+  "explain": "Cụm giới từ làm bổ ngữ thời gian.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-490",
+  "topic": "补语",
+  "type": "fill",
+  "question": "昨天我去了两___邮局。（lần đi）",
+  "answer": [
+   "趟",
+   "次",
+   "回"
+  ],
+  "explain": "Động lượng từ làm bổ ngữ.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-491",
+  "topic": "中心语和独立语",
+  "type": "fill",
+  "question": "___，这条河以前很清。（nghe nói）",
+  "answer": [
+   "听说",
+   "据说"
+  ],
+  "explain": "Thành phần xen vào nêu nguồn tin.",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-492",
+  "topic": "其他句式",
+  "type": "fill",
+  "question": "他太忙了，一口水___没喝。（cũng, đều）",
+  "answer": [
+   "都",
+   "也"
+  ],
+  "explain": "“一……都/也没……” nhấn mạnh.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-493",
+  "topic": "“被”字句",
+  "type": "fill",
+  "question": "他让人家___骗了。（trợ từ khẩu ngữ）",
+  "answer": [
+   "给"
+  ],
+  "explain": "Khẩu ngữ: 让/叫……给…….",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-494",
+  "topic": "“被”字句",
+  "type": "fill",
+  "question": "一切困难都将被我们___战胜。（trợ từ văn viết）",
+  "answer": [
+   "所"
+  ],
+  "explain": "Văn viết: 被……所…….",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-495",
+  "topic": "其他句式",
+  "type": "fill",
+  "question": "山脚下___一座小庙。（có）",
+  "answer": [
+   "有"
+  ],
+  "explain": "Câu tồn tại dùng “有”.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-496",
+  "topic": "其他句式",
+  "type": "fill",
+  "question": "大家选她___班长。（làm）",
+  "answer": [
+   "当",
+   "做",
+   "为",
+   "作",
+   "担任",
+   "当了",
+   "做了"
+  ],
+  "explain": "Câu kiêm ngữ loại 选定式.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-497",
+  "topic": "句类和变式句",
+  "type": "fill",
+  "question": "你明天去上班___？（câu hỏi 是非问）",
+  "answer": [
+   "吗"
+  ],
+  "explain": "“吗” chỉ dùng trong câu hỏi phải trái.",
+  "source": "Trang 58"
+ },
+ {
+  "id": "bai01-498",
+  "topic": "句类和变式句",
+  "type": "fill",
+  "question": "我非把这件事弄清楚___可。",
+  "answer": [
+   "不"
+  ],
+  "explain": "“非……不可”: nhất định phải.",
+  "source": "Trang 57"
+ },
+ {
+  "id": "bai01-499",
+  "topic": "联合复句",
+  "type": "fill",
+  "question": "不是你记错了，___是我说错了。（mà là）",
+  "answer": [
+   "而"
+  ],
+  "explain": "不是……而是…….",
+  "source": "Trang 86"
+ },
+ {
+  "id": "bai01-500",
+  "topic": "联合复句",
+  "type": "fill",
+  "question": "他刚进门，___听见电话响了。（liền）",
+  "answer": [
+   "就",
+   "便"
+  ],
+  "explain": "刚A，就B: nối tiếp.",
+  "source": "Trang 86"
+ },
+ {
+  "id": "bai01-501",
+  "topic": "联合复句",
+  "type": "fill",
+  "question": "她既是我的老师，___是我的朋友。（vừa… vừa…）",
+  "answer": [
+   "又",
+   "也"
+  ],
+  "explain": "既……又/也…….",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-502",
+  "topic": "联合复句",
+  "type": "fill",
+  "question": "他不但没生气，___笑了起来。（ngược lại）",
+  "answer": [
+   "反而",
+   "反倒"
+  ],
+  "explain": "不但不A，反而B.",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-503",
+  "topic": "联合复句",
+  "type": "fill",
+  "question": "小学生尚且会做，___大学生呢？（huống chi）",
+  "answer": [
+   "何况"
+  ],
+  "explain": "尚且A，何况B.",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-504",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "只要你开口，我___帮你。（thì）",
+  "answer": [
+   "就",
+   "便"
+  ],
+  "explain": "只要……就…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-505",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "除非你亲自去请，___他不会来。（nếu không thì）",
+  "answer": [
+   "否则",
+   "不然",
+   "要不然",
+   "要不"
+  ],
+  "explain": "除非……否则…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-506",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "无论结果怎样，我们___接受。（đều）",
+  "answer": [
+   "都",
+   "也"
+  ],
+  "explain": "无论……都…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-507",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "即使再忙，他___会给家里打电话。（vẫn）",
+  "answer": [
+   "也",
+   "还",
+   "还是",
+   "仍",
+   "仍然"
+  ],
+  "explain": "即使……也…….",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-508",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "把伞带上，___淋雨。（để khỏi）",
+  "answer": [
+   "免得",
+   "省得",
+   "以免",
+   "以防",
+   "避免"
+  ],
+  "explain": "Mục đích tránh điều không mong muốn.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-509",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "老师讲得很慢，___大家记笔记。（để tiện, để cho）",
+  "answer": [
+   "以便",
+   "好让",
+   "以便于",
+   "便于"
+  ],
+  "explain": "Mục đích mong muốn.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-510",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "虽然只见过一面，___我还记得她。（nhưng）",
+  "answer": [
+   "但是",
+   "但",
+   "可是",
+   "可",
+   "然而",
+   "不过"
+  ],
+  "explain": "虽然……但是…….",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-511",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "他之所以成绩好，是___他每天复习。（bởi vì）",
+  "answer": [
+   "因为",
+   "由于"
+  ],
+  "explain": "之所以A，是因为B.",
+  "source": "Trang 92"
+ },
+ {
+  "id": "bai01-512",
+  "topic": "偏正复句",
+  "type": "fill",
+  "question": "___你已经决定了，我就不多说了。（đã… thì）",
+  "answer": [
+   "既然"
+  ],
+  "explain": "既然……就…….",
+  "source": "Trang 93"
+ },
+ {
+  "id": "bai01-513",
+  "topic": "紧缩句",
+  "type": "fill",
+  "question": "这个字很简单，一学___会。",
+  "answer": [
+   "就"
+  ],
+  "explain": "一……就…….",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-514",
+  "topic": "复句语病",
+  "type": "fill",
+  "question": "天气越冷，___要注意锻炼。（càng）",
+  "answer": [
+   "越"
+  ],
+  "explain": "越……越…….",
+  "source": "Trang 79"
+ },
+ {
+  "id": "bai01-515",
+  "topic": "语病的检查和修改",
+  "type": "fill",
+  "question": "她有___个妹妹，都上小学。（2）",
+  "answer": [
+   "两"
+  ],
+  "explain": "Trước lượng từ chỉ cá thể dùng “两”, không dùng “二”.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "bai01-516",
+  "topic": "成分残缺",
+  "type": "fill",
+  "question": "“通过学习，使我提高了认识。”如果保留“通过”，就要删去“___”。",
+  "answer": [
+   "使"
+  ],
+  "explain": "Bỏ “使” thì “我” làm chủ ngữ.",
+  "source": "Trang 82"
+ },
+ {
+  "id": "bai01-517",
+  "topic": "短语的结构类型",
+  "type": "word_bank",
+  "question": "他木头___站在门口。",
+  "bank": [
+   "似的",
+   "所",
+   "把",
+   "被"
+  ],
+  "answer": "似的",
+  "explain": "Cụm so sánh làm trạng ngữ.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-518",
+  "topic": "短语的结构类型",
+  "type": "word_bank",
+  "question": "大家___需要的材料都准备好了。",
+  "bank": [
+   "得",
+   "所",
+   "把",
+   "被"
+  ],
+  "answer": "所",
+  "explain": "“所” + động từ + 的.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-519",
+  "topic": "短语的结构类型",
+  "type": "word_bank",
+  "question": "她___毛笔写信。",
+  "bank": [
+   "向",
+   "把",
+   "用",
+   "被"
+  ],
+  "answer": "用",
+  "explain": "“用” nêu công cụ.",
+  "source": "Trang 6"
+ },
+ {
+  "id": "bai01-520",
+  "topic": "短语的结构类型",
+  "type": "word_bank",
+  "question": "我们要___先进工作者学习。",
+  "bank": [
+   "向",
+   "把",
+   "给以",
+   "被"
+  ],
+  "answer": "向",
+  "explain": "“向” nêu đối tượng.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-521",
+  "topic": "短语的结构类型",
+  "type": "word_bank",
+  "question": "今天___昨天暖和得多。",
+  "bank": [
+   "向",
+   "把",
+   "比",
+   "被"
+  ],
+  "answer": "比",
+  "explain": "“比” nêu đối tượng so sánh.",
+  "source": "Trang 6"
+ },
+ {
+  "id": "bai01-522",
+  "topic": "状语",
+  "type": "word_bank",
+  "question": "___这段历史，我们了解得不多。",
+  "bank": [
+   "关于",
+   "把",
+   "比",
+   "被"
+  ],
+  "answer": "关于",
+  "explain": "“关于” đặt đầu câu.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-523",
+  "topic": "状语",
+  "type": "word_bank",
+  "question": "他___地打开了礼物。",
+  "bank": [
+   "小心翼翼",
+   "很",
+   "极",
+   "非常"
+  ],
+  "answer": "小心翼翼",
+  "explain": "Phó từ mức độ không đứng một mình trước “地”.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-524",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "天渐渐暗___了。",
+  "bank": [
+   "上去",
+   "下来",
+   "出来",
+   "进去"
+  ],
+  "answer": "下来",
+  "explain": "“下来” chỉ trạng thái bắt đầu và phát triển dần.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-525",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "时间还早，我们继续讨论___。",
+  "bank": [
+   "上来",
+   "下去",
+   "出来",
+   "起来"
+  ],
+  "answer": "下去",
+  "explain": "“下去” chỉ tiếp tục.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-526",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "听了这个笑话，大家都笑___了。",
+  "bank": [
+   "上去",
+   "下去",
+   "起来",
+   "过去"
+  ],
+  "answer": "起来",
+  "explain": "“起来” chỉ bắt đầu.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-527",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "一到冬天，我就冷得___。",
+  "bank": [
+   "很",
+   "极",
+   "透",
+   "非常"
+  ],
+  "answer": "很",
+  "explain": "Bổ ngữ mức độ sau “得” dùng “很”.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-528",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "他打了我一___。",
+  "bank": [
+   "下",
+   "张",
+   "本",
+   "条"
+  ],
+  "answer": "下",
+  "explain": "“一下” là động lượng.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-529",
+  "topic": "补语",
+  "type": "word_bank",
+  "question": "我终于听___了老师的意思。",
+  "bank": [
+   "大",
+   "懂",
+   "红",
+   "高"
+  ],
+  "answer": "懂",
+  "explain": "“懂” là bổ ngữ kết quả.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-530",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "天上出现___一道彩虹。",
+  "bank": [
+   "了",
+   "地",
+   "得",
+   "的"
+  ],
+  "answer": "了",
+  "explain": "Câu ẩn hiện thường mang “了”.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-531",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "他___我帮他搬家。",
+  "bank": [
+   "加以",
+   "属于",
+   "给以",
+   "请"
+  ],
+  "answer": "请",
+  "explain": "“请” tạo câu kiêm ngữ.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-532",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "我___他是个诚实的人。",
+  "bank": [
+   "命令",
+   "派",
+   "知道",
+   "请"
+  ],
+  "answer": "知道",
+  "explain": "Cụm chủ vị làm tân ngữ của động từ nhận thức.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-533",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "大家都___他聪明。",
+  "bank": [
+   "催",
+   "命令",
+   "夸",
+   "派"
+  ],
+  "answer": "夸",
+  "explain": "Kiêm ngữ loại 爱恨式.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-534",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "他___我三个问题。",
+  "bank": [
+   "催",
+   "命令",
+   "派",
+   "问"
+  ],
+  "answer": "问",
+  "explain": "Động từ hỏi mang hai tân ngữ.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-535",
+  "topic": "其他句式",
+  "type": "word_bank",
+  "question": "这个故事___人感动。",
+  "bank": [
+   "令",
+   "向",
+   "把",
+   "被"
+  ],
+  "answer": "令",
+  "explain": "“令” nghĩa sai khiến.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-536",
+  "topic": "“把”字句",
+  "type": "word_bank",
+  "question": "弟弟___杯子打碎了。",
+  "bank": [
+   "得",
+   "所",
+   "把",
+   "被"
+  ],
+  "answer": "把",
+  "explain": "Đối tượng xử trí “杯子” do “把” dẫn ra.",
+  "source": "Trang 47"
+ },
+ {
+  "id": "bai01-537",
+  "topic": "“把”字句",
+  "type": "word_bank",
+  "question": "你千万___把钥匙弄丢了。",
+  "bank": [
+   "别",
+   "得",
+   "所",
+   "给"
+  ],
+  "answer": "别",
+  "explain": "“别” đứng trước “把”.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-538",
+  "topic": "“被”字句",
+  "type": "word_bank",
+  "question": "蛋糕___孩子们吃光了。",
+  "bank": [
+   "向",
+   "对",
+   "把",
+   "被"
+  ],
+  "answer": "被",
+  "explain": "Chủ ngữ là thụ thể.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "bai01-539",
+  "topic": "句类和变式句",
+  "type": "word_bank",
+  "question": "你怎么不说话___？",
+  "bank": [
+   "吗",
+   "呢",
+   "得",
+   "着"
+  ],
+  "answer": "呢",
+  "explain": "Câu hỏi đặc chỉ dùng “呢”, không dùng “吗”.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-540",
+  "topic": "句类和变式句",
+  "type": "word_bank",
+  "question": "咱们走___，别等了！",
+  "bank": [
+   "吗",
+   "吧",
+   "得",
+   "着"
+  ],
+  "answer": "吧",
+  "explain": "“吧” mang giọng bàn bạc.",
+  "source": "Trang 61"
+ },
+ {
+  "id": "bai01-541",
+  "topic": "句类和变式句",
+  "type": "word_bank",
+  "question": "他明天不会来___。",
+  "bank": [
+   "地",
+   "得",
+   "的",
+   "着"
+  ],
+  "answer": "的",
+  "explain": "“的” xác nhận.",
+  "source": "Trang 57"
+ },
+ {
+  "id": "bai01-542",
+  "topic": "搭配不当",
+  "type": "word_bank",
+  "question": "我们终于___了自己的目标。",
+  "bank": [
+   "参加",
+   "实现",
+   "扩大",
+   "改善"
+  ],
+  "answer": "实现",
+  "explain": "目标 đi với “实现”.",
+  "source": "Trang 78"
+ },
+ {
+  "id": "bai01-543",
+  "topic": "搭配不当",
+  "type": "word_bank",
+  "question": "大家按时___了任务。",
+  "bank": [
+   "完成",
+   "实现",
+   "挑起",
+   "改善"
+  ],
+  "answer": "完成",
+  "explain": "任务 đi với “完成”.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "bai01-544",
+  "topic": "搭配不当",
+  "type": "word_bank",
+  "question": "合理的饮食对健康起到了重要的___。",
+  "bank": [
+   "作用",
+   "措施",
+   "效果",
+   "水平"
+  ],
+  "answer": "作用",
+  "explain": "起到 + 作用; 产生 + 效果.",
+  "source": "Trang 78"
+ },
+ {
+  "id": "bai01-545",
+  "topic": "搭配不当",
+  "type": "word_bank",
+  "question": "今年的粮食产量有了很大的___。",
+  "bank": [
+   "开展",
+   "成长",
+   "提高",
+   "进行"
+  ],
+  "answer": "提高",
+  "explain": "产量 đi với “提高”.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "bai01-546",
+  "topic": "成分残缺",
+  "type": "word_bank",
+  "question": "他被授予“劳动模范”的___。",
+  "bank": [
+   "品质",
+   "奖金",
+   "成绩",
+   "称号"
+  ],
+  "answer": "称号",
+  "explain": "授予 + 称号.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "bai01-547",
+  "topic": "成分残缺",
+  "type": "word_bank",
+  "question": "我们要树立保护环境的___。",
+  "bank": [
+   "工作",
+   "思想",
+   "方法",
+   "活动"
+  ],
+  "answer": "思想",
+  "explain": "树立 + 思想.",
+  "source": "Trang 79"
+ },
+ {
+  "id": "bai01-548",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "这几天不是下雨，___刮风，没有一个好天气。",
+  "bank": [
+   "但是",
+   "就是",
+   "而是",
+   "还是"
+  ],
+  "answer": "就是",
+  "explain": "不是A，就是B.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-549",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "问题不在时间，___在方法。",
+  "bank": [
+   "也",
+   "就",
+   "才",
+   "而"
+  ],
+  "answer": "而",
+  "explain": "不A而B: đối lập.",
+  "source": "Trang 86"
+ },
+ {
+  "id": "bai01-550",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "她先洗手，___开始做饭。",
+  "bank": [
+   "以免",
+   "何况",
+   "否则",
+   "然后"
+  ],
+  "answer": "然后",
+  "explain": "先……然后…….",
+  "source": "Trang 86"
+ },
+ {
+  "id": "bai01-551",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "你是骑车来的，___走路来的？",
+  "bank": [
+   "就是",
+   "或者",
+   "要么",
+   "还是"
+  ],
+  "answer": "还是",
+  "explain": "Câu hỏi lựa chọn dùng “还是”.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-552",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "他___工作努力，而且待人热情。",
+  "bank": [
+   "不但",
+   "因为",
+   "如果",
+   "虽然"
+  ],
+  "answer": "不但",
+  "explain": "不但……而且…….",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-553",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "大人___搬不动，何况孩子呢？",
+  "bank": [
+   "不但",
+   "宁可",
+   "尚且",
+   "既然"
+  ],
+  "answer": "尚且",
+  "explain": "尚且……何况…….",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-554",
+  "topic": "联合复句",
+  "type": "word_bank",
+  "question": "我___走路去，也不坐他的车。",
+  "bank": [
+   "与其",
+   "宁可",
+   "尽管",
+   "除非"
+  ],
+  "answer": "宁可",
+  "explain": "宁可A，也不B.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-555",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "___你同意，我们就马上开工。",
+  "bank": [
+   "只有",
+   "只要",
+   "无论",
+   "除非"
+  ],
+  "answer": "只要",
+  "explain": "只要……就…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-556",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "___多练习，才能说得流利。",
+  "bank": [
+   "不但",
+   "即使",
+   "只有",
+   "只要"
+  ],
+  "answer": "只有",
+  "explain": "只有……才…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-557",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "___遇到什么困难，他都不放弃。",
+  "bank": [
+   "只有",
+   "尽管",
+   "无论",
+   "虽然"
+  ],
+  "answer": "无论",
+  "explain": "Có từ để hỏi + 都.",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-558",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "___有人问起我，你就说我出去了。",
+  "bank": [
+   "不管",
+   "即使",
+   "虽然",
+   "要是"
+  ],
+  "answer": "要是",
+  "explain": "要是……就…….",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-559",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "___天气预报说有雨，但是我们还是去爬山了。",
+  "bank": [
+   "不管",
+   "只有",
+   "虽然",
+   "除非"
+  ],
+  "answer": "虽然",
+  "explain": "虽然……但是…….",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-560",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "___他没有经验，所以常常出错。",
+  "bank": [
+   "即使",
+   "因为",
+   "如果",
+   "虽然"
+  ],
+  "answer": "因为",
+  "explain": "因为……所以…….",
+  "source": "Trang 92"
+ },
+ {
+  "id": "bai01-561",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "他平时不锻炼，___一跑步就喘。",
+  "bank": [
+   "以便",
+   "但是",
+   "因此",
+   "省得"
+  ],
+  "answer": "因此",
+  "explain": "“因此” dẫn kết quả.",
+  "source": "Trang 92"
+ },
+ {
+  "id": "bai01-562",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "把声音关小一点儿，___吵醒孩子。",
+  "bank": [
+   "为的是",
+   "从而",
+   "以便",
+   "免得"
+  ],
+  "answer": "免得",
+  "explain": "Tránh làm con thức giấc.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-563",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "请留下电话，___我们联系您。",
+  "bank": [
+   "以便",
+   "以免",
+   "以致",
+   "省得"
+  ],
+  "answer": "以便",
+  "explain": "Mục đích mong muốn.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-564",
+  "topic": "偏正复句",
+  "type": "word_bank",
+  "question": "他太粗心，___把地址写错了。",
+  "bank": [
+   "以便",
+   "以免",
+   "以致",
+   "尚且"
+  ],
+  "answer": "以致",
+  "explain": "Kết quả không tốt.",
+  "source": "Trang 93"
+ },
+ {
+  "id": "bai01-565",
+  "topic": "紧缩句",
+  "type": "word_bank",
+  "question": "你不说我___知道。",
+  "bank": [
+   "且",
+   "也",
+   "则",
+   "而"
+  ],
+  "answer": "也",
+  "explain": "Giả thiết: dù không nói tôi cũng biết.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "bai01-566",
+  "topic": "中心语和独立语",
+  "type": "word_bank",
+  "question": "房租便宜，离学校近，邻居也好，___，这里很适合我们。",
+  "bank": [
+   "尤其",
+   "总之",
+   "据说",
+   "比如"
+  ],
+  "answer": "总之",
+  "explain": "“总之” tổng kết ý trên.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "bai01-567",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (cụm từ)",
+  "words": [
+   "招待",
+   "热情",
+   "非常",
+   "地"
+  ],
+  "answer": [
+   "非常热情地招待"
+  ],
+  "explain": "Cụm trạng trung có “地”.",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-568",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “她”)",
+  "words": [
+   "一直",
+   "大家",
+   "为",
+   "服务",
+   "她"
+  ],
+  "answer": [
+   "她一直为大家服务"
+  ],
+  "explain": "Cụm giới từ “为大家” làm trạng ngữ.",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-569",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “首都”)",
+  "words": [
+   "河内",
+   "首都",
+   "下雨了",
+   "今天"
+  ],
+  "answer": [
+   "首都河内今天下雨了"
+  ],
+  "explain": "“首都河内” là cụm đồng vị.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-570",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “卖花”)",
+  "words": [
+   "我阿姨",
+   "是",
+   "卖花",
+   "的"
+  ],
+  "answer": [
+   "卖花的是我阿姨"
+  ],
+  "explain": "Cụm chữ “的” làm chủ ngữ.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-571",
+  "topic": "短语的结构类型",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “吃药”)",
+  "words": [
+   "不要",
+   "吃药",
+   "以后",
+   "喝茶"
+  ],
+  "answer": [
+   "吃药以后不要喝茶"
+  ],
+  "explain": "“吃药以后” là cụm phương vị chỉ thời gian.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-572",
+  "topic": "主语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “坚持”)",
+  "words": [
+   "是",
+   "好习惯",
+   "坚持",
+   "锻炼"
+  ],
+  "answer": [
+   "坚持锻炼是好习惯"
+  ],
+  "explain": "Cụm động từ làm chủ ngữ.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-573",
+  "topic": "主语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “他”)",
+  "words": [
+   "不来",
+   "好",
+   "也",
+   "他"
+  ],
+  "answer": [
+   "他不来也好"
+  ],
+  "explain": "Cụm chủ vị “他不来” làm chủ ngữ.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-574",
+  "topic": "宾语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “门口”)",
+  "words": [
+   "客人",
+   "门口",
+   "一位",
+   "来了"
+  ],
+  "answer": [
+   "门口来了一位客人"
+  ],
+  "explain": "Tân ngữ thi thể.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-575",
+  "topic": "状语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “关于”)",
+  "words": [
+   "这个问题",
+   "我们",
+   "关于",
+   "已经",
+   "讨论过"
+  ],
+  "answer": [
+   "关于这个问题我们已经讨论过"
+  ],
+  "explain": "“关于” đứng đầu câu.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-576",
+  "topic": "状语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “孩子们”)",
+  "words": [
+   "教室",
+   "地",
+   "跑进",
+   "高高兴兴",
+   "孩子们"
+  ],
+  "answer": [
+   "孩子们高高兴兴地跑进教室"
+  ],
+  "explain": "Trạng ngữ miêu tả có “地”.",
+  "source": "Trang 26"
+ },
+ {
+  "id": "bai01-577",
+  "topic": "补语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “他”)",
+  "words": [
+   "两次",
+   "他",
+   "昆明",
+   "去过"
+  ],
+  "answer": [
+   "他去过昆明两次",
+   "他去过两次昆明"
+  ],
+  "explain": "Tân ngữ nơi chốn có thể trước hoặc sau bổ ngữ động lượng.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-578",
+  "topic": "补语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “他”)",
+  "words": [
+   "拿出",
+   "他",
+   "相册",
+   "一本",
+   "来"
+  ],
+  "answer": [
+   "他拿出一本相册来"
+  ],
+  "explain": "Bổ ngữ kép: động + 补 + 宾 + 补.",
+  "source": "Trang 33"
+ },
+ {
+  "id": "bai01-579",
+  "topic": "补语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “她”)",
+  "words": [
+   "得",
+   "话",
+   "说不出",
+   "激动",
+   "她"
+  ],
+  "answer": [
+   "她激动得说不出话"
+  ],
+  "explain": "Bổ ngữ tình thái sau “得”.",
+  "source": "Trang 29"
+ },
+ {
+  "id": "bai01-580",
+  "topic": "补语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “我”)",
+  "words": [
+   "等了",
+   "三个",
+   "你",
+   "我",
+   "小时"
+  ],
+  "answer": [
+   "我等了你三个小时"
+  ],
+  "explain": "Tân ngữ chỉ người đứng trước bổ ngữ thời lượng.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-581",
+  "topic": "补语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng",
+  "words": [
+   "这里的",
+   "美",
+   "极了",
+   "风景"
+  ],
+  "answer": [
+   "这里的风景美极了"
+  ],
+  "explain": "“极了” là bổ ngữ mức độ.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-582",
+  "topic": "补语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “这么多”)",
+  "words": [
+   "这么多",
+   "菜",
+   "不完",
+   "吃",
+   "我们"
+  ],
+  "answer": [
+   "这么多菜我们吃不完"
+  ],
+  "explain": "Bổ ngữ khả năng phủ định.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-583",
+  "topic": "中心语和独立语",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “看来”)",
+  "words": [
+   "今天",
+   "不会",
+   "看来",
+   "来了",
+   "他"
+  ],
+  "answer": [
+   "看来今天他不会来了",
+   "看来他今天不会来了"
+  ],
+  "explain": "“看来” là thành phần xen vào.",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-584",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “那个消息”)",
+  "words": [
+   "早就",
+   "知道了",
+   "那个消息",
+   "我们"
+  ],
+  "answer": [
+   "那个消息我们早就知道了"
+  ],
+  "explain": "Câu vị ngữ chủ vị: đại chủ ngữ là thụ thể.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-585",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “他”)",
+  "words": [
+   "他",
+   "困难",
+   "什么",
+   "都",
+   "不怕"
+  ],
+  "answer": [
+   "他什么困难都不怕"
+  ],
+  "explain": "Tiểu chủ ngữ là thụ thể, có tính chu biến.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-586",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “她”)",
+  "words": [
+   "没吃",
+   "一口",
+   "都",
+   "她",
+   "饭"
+  ],
+  "answer": [
+   "她一口饭都没吃"
+  ],
+  "explain": "“一……都没……”.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "bai01-587",
+  "topic": "句型",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “我爷爷”)",
+  "words": [
+   "八十岁",
+   "我爷爷",
+   "了",
+   "今年"
+  ],
+  "answer": [
+   "我爷爷今年八十岁了"
+  ],
+  "explain": "Câu vị ngữ danh từ chỉ tuổi.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-588",
+  "topic": "“把”字句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “他”)",
+  "words": [
+   "没有",
+   "告诉",
+   "把",
+   "他",
+   "我",
+   "真相"
+  ],
+  "answer": [
+   "他没有把真相告诉我"
+  ],
+  "explain": "Phủ định trước “把”.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-589",
+  "topic": "“把”字句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “我们”)",
+  "words": [
+   "我们",
+   "垃圾",
+   "应该",
+   "把",
+   "放",
+   "分开"
+  ],
+  "answer": [
+   "我们应该把垃圾分开放"
+  ],
+  "explain": "Năng nguyện trước “把”.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "bai01-590",
+  "topic": "“被”字句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng",
+  "words": [
+   "记者",
+   "被",
+   "已经",
+   "发现了",
+   "这个秘密"
+  ],
+  "answer": [
+   "这个秘密已经被记者发现了"
+  ],
+  "explain": "Phó từ thời gian trước “被”.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-591",
+  "topic": "“被”字句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng",
+  "words": [
+   "被",
+   "行为",
+   "应该",
+   "制止",
+   "这种"
+  ],
+  "answer": [
+   "这种行为应该被制止"
+  ],
+  "explain": "Năng nguyện trước “被”.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-592",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (đạp xe đi rồi mua thức ăn, bắt đầu bằng “爸爸”)",
+  "words": [
+   "爸爸",
+   "去市场",
+   "骑车",
+   "买菜"
+  ],
+  "answer": [
+   "爸爸骑车去市场买菜"
+  ],
+  "explain": "Liên vị: cách thức → đi → mục đích.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-593",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “医生”)",
+  "words": [
+   "多",
+   "休息",
+   "劝",
+   "医生",
+   "病人"
+  ],
+  "answer": [
+   "医生劝病人多休息"
+  ],
+  "explain": "“病人” là kiêm ngữ.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-594",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “村里”)",
+  "words": [
+   "个",
+   "老人",
+   "编竹篮",
+   "村里",
+   "会",
+   "有"
+  ],
+  "answer": [
+   "村里有个老人会编竹篮"
+  ],
+  "explain": "Kiêm ngữ loại “有”.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-595",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “老师”)",
+  "words": [
+   "问题",
+   "一个",
+   "老师",
+   "同学们",
+   "问了"
+  ],
+  "answer": [
+   "老师问了同学们一个问题"
+  ],
+  "explain": "Tân ngữ gần chỉ người, tân ngữ xa chỉ vật.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "bai01-596",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “窗台上”)",
+  "words": [
+   "窗台上",
+   "几盆",
+   "摆着",
+   "兰花"
+  ],
+  "answer": [
+   "窗台上摆着几盆兰花"
+  ],
+  "explain": "Câu tồn tại.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-597",
+  "topic": "其他句式",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “远处”)",
+  "words": [
+   "一阵",
+   "传来",
+   "歌声",
+   "远处"
+  ],
+  "answer": [
+   "远处传来一阵歌声"
+  ],
+  "explain": "Câu ẩn hiện, chỉ xuất hiện.",
+  "source": "Trang 53"
+ },
+ {
+  "id": "bai01-598",
+  "topic": "句类和变式句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “真”)",
+  "words": [
+   "真",
+   "啊",
+   "这碗面",
+   "好吃"
+  ],
+  "answer": [
+   "真好吃啊这碗面"
+  ],
+  "explain": "Đảo vị ngữ lên trước chủ ngữ.",
+  "source": "Trang 54"
+ },
+ {
+  "id": "bai01-599",
+  "topic": "句类和变式句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “你”)",
+  "words": [
+   "你",
+   "还是",
+   "喝茶",
+   "喝咖啡"
+  ],
+  "answer": [
+   "你喝茶还是喝咖啡",
+   "你喝咖啡还是喝茶"
+  ],
+  "explain": "Câu hỏi lựa chọn.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-600",
+  "topic": "句类和变式句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “没有”)",
+  "words": [
+   "喜欢",
+   "不",
+   "没有",
+   "她",
+   "一个人"
+  ],
+  "answer": [
+   "没有一个人不喜欢她"
+  ],
+  "explain": "Phủ định kép = ai cũng thích.",
+  "source": "Trang 57"
+ },
+ {
+  "id": "bai01-601",
+  "topic": "成分残缺",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “大家的”)",
+  "words": [
+   "她",
+   "大家的",
+   "使",
+   "进步很快",
+   "帮助"
+  ],
+  "answer": [
+   "大家的帮助使她进步很快"
+  ],
+  "explain": "Chủ ngữ rõ ràng, không thêm “在……下”.",
+  "source": "Trang 82"
+ },
+ {
+  "id": "bai01-602",
+  "topic": "语序不当",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “出口的”)",
+  "words": [
+   "欢迎",
+   "很受",
+   "顾客",
+   "茶叶",
+   "外国",
+   "出口的"
+  ],
+  "answer": [
+   "出口的茶叶很受外国顾客欢迎"
+  ],
+  "explain": "Trung tâm ngữ phải là “茶叶”.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "bai01-603",
+  "topic": "语序不当",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “我”)",
+  "words": [
+   "事情",
+   "今天发生的",
+   "一连串",
+   "想起",
+   "我"
+  ],
+  "answer": [
+   "我想起今天发生的一连串事情",
+   "我想起一连串今天发生的事情"
+  ],
+  "explain": "“一连串” là định ngữ của “事情”.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "bai01-604",
+  "topic": "句式杂糅",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “压力”)",
+  "words": [
+   "越大",
+   "好好",
+   "压力",
+   "越要",
+   "放松"
+  ],
+  "answer": [
+   "压力越大越要好好放松"
+  ],
+  "explain": "越……越…….",
+  "source": "Trang 79"
+ },
+ {
+  "id": "bai01-605",
+  "topic": "句式杂糅",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “这种灯”)",
+  "words": [
+   "这种灯",
+   "利用",
+   "是",
+   "发电的",
+   "太阳能"
+  ],
+  "answer": [
+   "这种灯是利用太阳能发电的"
+  ],
+  "explain": "Chỉ dùng một cách nói, không trộn “靠的是”.",
+  "source": "Trang 76"
+ },
+ {
+  "id": "bai01-606",
+  "topic": "联合复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “她”)",
+  "words": [
+   "听歌",
+   "走路",
+   "一边",
+   "她",
+   "一边"
+  ],
+  "answer": [
+   "她一边走路一边听歌",
+   "她一边听歌一边走路"
+  ],
+  "explain": "Câu phức song song.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "bai01-607",
+  "topic": "联合复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “他”)",
+  "words": [
+   "而且",
+   "会做饭",
+   "会修电脑",
+   "不但",
+   "他"
+  ],
+  "answer": [
+   "他不但会做饭，而且会修电脑",
+   "他不但会修电脑，而且会做饭"
+  ],
+  "explain": "Cùng chủ ngữ: “不但” đứng sau chủ ngữ.",
+  "source": "Trang 89"
+ },
+ {
+  "id": "bai01-608",
+  "topic": "联合复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “我”)",
+  "words": [
+   "走路",
+   "坐他的车",
+   "我",
+   "宁可",
+   "也不"
+  ],
+  "answer": [
+   "我宁可走路，也不坐他的车",
+   "我宁可坐他的车，也不走路"
+  ],
+  "explain": "先取后舍.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "bai01-609",
+  "topic": "偏正复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng",
+  "words": [
+   "你",
+   "努力",
+   "就",
+   "只要",
+   "会成功"
+  ],
+  "answer": [
+   "只要你努力，就会成功",
+   "你只要努力，就会成功"
+  ],
+  "explain": "只要……就…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-610",
+  "topic": "偏正复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “只有”)",
+  "words": [
+   "才能",
+   "只有",
+   "多说",
+   "多听",
+   "学好"
+  ],
+  "answer": [
+   "只有多听多说，才能学好",
+   "只有多说多听，才能学好"
+  ],
+  "explain": "只有……才…….",
+  "source": "Trang 90"
+ },
+ {
+  "id": "bai01-611",
+  "topic": "偏正复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng",
+  "words": [
+   "多晚",
+   "等我",
+   "都",
+   "不管",
+   "妈妈"
+  ],
+  "answer": [
+   "不管多晚，妈妈都等我",
+   "妈妈不管多晚都等我"
+  ],
+  "explain": "不管……都…….",
+  "source": "Trang 91"
+ },
+ {
+  "id": "bai01-612",
+  "topic": "偏正复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “虽然很累”)",
+  "words": [
+   "虽然",
+   "很开心",
+   "但是",
+   "很累",
+   "大家",
+   "都"
+  ],
+  "answer": [
+   "虽然很累，但是大家都很开心"
+  ],
+  "explain": "虽然……但是…….",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-613",
+  "topic": "偏正复句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “早点儿”)",
+  "words": [
+   "明天",
+   "早点儿",
+   "睡",
+   "起不来",
+   "免得"
+  ],
+  "answer": [
+   "早点儿睡，免得明天起不来"
+  ],
+  "explain": "“免得” nêu mục đích tránh.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "bai01-614",
+  "topic": "紧缩句",
+  "type": "order",
+  "question": "Sắp xếp thành câu đúng (bắt đầu bằng “不”)",
+  "words": [
+   "作业",
+   "也要",
+   "吃饭",
+   "写完",
+   "不"
+  ],
+  "answer": [
+   "不吃饭也要写完作业"
+  ],
+  "explain": "Câu rút gọn quan hệ giả thiết.",
+  "source": "Trang 99"
+ }
+]

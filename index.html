@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ôn cú pháp">
+<meta name="theme-color" content="#f5f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121714" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Sổ ôn ngữ pháp tiếng Trung</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --paper:#f5f6f2; --card:#fff; --ink:#1b2420; --mute:#56635c; --line:#d5ddd6; --red:#b02e1b; --green:#1b653e;
+          --red-soft:#fbeae6; --green-soft:#e6f3ea; --shadow:0 1px 3px rgb(27 36 32 / .08); }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper:#121714; --card:#1b221e; --ink:#e8ede9; --mute:#a0aea5; --line:#36423a; --red:#ff907a; --green:#82d4a6;
+            --red-soft:#34201c; --green-soft:#1a2f23; --shadow:none; }
+  }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width:720px; margin:auto; padding:24px 16px 64px; }
+  header { display:flex; gap:14px; align-items:center; margin-bottom:20px; }
+  /* ô tập viết chữ Hán (田字格) */
+  .seal { flex:none; width:64px; height:64px; display:grid; place-items:center; color:var(--red); border:2px solid var(--red);
+          font:2.3rem/1 "Kaiti SC", KaiTi, "Songti SC", SimSun, serif;
+          background:linear-gradient(var(--red),var(--red)) center/100% 1px no-repeat, linear-gradient(var(--red),var(--red)) center/1px 100% no-repeat, var(--card); }
+  .seal span { background:var(--card); padding:2px; }
+  h1 { font-size:clamp(1.2rem, 5.4vw, 1.5rem); line-height:1.3; margin:0; }
+  h1 span { white-space:nowrap; }
+  h2 { font-size:1.15rem; margin:0; }
+  section, details, .q, #summary { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:14px; box-shadow:var(--shadow); }
+  summary { cursor:pointer; font-weight:600; }
+  details[open] summary { margin-bottom:12px; }
+  fieldset { border:0; padding:0; margin:14px 0 0; }
+  legend { font-weight:600; font-size:.9rem; padding:0; margin-bottom:6px; }
+  .meta { color:var(--mute); font-size:.875rem; margin:0; }
+  .zh { font:1.35rem/1.8 Cambria, "Times New Roman", "Songti SC", "Noto Serif SC", SimSun, serif; }
+  input, button, textarea, select { font:inherit; color:inherit; }
+  input[type=radio], input[type=checkbox] { accent-color:var(--red); width:18px; height:18px; flex:none; margin:0; }
+  input[type=text], input[type=number] { background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:8px 12px; min-height:44px; width:100%; }
+  button, .btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:6px 18px; background:var(--card); border:1px solid var(--line); border-radius:8px; cursor:pointer; }
+  button:hover:enabled, .btn:hover, .pick:hover { border-color:var(--ink); }
+  button:disabled { cursor:default; opacity:.75; }
+  button.primary { background:var(--ink); border-color:var(--ink); color:var(--paper); font-weight:600; }
+  button.danger { color:var(--red); }
+  .vh { position:absolute; opacity:0; width:1px; height:1px; }
+  :focus-visible, .btn:focus-within, .pick:has(:focus-visible) { outline:2px solid var(--red); outline-offset:2px; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; }
+  .pick { display:flex; gap:10px; align-items:center; min-height:44px; padding:6px 14px; border:1px solid var(--line); border-radius:8px; cursor:pointer; }
+  .pick:has(:checked) { border-color:var(--ink); background:var(--paper); box-shadow:inset 0 0 0 1px var(--ink); }
+  .counts { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+  .counts label { font-size:.875rem; color:var(--mute); display:flex; flex-direction:column; justify-content:space-between; }
+  .counts input { color:var(--ink); font-size:1rem; }
+  #make { width:100%; margin-top:14px; }
+  .opts { display:grid; gap:8px; }
+  .opts.bank { display:flex; flex-wrap:wrap; }
+  .q .zh { margin:6px 0 12px; }
+  input[type=text].zh { margin:0; }
+  .line { display:flex; flex-wrap:wrap; gap:8px; min-height:64px; padding:8px 0; border-bottom:2px solid var(--line); margin-bottom:10px; }
+  .line:empty::before { content:"Bấm các từ bên dưới theo đúng thứ tự"; color:var(--mute); align-self:center; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .q.ok { border-left:6px solid var(--green); }
+  .q.bad { border-left:6px solid var(--red); }
+  .result { white-space:pre-line; margin:12px 0 0; padding:10px 14px; border-radius:8px; }
+  .result:empty { display:none; }
+  .ok .result { background:var(--green-soft); color:var(--green); }
+  .bad .result { background:var(--red-soft); color:var(--red); }
+  #exam.only-bad .ok { display:none; }
+  textarea, select { background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:8px 12px; min-height:44px; }
+  textarea { width:100%; resize:vertical; }
+  .wait { border-left:6px solid var(--mute); }
+  .wait .result { background:var(--paper); }
+  .self { margin-top:10px; align-items:center; }
+  .self button[aria-pressed=true] { border-color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink); font-weight:600; }
+  .item { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; justify-content:space-between; padding:6px 0; border-bottom:1px solid var(--line); }
+  .item.miss { color:var(--red); }
+  /* cắt tầng bậc: mỗi đoạn một khung, đoạn con nằm bên trong */
+  .seg { border-left:3px solid var(--line); padding:4px 0 4px 12px; margin-top:8px; }
+  .seg .cutline { display:flex; flex-wrap:wrap; align-items:center; row-gap:4px; }
+  .cut { min-height:44px; min-width:30px; padding:0; border:0; background:none; color:var(--mute); }
+  .cut[aria-pressed=true] { color:var(--red); font-weight:700; font-size:1.5rem; }
+  .key { margin:0; padding-left:14px; border-left:2px solid var(--line); }
+  .key p { margin:4px 0; }
+  .warn, #status { white-space:pre-line; }
+  .warn { color:var(--red); }
+  .warn:empty { display:none; }
+  #summary { text-align:center; }
+  #score { font-size:1.6rem; margin-bottom:8px; }
+  #score:focus { outline:none; }
+  #bar { position:sticky; bottom:0; display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; justify-content:space-between; padding:10px 14px; margin-bottom:14px; background:var(--card); border:1px solid var(--ink); border-radius:12px; font-variant-numeric:tabular-nums; }
+  #bar p { margin:0; font-weight:700; }
+  #timer.urgent { color:var(--red); }
+  progress { flex:1; width:40px; min-width:40px; height:8px; accent-color:var(--green); }
+  #history { padding-left:24px; }
+  button, .pick, .btn, select { touch-action:manipulation; }
+  /* iPhone: chừa tai thỏ và thanh vuốt, gom phần tạo đề cho gọn */
+  @media (max-width: 600px) {
+    main { padding:max(16px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); }
+    section, details, .q, #summary { padding:14px; }
+    .detail { display:none; }
+    #topics { max-height:204px; overflow-y:auto; -webkit-overflow-scrolling:touch; border:1px solid var(--line); border-radius:8px; padding:8px; }
+    .counts { grid-template-columns:1fr 1fr; }
+    #exam { scroll-margin-top:12px; }
+    .cut { min-width:36px; }
+    .seg { padding-left:8px; }
+    #bar { bottom:max(8px, env(safe-area-inset-bottom)); flex-wrap:nowrap; }
+    #bar p { font-size:.875rem; white-space:nowrap; }
+    #bar progress { display:none; }
+  }
+  @media (prefers-reduced-motion: no-preference) { button, .pick, .btn { transition:border-color .15s, background-color .15s; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="seal" lang="zh-CN" aria-hidden="true"><span>语</span></div>
+    <div>
+      <h1>Sổ ôn ngữ pháp <span lang="zh-CN">语法练习</span></h1>
+      <p id="count" class="meta"></p>
+    </div>
+  </header>
+
+  <section id="setup" aria-labelledby="setup-title">
+    <h2 id="setup-title">Tạo đề</h2>
+    <fieldset><legend>Chủ điểm</legend><div id="topics" class="row"></div></fieldset>
+    <fieldset>
+      <legend>Số câu mỗi dạng</legend>
+      <div class="counts">
+        <label>Đúng / sai (判断) <input type="number" inputmode="numeric" id="n-tf" min="0" value="10"></label>
+        <label>Trắc nghiệm (选择) <input type="number" inputmode="numeric" id="n-mcq" min="0" value="10"></label>
+        <label>Điền khái niệm (填空) <input type="number" inputmode="numeric" id="n-concept" min="0" value="5"></label>
+        <label>Điền từ vào câu <input type="number" inputmode="numeric" id="n-fill" min="0" value="5"></label>
+        <label>Chọn từ <input type="number" inputmode="numeric" id="n-word_bank" min="0" value="5"></label>
+        <label>Sắp xếp câu <input type="number" inputmode="numeric" id="n-order" min="0" value="5"></label>
+        <label>Phân loại (辨别) <input type="number" inputmode="numeric" id="n-classify" min="0" value="2"></label>
+        <label>Cắt tầng câu đơn (层次分析) <input type="number" inputmode="numeric" id="n-parse" min="0" value="2"></label>
+        <label>Phân tích câu phức (复句) <input type="number" inputmode="numeric" id="n-complex" min="0" value="1"></label>
+        <label>Chữa lỗi sai (改错) <input type="number" inputmode="numeric" id="n-fix" min="0" value="3"></label>
+        <label>Giải thích thuật ngữ (名词解释) <input type="number" inputmode="numeric" id="n-term" min="0" value="2"></label>
+        <label>Trả lời ngắn (简答) <input type="number" inputmode="numeric" id="n-short" min="0" value="1"></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Tùy chọn</legend>
+      <div class="counts">
+        <label>Số phút (0 = không giới hạn) <input type="number" inputmode="numeric" id="minutes" min="0" value="0"></label>
+      </div>
+      <div class="row" style="margin-top:8px"><label class="pick"><input type="checkbox" id="only-wrong"> Chỉ ôn câu từng làm sai</label></div>
+    </fieldset>
+    <button class="primary" id="make">Tạo đề mới</button>
+  </section>
+
+  <p id="warn" class="warn" role="status"></p>
+  <div id="summary" hidden>
+    <h2 id="score" tabindex="-1"></h2>
+    <button id="toggle-bad" aria-pressed="false">Chỉ xem câu sai</button>
+  </div>
+  <form id="exam"></form>
+  <div id="bar" hidden>
+    <p id="timer" role="timer"></p>
+    <progress id="progress" aria-label="Số câu đã làm"></progress>
+    <p id="done"></p>
+    <button class="primary" id="submit" form="exam">Nộp bài</button>
+  </div>
+
+  <details id="lib">
+    <summary>Thư viện đề và sao lưu</summary>
+    <div class="row">
+      <label class="btn">Nạp file câu hỏi (JSON)<input class="vh" id="file" type="file" accept=".json" multiple></label>
+      <button id="backup">Sao lưu</button>
+      <label class="btn">Khôi phục<input class="vh" id="restore" type="file" accept=".json"></label>
+      <button id="clear" class="danger">Xóa thư viện</button>
+    </div>
+    <p id="status" role="status"></p>
+  </details>
+
+  <details>
+    <summary>Lịch sử điểm</summary>
+    <ol id="history" reversed></ol>
+    <button id="clear-history" class="danger">Xóa lịch sử</button>
+  </details>
+</main>
+
+<script>
+const TYPES = { tf: "Đúng / sai", mcq: "Trắc nghiệm", concept: "Điền khái niệm", fill: "Điền từ vào câu", word_bank: "Chọn từ", order: "Sắp xếp câu",
+  classify: "Phân loại", parse: "Cắt tầng câu đơn", complex: "Phân tích câu phức", fix: "Chữa lỗi sai", term: "Giải thích thuật ngữ", short: "Trả lời ngắn" };
+// Dạng tự luận: máy không chấm được, người học đối chiếu đáp án rồi tự chấm
+const SELF = ["fix", "term", "short"];
+// Nhãn quan hệ dùng cho hai dạng phân tích tầng bậc
+const RELS = {
+  parse: ["主谓", "动宾", "定中", "状中", "中补", "联合", "连谓", "兼语", "同位"],
+  complex: ["并列", "顺承", "解说", "选择", "递进", "条件", "假设", "因果", "目的", "转折"]
+};
+const $ = id => document.getElementById(id);
+const load = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
+const save = (key, value) => localStorage.setItem(key, JSON.stringify(value));
+
+let library = load("zh-library", []);
+// wrong: id câu từng sai → số lần làm đúng liên tiếp sau đó. Bản cũ lưu dạng mảng id nên phải đổi sang
+const toWrong = raw => new Map(Array.isArray(raw) ? raw.map(id => [id, 0]) : Object.entries(raw));
+let wrong = toWrong(load("zh-wrong", {}));
+const saveWrong = () => save("zh-wrong", Object.fromEntries(wrong));
+let exam = [];
+let history_ = load("zh-history", []);
+let ticker = 0, startedAt = 0, limit = 0;
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+// Fisher–Yates, không làm thay đổi mảng gốc
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// Trả về lý do nếu câu sai định dạng, ngược lại trả về ""
+function check(q) {
+  const text = v => typeof v === "string" && v.trim() !== "";
+  if (!q || !text(q.id) || !text(q.topic) || !text(q.question)) return "thiếu id, topic hoặc question";
+  if (!Object.hasOwn(TYPES, q.type)) return "type không hợp lệ";
+  if (q.type === "tf") return ["对", "错"].includes(q.answer) ? "" : "answer phải là 对 hoặc 错";
+  if (SELF.includes(q.type)) return text(q.answer) ? "" : "thiếu answer";
+  if (q.type === "classify") {
+    return Array.isArray(q.options) && q.options.length > 1 && q.options.every(text) && Array.isArray(q.items) && q.items.length &&
+      q.items.every(x => x && text(x.text) && q.options.includes(x.answer)) ? "" : "options hoặc items không hợp lệ";
+  }
+  if (RELS[q.type]) {
+    const valid = t => text(t) || (Array.isArray(t) && t.length > 2 && RELS[q.type].includes(t[0]) && t.slice(1).every(valid));
+    return Array.isArray(q.tree) && valid(q.tree) ? "" : "tree không hợp lệ";
+  }
+  if (q.type === "fill" || q.type === "concept") {
+    const answers = [q.answer].flat();
+    return answers.length && answers.every(text) ? "" : "answer phải là chữ hoặc mảng chữ";
+  }
+  if (q.type === "order") {
+    const answers = [q.answer].flat();
+    if (!Array.isArray(q.words) || q.words.length < 2 || !q.words.every(text)) return "thiếu words";
+    // đáp án phải dùng đúng và đủ các từ trong words
+    const chars = s => [...plain(s)].sort().join("");
+    return answers.length && answers.every(a => text(a) && chars(a) === chars(q.words.join("")))
+      ? "" : "answer không ghép được từ words";
+  }
+  const list = q.type === "mcq" ? q.options : q.bank;
+  if (!Array.isArray(list) || list.length < 2 || !list.every(text)) return "thiếu options hoặc bank";
+  if (new Set(list).size !== list.length) return "phương án bị trùng";
+  return list.includes(q.answer) ? "" : "answer không nằm trong phương án";
+}
+
+function renderLibrary() {
+  const per = Object.entries(TYPES).map(([t, name]) => [name, library.filter(q => q.type === t).length]).filter(([, n]) => n).map(([name, n]) => `${name}: ${n}`);
+  $("count").replaceChildren(`${library.length} câu`, el("span", { className: "detail", textContent: per.length ? ` (${per.join(", ")})` : "" }),
+    `. Câu cần ôn lại: ${library.filter(q => wrong.has(q.id)).length}.`);
+  const checked = new Set([...document.querySelectorAll("#topics input:checked")].map(i => i.value));
+  const topics = [...new Set(library.map(q => q.topic))];
+  $("topics").replaceChildren(
+    ...topics.map(t => el("label", { className: "pick" }, el("input", { type: "checkbox", value: t, checked: checked.has(t) }), t)),
+    el("p", { className: "meta", textContent: topics.length ? "Không chọn = lấy tất cả" : "Chưa có câu nào. Mở “Thư viện đề” bên dưới để nạp file." })
+  );
+  $("make").disabled = !library.length;
+  if (!library.length) $("lib").open = true;
+}
+
+const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+const elapsed = () => Math.floor((Date.now() - startedAt) / 1000);
+
+function stopTimer() {
+  clearInterval(ticker);
+  ticker = 0;
+}
+
+// Tính theo giờ hệ thống nên không chạy chậm khi chuyển sang tab khác
+function tick() {
+  const used = elapsed();
+  if (!limit) return $("timer").textContent = `Thời gian: ${clock(used)}`;
+  $("timer").textContent = `Còn lại: ${clock(Math.max(0, limit - used))}`;
+  $("timer").classList.toggle("urgent", limit - used <= 60);
+  if (used >= limit) $("exam").requestSubmit(); // hết giờ thì tự nộp
+}
+
+function startTimer() {
+  stopTimer();
+  $("timer").textContent = "";
+  $("timer").classList.remove("urgent");
+  if (!exam.length) return;
+  limit = Math.max(0, Math.floor(+$("minutes").value || 0)) * 60;
+  startedAt = Date.now();
+  ticker = setInterval(tick, 500);
+  tick();
+}
+
+function renderHistory() {
+  const rows = history_.map(r => el("li", {
+    textContent: `${new Date(r.at).toLocaleString("vi-VN")}: ${r.score}/${r.total} câu, ${clock(r.seconds)} · ${r.topics}`
+  }));
+  $("history").replaceChildren(...rows.reverse());
+}
+
+$("clear-history").onclick = () => {
+  if (!confirm("Xóa toàn bộ lịch sử điểm?")) return;
+  history_ = [];
+  save("zh-history", history_);
+  renderHistory();
+};
+
+$("file").onchange = async e => {
+  const byId = new Map(library.map(q => [q.id, q]));
+  const errors = [];
+  let added = 0;
+  for (const file of e.target.files) {
+    let data;
+    try { data = JSON.parse(await file.text()); } catch { errors.push(`${file.name}: không phải JSON hợp lệ`); continue; }
+    if (!Array.isArray(data)) { errors.push(`${file.name}: phải là một mảng [ ... ]`); continue; }
+    data.forEach((q, i) => {
+      const reason = check(q);
+      if (reason) return errors.push(`${file.name}, câu ${i + 1}: ${reason}`);
+      byId.set(q.id, q); // trùng id thì ghi đè bằng bản mới
+      added++;
+    });
+  }
+  library = [...byId.values()];
+  save("zh-library", library);
+  $("status").textContent = [`Đã nạp ${added} câu, bỏ qua ${errors.length} lỗi.`, ...errors.slice(0, 10)].join("\n");
+  e.target.value = "";
+  renderLibrary();
+};
+
+$("clear").onclick = () => {
+  if (!confirm("Xóa toàn bộ thư viện và danh sách câu sai?")) return;
+  library = []; wrong = new Map();
+  save("zh-library", library); saveWrong();
+  resetExam();
+  $("status").textContent = "";
+  renderLibrary();
+};
+
+function resetExam() {
+  exam = [];
+  stopTimer();
+  $("warn").textContent = "";
+  renderExam();
+}
+
+const answered = () => {
+  const form = new FormData($("exam"));
+  return exam.filter((q, i) => String(form.get("q" + i) ?? "").trim()).length;
+};
+
+function updateProgress() {
+  const n = answered();
+  $("progress").max = exam.length;
+  $("progress").value = n;
+  $("done").textContent = `${n}/${exam.length} câu`;
+}
+$("exam").oninput = updateProgress;
+
+function showOnlyBad(on) {
+  $("exam").classList.toggle("only-bad", on);
+  $("toggle-bad").setAttribute("aria-pressed", on);
+  $("toggle-bad").textContent = on ? "Xem tất cả câu" : "Chỉ xem câu sai";
+}
+$("toggle-bad").onclick = () => showOnlyBad(!$("exam").classList.contains("only-bad"));
+
+$("backup").onclick = () => {
+  const data = { app: "zh-quiz", library, wrong: Object.fromEntries(wrong), history: history_ };
+  const file = new File([JSON.stringify(data)], `sao-luu-on-tap-${new Date().toISOString().slice(0, 10)}.json`, { type: "application/json" });
+  // iPhone: mở bảng chia sẻ để lưu vào Tệp, vì web mở từ màn hình chính có thể không tải file xuống được
+  if (matchMedia("(pointer: coarse)").matches && navigator.canShare?.({ files: [file] })) return void navigator.share({ files: [file] }).catch(() => {});
+  const url = URL.createObjectURL(file);
+  el("a", { href: url, download: file.name }).click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+
+$("restore").onchange = async e => {
+  const file = e.target.files[0];
+  e.target.value = "";
+  if (!file) return;
+  let data;
+  try { data = JSON.parse(await file.text()); } catch { data = null; }
+  if (data?.app !== "zh-quiz" || !Array.isArray(data.library) || !Array.isArray(data.history) || !data.wrong) {
+    return $("status").textContent = "File này không phải file sao lưu.";
+  }
+  if (!confirm("Thay toàn bộ thư viện, câu sai và lịch sử bằng dữ liệu trong file?")) return;
+  library = data.library.filter(q => !check(q));
+  wrong = toWrong(data.wrong);
+  history_ = data.history;
+  save("zh-library", library); saveWrong(); save("zh-history", history_);
+  resetExam();
+  renderLibrary(); renderHistory();
+  $("status").textContent = `Đã khôi phục ${library.length} câu.`;
+};
+
+$("make").onclick = () => {
+  if (ticker && answered() && !confirm("Đề đang làm chưa nộp. Bỏ và tạo đề mới?")) return;
+  const topics = [...document.querySelectorAll("#topics input:checked")].map(i => i.value);
+  const pool = library.filter(q =>
+    (!topics.length || topics.includes(q.topic)) && (!$("only-wrong").checked || wrong.has(q.id)));
+  const missing = [];
+  exam = Object.entries(TYPES).flatMap(([type, name]) => {
+    const want = Math.max(0, Math.floor(+$("n-" + type).value || 0));
+    const picked = shuffle(pool.filter(q => q.type === type)).slice(0, want);
+    if (picked.length < want) missing.push(`${name}: cần ${want}, chỉ có ${picked.length}`);
+    return picked;
+  });
+  $("warn").textContent = missing.join("\n");
+  renderExam();
+  startTimer();
+  if (exam.length && matchMedia("(max-width: 600px)").matches) $("exam").scrollIntoView();
+};
+
+// Bấm từ để đưa lên dòng trả lời, bấm lại để bỏ xuống
+function orderInput(q, i) {
+  const value = el("input", { type: "hidden", name: "q" + i });
+  const line = el("div", { className: "line", lang: "zh-CN" });
+  const pool = el("div", { className: "chips", lang: "zh-CN" });
+  for (const word of shuffle(q.words)) {
+    const chip = el("button", { type: "button", className: "zh", textContent: word });
+    chip.onclick = () => {
+      (chip.parentNode === pool ? line : pool).append(chip);
+      value.value = [...line.children].map(c => c.textContent).join("");
+      chip.focus();
+      updateProgress();
+    };
+    pool.append(chip);
+  }
+  return el("div", {}, value, line, pool);
+}
+
+// Phân loại: mỗi mục một ô chọn
+function classifyInput(q, i) {
+  const value = el("input", { type: "hidden", name: "q" + i });
+  const items = shuffle(q.items.map((x, k) => k));
+  const selects = [];
+  const rows = items.map(k => {
+    const select = el("select", { lang: "zh-CN", ariaLabel: q.items[k].text }, el("option", { value: "", textContent: "Chọn…" }),
+      ...q.options.map(o => el("option", { value: o, textContent: o })));
+    select.oninput = () => value.value = selects.every(x => x.value) ? selects.map(x => x.value).join("|") : "";
+    selects[k] = select;
+    const row = el("div", { className: "item" }, el("span", { className: "zh", lang: "zh-CN", textContent: q.items[k].text }), select);
+    row.dataset.k = k;
+    return row;
+  });
+  return el("div", {}, value, ...rows);
+}
+
+const leaves = t => Array.isArray(t) ? t.slice(1).flatMap(leaves) : [t];
+// Đổi cây đáp án thành danh sách đoạn: { from, to, cuts, rel }, to không tính vào đoạn
+function segments(tree, from = 0) {
+  if (!Array.isArray(tree)) return [];
+  const own = { from, to: from + leaves(tree).length, cuts: [], rel: tree[0] };
+  const list = [own];
+  let at = from;
+  for (const part of tree.slice(1)) {
+    if (at > from) own.cuts.push(at);
+    list.push(...segments(part, at));
+    at += leaves(part).length;
+  }
+  return list;
+}
+const segKey = s => `${s.from}-${s.to}:${s.cuts.join(",")}:${s.rel}`;
+
+// Bấm vạch để cắt, chọn quan hệ, rồi cắt tiếp từng đoạn con
+function treeInput(q, i) {
+  const words = leaves(q.tree);
+  const value = el("input", { type: "hidden", name: "q" + i });
+  const collect = n => n.cuts.length ? [n, ...n.kids.flatMap(collect)] : [];
+  let root;
+  const sync = () => {
+    value.value = JSON.stringify(collect(root).map(({ from, to, cuts, rel }) => ({ from, to, cuts, rel })));
+    if (!root.cuts.length) value.value = "";
+    updateProgress();
+  };
+  const segment = (from, to) => {
+    const node = { from, to, cuts: [], rel: "", kids: [] };
+    const kids = el("div");
+    const select = el("select", { hidden: true, lang: "zh-CN", ariaLabel: "Quan hệ" }, el("option", { value: "", textContent: "Quan hệ?" }),
+      ...RELS[q.type].map(r => el("option", { value: r, textContent: r })));
+    select.onchange = () => { node.rel = select.value; sync(); };
+    const line = el("div", { className: "cutline zh", lang: "zh-CN" });
+    for (let k = from; k < to; k++) {
+      if (k > from) {
+        const cut = el("button", { type: "button", className: "cut", textContent: "┊", ariaLabel: `Cắt trước ${words[k]}` });
+        cut.setAttribute("aria-pressed", false);
+        cut.onclick = () => {
+          const on = !node.cuts.includes(k);
+          node.cuts = on ? [...node.cuts, k].sort((a, b) => a - b) : node.cuts.filter(c => c !== k);
+          cut.textContent = on ? "｜" : "┊";
+          cut.setAttribute("aria-pressed", on);
+          select.hidden = !node.cuts.length;
+          const edges = [from, ...node.cuts, to];
+          const parts = node.cuts.length ? edges.slice(1).map((end, x) => [edges[x], end]).filter(([a, b]) => b - a > 1) : [];
+          // đoạn con không đổi ranh giới thì giữ nguyên phần đã làm
+          node.kids = parts.map(([a, b]) => node.kids.find(n => n.from === a && n.to === b) ?? segment(a, b));
+          kids.replaceChildren(...node.kids.map(n => n.view));
+          sync();
+        };
+        line.append(cut);
+      }
+      line.append(el("span", { textContent: words[k] }));
+    }
+    node.view = el("div", { className: "seg" }, line, select, kids);
+    return node;
+  };
+  root = segment(0, words.length);
+  const help = q.type === "parse"
+    ? "Bấm vạch ┊ để cắt, chọn quan hệ, rồi cắt tiếp từng phần đến khi hết. 联合, 连谓, 兼语 có thể cắt nhiều vạch cùng lúc. 的, 地, 得, 和 trong ngoặc không tính là thành phần."
+    : "Bấm vạch ┊ ở tầng thứ nhất trước, chọn quan hệ, rồi cắt tiếp từng nhóm phân câu.";
+  return el("div", {}, el("p", { className: "meta", textContent: help }), value, root.view);
+}
+
+// Vẽ cây đáp án theo tầng
+function treeKey(tree) {
+  if (!Array.isArray(tree)) return "";
+  const parts = tree.slice(1);
+  return el("div", { className: "key zh", lang: "zh-CN" },
+    el("p", { textContent: `${parts.map(p => leaves(p).join("")).join(" ｜ ")}　【${tree[0]}】` }),
+    ...parts.filter(Array.isArray).map(treeKey));
+}
+
+// So bài cắt với đáp án, trả về danh sách lỗi
+function treeErrors(q, raw) {
+  const words = leaves(q.tree);
+  let mine = [];
+  try { mine = JSON.parse(raw); } catch { return ["Chưa làm."]; }
+  return segments(q.tree).flatMap(s => {
+    const name = `“${words.slice(s.from, s.to).join("")}”`;
+    const m = mine.find(x => x.from === s.from && x.to === s.to);
+    if (m && segKey(m) === segKey(s)) return [];
+    if (!m) return [`${name}: chưa cắt, hoặc tầng trên cắt sai nên không có đoạn này`];
+    if (m.cuts.join() !== s.cuts.join()) return [`${name}: cắt sai chỗ`];
+    return [`${name}: cắt đúng nhưng nhầm nhãn, bạn ghi ${m.rel || "(trống)"}, đúng là ${s.rel}`];
+  });
+}
+
+function renderExam() {
+  $("summary").hidden = true;
+  showOnlyBad(false);
+  $("bar").hidden = !exam.length;
+  $("submit").disabled = false;
+  if (!exam.length) return $("exam").replaceChildren();
+  const cards = exam.map((q, i) => {
+    let body;
+    if (q.type === "classify") {
+      body = classifyInput(q, i);
+    } else if (RELS[q.type]) {
+      body = treeInput(q, i);
+    } else if (SELF.includes(q.type)) {
+      body = el("textarea", { name: "q" + i, rows: q.type === "short" ? 7 : 4, lang: "zh-CN", ariaLabel: `Bài làm câu ${i + 1}`,
+        placeholder: q.type === "fix" ? "Câu sai ở đâu, lỗi gì? Viết lại câu đúng." : "Viết ý chính" });
+    } else if (q.type === "fill" || q.type === "concept") {
+      body = el("input", { type: "text", className: "zh", name: "q" + i, lang: "zh-CN", autocomplete: "off", ariaLabel: `Đáp án câu ${i + 1}` });
+    } else if (q.type === "order") {
+      body = orderInput(q, i);
+    } else {
+      body = el("div", { className: "opts" }, ...(q.type === "tf" ? ["对", "错"] : shuffle(q.options ?? q.bank)).map((opt, k) =>
+        el("label", { className: "pick" },
+          el("input", { type: "radio", name: "q" + i, value: opt }),
+          el("span", { className: "zh", lang: "zh-CN", textContent: (q.type === "mcq" ? "ABCDEF"[k] + ". " : "") + opt }))));
+      if (q.type === "word_bank" || q.type === "tf") body.classList.add("bank");
+    }
+    return el("div", { className: "q" },
+      el("div", { className: "meta", textContent: `Câu ${i + 1} · ${TYPES[q.type]} · ${q.topic}` }),
+      el("p", { className: "zh", lang: "zh-CN", textContent: q.question }),
+      body,
+      el("p", { className: "result" }));
+  });
+  $("exam").replaceChildren(...cards);
+  updateProgress();
+}
+
+// Bỏ khoảng trắng và quy ký tự full-width về dạng thường trước khi so
+const norm = s => String(s).normalize("NFKC").replace(/\s+/g, "");
+// Câu sắp xếp không tính dấu câu
+function plain(s) { return norm(s).replace(/\p{P}/gu, ""); }
+
+// Câu từng sai phải đúng 2 lần liên tiếp mới bỏ khỏi danh sách ôn
+function remember(q, ok) {
+  if (!ok) wrong.set(q.id, 0);
+  else if (wrong.has(q.id)) wrong.get(q.id) >= 1 ? wrong.delete(q.id) : wrong.set(q.id, 1);
+}
+
+let attempt = null; // bài vừa nộp: điểm từng câu (null = chờ tự chấm) và dòng lịch sử
+
+function updateScore() {
+  const { marks, record } = attempt;
+  const waiting = marks.filter(m => m === null).length;
+  record.score = marks.filter(Boolean).length;
+  $("score").textContent = `Điểm: ${record.score}/${record.total} · ${clock(record.seconds)}` + (waiting ? ` · còn ${waiting} câu tự chấm` : "");
+  $("toggle-bad").hidden = record.score === record.total;
+  save("zh-history", history_);
+  renderHistory();
+  renderLibrary();
+}
+
+function selfMark(q, i, card) {
+  const before = wrong.get(q.id); // trạng thái trước khi chấm, để đổi ý không bị tính hai lần
+  const button = (label, ok) => {
+    const b = el("button", { type: "button", textContent: label });
+    b.setAttribute("aria-pressed", false);
+    b.onclick = () => {
+      before === undefined ? wrong.delete(q.id) : wrong.set(q.id, before);
+      remember(q, ok);
+      saveWrong();
+      attempt.marks[i] = ok;
+      card.className = "q " + (ok ? "ok" : "bad");
+      for (const x of b.parentNode.querySelectorAll("button")) x.setAttribute("aria-pressed", x === b);
+      updateScore();
+    };
+    return b;
+  };
+  return el("div", { className: "row self" }, el("span", { className: "meta", textContent: "Tự chấm:" }), button("Đạt", true), button("Chưa đạt", false));
+}
+
+$("exam").onsubmit = e => {
+  e.preventDefault();
+  const blank = exam.length - answered();
+  if (e.submitter && blank && !confirm(`Còn ${blank} câu chưa làm. Vẫn nộp bài?`)) return;
+  stopTimer();
+  const seconds = limit ? Math.min(elapsed(), limit) : elapsed();
+  const form = new FormData(e.target);
+  const marks = exam.map((q, i) => {
+    const raw = form.get("q" + i) ?? "";
+    const card = e.target.children[i];
+    const result = card.querySelector(".result");
+    const notes = (q.explain ? "\n" + q.explain : "") + (q.source ? "\nNguồn: " + q.source : ""); // trang hoặc mục trong tài liệu, không bắt buộc
+    card.querySelectorAll("input, button, textarea, select").forEach(input => input.disabled = true);
+    if (SELF.includes(q.type)) {
+      card.className = "q wait";
+      result.textContent = `Đáp án tham khảo:\n${q.kind ? `【${q.kind}】` : ""}${q.answer}${notes}`;
+      card.append(selfMark(q, i, card));
+      return null; // chờ tự chấm
+    }
+    let ok, message;
+    if (q.type === "classify") {
+      const mine = raw.split("|");
+      const missed = q.items.filter((x, k) => x.answer !== mine[k]);
+      ok = !missed.length;
+      card.querySelectorAll(".item").forEach(row => row.classList.toggle("miss", missed.includes(q.items[row.dataset.k])));
+      message = `✗ Sai. Đáp án: ${q.items.map(x => `${x.text} → ${x.answer}`).join("；")}`;
+    } else if (RELS[q.type]) {
+      const errors = treeErrors(q, raw);
+      ok = !errors.length;
+      message = "✗ Sai:\n" + errors.join("\n");
+      card.append(el("p", { className: "meta", textContent: "Đáp án theo tầng:" }), treeKey(q.tree));
+    } else {
+      const answers = [q.answer].flat();
+      const clean = q.type === "order" ? plain : norm;
+      ok = answers.map(clean).includes(clean(raw));
+      message = `✗ Sai. Đáp án: ${answers.join(" / ")}`;
+    }
+    remember(q, ok);
+    card.className = "q " + (ok ? "ok" : "bad");
+    result.textContent = (ok ? "✓ Đúng" : message) + notes;
+    return ok;
+  });
+  saveWrong();
+  $("submit").disabled = true;
+  $("bar").hidden = true;
+  $("summary").hidden = false;
+  $("score").focus();
+  // Chỉ giữ 50 lần làm gần nhất
+  attempt = { marks, record: { at: Date.now(), score: 0, total: exam.length, seconds, topics: [...new Set(exam.map(q => q.topic))].join(", ") } };
+  history_ = [...history_, attempt.record].slice(-50);
+  updateScore();
+};
+
+renderLibrary();
+renderHistory();
+
+// Khi đã đưa lên mạng: tự nạp thư viện đi kèm và lưu trang để mở được lúc mất mạng.
+// Mở trực tiếp từ máy tính (file://) thì bỏ qua, vẫn nạp file bằng tay như cũ.
+if (location.protocol.startsWith("http")) {
+  fetch("thu-vien-cu-phap.json").then(res => res.ok ? res.json() : []).then(data => {
+    const good = data.filter(q => !check(q));
+    if (!good.length) return;
+    library = [...new Map([...library, ...good].map(q => [q.id, q])).values()];
+    save("zh-library", library);
+    $("lib").open = false;
+    renderLibrary();
+  }).catch(() => {}); // mất mạng: dùng thư viện đã lưu trong máy
+  navigator.serviceWorker?.register("sw.js").catch(() => {});
+}
+</script>
+</body>
+</html>
