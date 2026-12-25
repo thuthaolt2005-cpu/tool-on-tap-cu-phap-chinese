@@ -124,7 +124,7 @@
 
   <section id="setup" aria-labelledby="setup-title">
     <h2 id="setup-title">Tạo đề</h2>
-    <fieldset><legend>Đề giống bài kiểm tra trên lớp</legend><div id="presets" class="row"></div></fieldset>
+    <fieldset><legend>Đề nhanh 20 phút</legend><div id="presets" class="row"></div></fieldset>
     <fieldset><legend>Chủ điểm</legend><div id="topics" class="row"></div></fieldset>
     <fieldset>
       <legend>Số câu mỗi dạng</legend>
@@ -422,9 +422,9 @@ $("make").onclick = () => {
 
 // Đề dựng theo hai bài kiểm tra mẫu: gần như toàn trắc nghiệm, 20 phút
 const PRESETS = [
-  { name: "Bài 1: 短语 (40 câu, 20 phút)", minutes: 20, counts: { mcq: 38, tf: 2 }, maxLevels: 13,
+  { name: "Cụm từ 短语 · 40 câu", minutes: 20, counts: { mcq: 38, tf: 2 }, maxLevels: 13,
     topics: ["短语的结构类型", "多义短语", "短语的分析", "语素、词和短语", "数层次"] },
-  { name: "Bài 2: 句子成分, 句型 (43 câu, 20 phút)", minutes: 20, counts: { mcq: 40, tf: 3 }, maxLevels: 8,
+  { name: "Câu 句子成分, 句型 · 43 câu", minutes: 20, counts: { mcq: 40, tf: 3 }, maxLevels: 8,
     topics: ["主语", "谓语", "宾语", "定语", "状语", "补语", "中心语和独立语", "句型", "句类和变式句", "其他句式", "“被”字句", "数层次"] }
 ];
 $("presets").append(...PRESETS.map(p => {
