@@ -35,6 +35,7 @@
   details[open] summary { margin-bottom:12px; }
   fieldset { border:0; padding:0; margin:14px 0 0; }
   legend { font-weight:600; font-size:.9rem; padding:0; margin-bottom:6px; }
+  .hint { color:var(--mute); font-weight:400; }
   .meta { color:var(--mute); font-size:.875rem; margin:0; }
   .zh { font:1.35rem/1.8 Cambria, "Times New Roman", "Songti SC", "Noto Serif SC", SimSun, serif; }
   input, button, textarea, select { font:inherit; color:inherit; }
@@ -125,7 +126,7 @@
   <section id="setup" aria-labelledby="setup-title">
     <h2 id="setup-title">Tạo đề</h2>
     <fieldset><legend>Đề nhanh 20 phút</legend><div id="presets" class="row"></div></fieldset>
-    <fieldset><legend>Chủ điểm</legend><div id="topics" class="row"></div></fieldset>
+    <fieldset><legend>Chủ điểm <span id="topics-hint" class="hint">(không chọn = lấy tất cả)</span></legend><div id="topics" class="row"></div></fieldset>
     <fieldset>
       <legend>Số câu mỗi dạng</legend>
       <div class="counts">
@@ -264,8 +265,9 @@ function renderLibrary() {
   const topics = [...new Set(library.map(q => q.topic))];
   $("topics").replaceChildren(
     ...topics.map(t => el("label", { className: "pick" }, el("input", { type: "checkbox", value: t, checked: checked.has(t) }), t)),
-    el("p", { className: "meta", textContent: topics.length ? "Không chọn = lấy tất cả" : "Chưa có câu nào. Mở “Thư viện đề” bên dưới để nạp file." })
+    ...(topics.length ? [] : [el("p", { className: "meta", textContent: "Chưa có câu nào. Mở “Thư viện đề” bên dưới để nạp file." })])
   );
+  $("topics-hint").hidden = !topics.length;
   $("make").disabled = !library.length;
   if (!library.length) $("lib").open = true;
 }
