@@ -707,7 +707,9 @@ if (location.protocol.startsWith("http")) {
   fetch("thu-vien-cu-phap.json").then(res => res.ok ? res.json() : []).then(data => {
     const good = data.filter(q => !check(q));
     if (!good.length) return;
-    library = [...new Map([...library, ...good].map(q => [q.id, q])).values()];
+    // câu của thư viện này đã bị xóa ở bản mới thì xóa theo; câu bạn tự nạp vẫn giữ
+    const own = library.filter(q => !q.id.startsWith("bai01-"));
+    library = [...new Map([...own, ...good].map(q => [q.id, q])).values()];
     save("zh-library", library);
     $("lib").open = false;
     renderLibrary();
