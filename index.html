@@ -124,6 +124,7 @@
 
   <section id="setup" aria-labelledby="setup-title">
     <h2 id="setup-title">Tạo đề</h2>
+    <fieldset><legend>Đề giống bài kiểm tra trên lớp</legend><div id="presets" class="row"></div></fieldset>
     <fieldset><legend>Chủ điểm</legend><div id="topics" class="row"></div></fieldset>
     <fieldset>
       <legend>Số câu mỗi dạng</legend>
@@ -398,6 +399,8 @@ $("restore").onchange = async e => {
   $("status").textContent = `Đã khôi phục ${library.length} câu.`;
 };
 
+let maxLevels = Infinity; // chỉ các nút đề mẫu mới đặt giới hạn này
+
 $("make").onclick = () => {
   if (ticker && answered() && !confirm("Đề đang làm chưa nộp. Bỏ và tạo đề mới?")) return;
   const topics = [...document.querySelectorAll("#topics input:checked")].map(i => i.value);
@@ -406,7 +409,8 @@ $("make").onclick = () => {
   const missing = [];
   exam = Object.entries(TYPES).flatMap(([type, name]) => {
     const want = Math.max(0, Math.floor(+$("n-" + type).value || 0));
-    const picked = shuffle(pool.filter(q => q.type === type)).slice(0, want);
+    let levels = 0; // câu đếm tầng không vượt quá mức của đề mẫu
+    const picked = shuffle(pool.filter(q => q.type === type)).filter(q => q.topic !== "数层次" || ++levels <= maxLevels).slice(0, want);
     if (picked.length < want) missing.push(`${name}: cần ${want}, chỉ có ${picked.length}`);
     return picked;
   });
@@ -415,6 +419,28 @@ $("make").onclick = () => {
   startTimer();
   if (exam.length && matchMedia("(max-width: 600px)").matches) $("exam").scrollIntoView();
 };
+
+// Đề dựng theo hai bài kiểm tra mẫu: gần như toàn trắc nghiệm, 20 phút
+const PRESETS = [
+  { name: "Bài 1: 短语 (40 câu, 20 phút)", minutes: 20, counts: { mcq: 38, tf: 2 }, maxLevels: 13,
+    topics: ["短语的结构类型", "多义短语", "短语的分析", "语素、词和短语", "数层次"] },
+  { name: "Bài 2: 句子成分, 句型 (43 câu, 20 phút)", minutes: 20, counts: { mcq: 40, tf: 3 }, maxLevels: 8,
+    topics: ["主语", "谓语", "宾语", "定语", "状语", "补语", "中心语和独立语", "句型", "句类和变式句", "其他句式", "“被”字句", "数层次"] }
+];
+$("presets").append(...PRESETS.map(p => {
+  const button = el("button", { type: "button", textContent: p.name });
+  button.onclick = () => {
+    if (!library.length) return void ($("warn").textContent = "Chưa có câu nào, hãy nạp thư viện trước.");
+    document.querySelectorAll("#topics input").forEach(i => i.checked = p.topics.includes(i.value));
+    Object.keys(TYPES).forEach(t => $("n-" + t).value = p.counts[t] ?? 0);
+    $("minutes").value = p.minutes;
+    $("only-wrong").checked = false;
+    maxLevels = p.maxLevels;
+    $("make").click();
+    maxLevels = Infinity;
+  };
+  return button;
+}));
 
 // Bấm từ để đưa lên dòng trả lời, bấm lại để bỏ xuống
 function orderInput(q, i) {

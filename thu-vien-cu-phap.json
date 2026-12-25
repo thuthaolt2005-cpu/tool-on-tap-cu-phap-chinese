@@ -9159,5 +9159,2701 @@
   "answer": "对",
   "explain": "Gọi là câu phức quan hệ hỗn hợp (混合关系复句).",
   "source": "Trang 95"
+ },
+ {
+  "id": "bai01-637",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“衣服上绣着一朵漂亮的牡丹花”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 衣服上｜绣着一朵漂亮的牡丹花（主谓）\nTầng 2: 绣着｜一朵漂亮的牡丹花（动宾）\nTầng 3: 一朵｜漂亮的牡丹花（定中）\nTầng 4: 漂亮的｜牡丹花（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-638",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“那辆刚买的自行车被弟弟骑走了”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 那辆刚买的自行车｜被弟弟骑走了（主谓）\nTầng 2: 那辆｜刚买的自行车（定中）；被弟弟｜骑走了（状中）\nTầng 3: 刚买的｜自行车（定中）；骑｜走了（中补）\nTầng 4: 刚｜买的（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-639",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“我们班的班长小兰昨天买回了一台新电脑”这个句子有___层。",
+  "options": [
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 我们班的班长小兰｜昨天买回了一台新电脑（主谓）\nTầng 2: 我们班的｜班长小兰（定中）；昨天｜买回了一台新电脑（状中）\nTầng 3: 班长｜小兰（同位）；买回了｜一台新电脑（动宾）\nTầng 4: 买｜回了（中补）；一台｜新电脑（定中）\nTầng 5: 新｜电脑（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-640",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“喜欢看武侠小说的同学都来了”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 喜欢看武侠小说的同学｜都来了（主谓）\nTầng 2: 喜欢看武侠小说的｜同学（定中）；都｜来了（状中）\nTầng 3: 喜欢｜看武侠小说的（动宾）\nTầng 4: 看｜武侠小说的（动宾）\nTầng 5: 武侠｜小说的（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-641",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“全班同学都已经写完了汉语作业”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 全班同学｜都已经写完了汉语作业（主谓）\nTầng 2: 全班｜同学（定中）；都｜已经写完了汉语作业（状中）\nTầng 3: 已经｜写完了汉语作业（状中）\nTầng 4: 写完了｜汉语作业（动宾）\nTầng 5: 写｜完了（中补）；汉语｜作业（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-642",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他拆开包裹看了一遍”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 他｜拆开包裹看了一遍（主谓）\nTầng 2: 拆开包裹｜看了一遍（连谓）\nTầng 3: 拆开｜包裹（动宾）；看了｜一遍（中补）\nTầng 4: 拆｜开（中补）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-643",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“奶奶的笑声那么温柔、那么好听”这个句子有___层。",
+  "options": [
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 奶奶的笑声｜那么温柔、那么好听（主谓）\nTầng 2: 奶奶的｜笑声（定中）；那么温柔、｜那么好听（联合）\nTầng 3: 那么｜温柔、（状中）；那么｜好听（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-644",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他们常常和和气气地把道理说清楚”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 他们｜常常和和气气地把道理说清楚（主谓）\nTầng 2: 常常｜和和气气地把道理说清楚（状中）\nTầng 3: 和和气气地｜把道理说清楚（状中）\nTầng 4: 把道理｜说清楚（状中）\nTầng 5: 说｜清楚（中补）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-645",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“我有个朋友在上海学法律”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 我｜有个朋友在上海学法律（主谓）\nTầng 2: 有｜个朋友｜在上海学法律（兼语）\nTầng 3: 个｜朋友（定中）；在上海｜学法律（状中）\nTầng 4: 学｜法律（动宾）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-646",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“这种不透气的衣服真不舒服”这个句子有___层。",
+  "options": [
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 这种不透气的衣服｜真不舒服（主谓）\nTầng 2: 这种｜不透气的衣服（定中）；真｜不舒服（状中）\nTầng 3: 不透气的｜衣服（定中）；不｜舒服（状中）\nTầng 4: 不｜透气的（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-647",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“老师鼓励同学们多说汉语”这个句子有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 老师｜鼓励同学们多说汉语（主谓）\nTầng 2: 鼓励｜同学们｜多说汉语（兼语）\nTầng 3: 多｜说汉语（状中）\nTầng 4: 说｜汉语（动宾）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-648",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“我的一个非常要好的朋友”这个短语有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 我的｜一个非常要好的朋友（定中）\nTầng 2: 一个｜非常要好的朋友（定中）\nTầng 3: 非常要好的｜朋友（定中）\nTầng 4: 非常｜要好的（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-649",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他跑得比谁都快”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 他｜跑得比谁都快（主谓）\nTầng 2: 跑得｜比谁都快（中补）\nTầng 3: 比谁｜都快（状中）\nTầng 4: 都｜快（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-650",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“大家希望你早点儿好起来”这个句子有___层。",
+  "options": [
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 大家｜希望你早点儿好起来（主谓）\nTầng 2: 希望｜你早点儿好起来（动宾）\nTầng 3: 你｜早点儿好起来（主谓）\nTầng 4: 早点儿｜好起来（状中）\nTầng 5: 好｜起来（中补）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-651",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“姐姐买了一条颜色鲜艳的裙子”这个句子有___层。",
+  "options": [
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 姐姐｜买了一条颜色鲜艳的裙子（主谓）\nTầng 2: 买了｜一条颜色鲜艳的裙子（动宾）\nTầng 3: 一条｜颜色鲜艳的裙子（定中）\nTầng 4: 颜色鲜艳的｜裙子（定中）\nTầng 5: 颜色｜鲜艳的（主谓）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-652",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他不参加也好”这个句子有___层。",
+  "options": [
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 他不参加｜也好（主谓）\nTầng 2: 他｜不参加（主谓）；也｜好（状中）\nTầng 3: 不｜参加（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-653",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“河内是一座历史悠久的城市”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 河内｜是一座历史悠久的城市（主谓）\nTầng 2: 是｜一座历史悠久的城市（动宾）\nTầng 3: 一座｜历史悠久的城市（定中）\nTầng 4: 历史悠久的｜城市（定中）\nTầng 5: 历史｜悠久的（主谓）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-654",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“这本书我已经看了三遍”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 这本书｜我已经看了三遍（主谓）\nTầng 2: 这本｜书（定中）；我｜已经看了三遍（主谓）\nTầng 3: 已经｜看了三遍（状中）\nTầng 4: 看了｜三遍（中补）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-655",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“妹妹喜欢听奶奶的故事”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 妹妹｜喜欢听奶奶的故事（主谓）\nTầng 2: 喜欢｜听奶奶的故事（动宾）\nTầng 3: 听｜奶奶的故事（动宾）\nTầng 4: 奶奶的｜故事（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-656",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“提高学生的写作水平”这个短语有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 提高｜学生的写作水平（动宾）\nTầng 2: 学生的｜写作水平（定中）\nTầng 3: 写作｜水平（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-657",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“爸爸骑车去市场买新鲜的蔬菜”这个句子有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 爸爸｜骑车去市场买新鲜的蔬菜（主谓）\nTầng 2: 骑车｜去市场｜买新鲜的蔬菜（连谓）\nTầng 3: 骑｜车（动宾）；去｜市场（动宾）；买｜新鲜的蔬菜（动宾）\nTầng 4: 新鲜的｜蔬菜（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-658",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“门前的那棵老树昨晚被风吹倒了”这个句子有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 门前的那棵老树｜昨晚被风吹倒了（主谓）\nTầng 2: 门前的｜那棵老树（定中）；昨晚｜被风吹倒了（状中）\nTầng 3: 那棵｜老树（定中）；被风｜吹倒了（状中）\nTầng 4: 老｜树（定中）；吹｜倒了（中补）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-659",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“这个姑娘眼睛、鼻子和嘴巴都很好看”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 这个姑娘｜眼睛、鼻子和嘴巴都很好看（主谓）\nTầng 2: 这个｜姑娘（定中）；眼睛、鼻子和嘴巴｜都很好看（主谓）\nTầng 3: 眼睛、｜鼻子和｜嘴巴（联合）；都｜很好看（状中）\nTầng 4: 很｜好看（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-660",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“我们班的班长前天买回了一台外国的新式电脑”这个句子有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "六",
+  "explain": "Tầng 1: 我们班的班长｜前天买回了一台外国的新式电脑（主谓）\nTầng 2: 我们班的｜班长（定中）；前天｜买回了一台外国的新式电脑（状中）\nTầng 3: 买回了｜一台外国的新式电脑（动宾）\nTầng 4: 买｜回了（中补）；一台｜外国的新式电脑（定中）\nTầng 5: 外国的｜新式电脑（定中）\nTầng 6: 新式｜电脑（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-661",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他知道妹妹非常喜欢那本小说”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "六",
+  "explain": "Tầng 1: 他｜知道妹妹非常喜欢那本小说（主谓）\nTầng 2: 知道｜妹妹非常喜欢那本小说（动宾）\nTầng 3: 妹妹｜非常喜欢那本小说（主谓）\nTầng 4: 非常｜喜欢那本小说（状中）\nTầng 5: 喜欢｜那本小说（动宾）\nTầng 6: 那本｜小说（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-662",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“班长小兰很热情”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "二",
+  "explain": "Tầng 1: 班长小兰｜很热情（主谓）\nTầng 2: 班长｜小兰（同位）；很｜热情（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-663",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他的姐姐是一名优秀的医生”这个句子有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 他的姐姐｜是一名优秀的医生（主谓）\nTầng 2: 他的｜姐姐（定中）；是｜一名优秀的医生（动宾）\nTầng 3: 一名｜优秀的医生（定中）\nTầng 4: 优秀的｜医生（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-664",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“我昨天买了一本词典”这个句子有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 我｜昨天买了一本词典（主谓）\nTầng 2: 昨天｜买了一本词典（状中）\nTầng 3: 买了｜一本词典（动宾）\nTầng 4: 一本｜词典（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-665",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“妈妈让我买酱油”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 妈妈｜让我买酱油（主谓）\nTầng 2: 让｜我｜买酱油（兼语）\nTầng 3: 买｜酱油（动宾）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-666",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他推开门走出教室”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "四",
+  "explain": "Tầng 1: 他｜推开门走出教室（主谓）\nTầng 2: 推开门｜走出教室（连谓）\nTầng 3: 推开｜门（动宾）；走出｜教室（动宾）\nTầng 4: 推｜开（中补）；走｜出（中补）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-667",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“这部电影非常感人”这个句子有___层。",
+  "options": [
+   "二",
+   "三",
+   "四",
+   "五"
+  ],
+  "answer": "二",
+  "explain": "Tầng 1: 这部电影｜非常感人（主谓）\nTầng 2: 这部｜电影（定中）；非常｜感人（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-668",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他身体很好”这个句子有___层。",
+  "options": [
+   "三",
+   "四",
+   "五",
+   "六"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 他｜身体很好（主谓）\nTầng 2: 身体｜很好（主谓）\nTầng 3: 很｜好（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-669",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“我的杯子被他打碎了”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 我的杯子｜被他打碎了（主谓）\nTầng 2: 我的｜杯子（定中）；被他｜打碎了（状中）\nTầng 3: 打｜碎了（中补）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-670",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“老师的三本新书”这个短语有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 老师的｜三本新书（定中）\nTầng 2: 三本｜新书（定中）\nTầng 3: 新｜书（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-671",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“我朋友的妹妹的老师”这个短语有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 我朋友的妹妹的｜老师（定中）\nTầng 2: 我朋友的｜妹妹的（定中）\nTầng 3: 我｜朋友的（定中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-672",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他昨天在图书馆认真地复习语法”这个句子有___层。",
+  "options": [
+   "四",
+   "五",
+   "六",
+   "七"
+  ],
+  "answer": "五",
+  "explain": "Tầng 1: 他｜昨天在图书馆认真地复习语法（主谓）\nTầng 2: 昨天｜在图书馆认真地复习语法（状中）\nTầng 3: 在图书馆｜认真地复习语法（状中）\nTầng 4: 认真地｜复习语法（状中）\nTầng 5: 复习｜语法（动宾）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-673",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "用层次分析法分析，“他买的苹果香蕉和葡萄都很甜”这个句子有___层。",
+  "options": [
+   "一",
+   "二",
+   "三",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "Tầng 1: 他买的苹果香蕉和葡萄｜都很甜（主谓）\nTầng 2: 他买的｜苹果香蕉和葡萄（定中）；都｜很甜（状中）\nTầng 3: 他｜买的（主谓）；苹果｜香蕉和｜葡萄（联合）；很｜甜（状中）\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-674",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：衣服上绣着一朵漂亮的牡丹花",
+  "tree": [
+   "主谓",
+   "衣服上",
+   [
+    "动宾",
+    "绣着",
+    [
+     "定中",
+     "一朵",
+     [
+      "定中",
+      "漂亮（的）",
+      "牡丹花"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-675",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：那辆刚买的自行车被弟弟骑走了",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "那辆",
+    [
+     "定中",
+     [
+      "状中",
+      "刚",
+      "买（的）"
+     ],
+     "自行车"
+    ]
+   ],
+   [
+    "状中",
+    "被弟弟",
+    [
+     "中补",
+     "骑",
+     "走了"
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-676",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我们班的班长小兰昨天买回了一台新电脑",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "我们班（的）",
+    [
+     "同位",
+     "班长",
+     "小兰"
+    ]
+   ],
+   [
+    "状中",
+    "昨天",
+    [
+     "动宾",
+     [
+      "中补",
+      "买",
+      "回了"
+     ],
+     [
+      "定中",
+      "一台",
+      [
+       "定中",
+       "新",
+       "电脑"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 5 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-677",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：喜欢看武侠小说的同学都来了",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    [
+     "动宾",
+     "喜欢",
+     [
+      "动宾",
+      "看",
+      [
+       "定中",
+       "武侠",
+       "小说（的）"
+      ]
+     ]
+    ],
+    "同学"
+   ],
+   [
+    "状中",
+    "都",
+    "来了"
+   ]
+  ],
+  "explain": "Câu này có 5 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-678",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：全班同学都已经写完了汉语作业",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "全班",
+    "同学"
+   ],
+   [
+    "状中",
+    "都",
+    [
+     "状中",
+     "已经",
+     [
+      "动宾",
+      [
+       "中补",
+       "写",
+       "完了"
+      ],
+      [
+       "定中",
+       "汉语",
+       "作业"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 5 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-679",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他拆开包裹看了一遍",
+  "tree": [
+   "主谓",
+   "他",
+   [
+    "连谓",
+    [
+     "动宾",
+     [
+      "中补",
+      "拆",
+      "开"
+     ],
+     "包裹"
+    ],
+    [
+     "中补",
+     "看了",
+     "一遍"
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-680",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：奶奶的笑声那么温柔、那么好听",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "奶奶（的）",
+    "笑声"
+   ],
+   [
+    "联合",
+    [
+     "状中",
+     "那么",
+     "温柔、"
+    ],
+    [
+     "状中",
+     "那么",
+     "好听"
+    ]
+   ]
+  ],
+  "explain": "Câu này có 3 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-681",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他们常常和和气气地把道理说清楚",
+  "tree": [
+   "主谓",
+   "他们",
+   [
+    "状中",
+    "常常",
+    [
+     "状中",
+     "和和气气（地）",
+     [
+      "状中",
+      "把道理",
+      [
+       "中补",
+       "说",
+       "清楚"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 5 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-682",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我有个朋友在上海学法律",
+  "tree": [
+   "主谓",
+   "我",
+   [
+    "兼语",
+    "有",
+    [
+     "定中",
+     "个",
+     "朋友"
+    ],
+    [
+     "状中",
+     "在上海",
+     [
+      "动宾",
+      "学",
+      "法律"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-683",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：这种不透气的衣服真不舒服",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "这种",
+    [
+     "定中",
+     [
+      "状中",
+      "不",
+      "透气（的）"
+     ],
+     "衣服"
+    ]
+   ],
+   [
+    "状中",
+    "真",
+    [
+     "状中",
+     "不",
+     "舒服"
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-684",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：老师鼓励同学们多说汉语",
+  "tree": [
+   "主谓",
+   "老师",
+   [
+    "兼语",
+    "鼓励",
+    "同学们",
+    [
+     "状中",
+     "多",
+     [
+      "动宾",
+      "说",
+      "汉语"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-685",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我的一个非常要好的朋友",
+  "tree": [
+   "定中",
+   "我（的）",
+   [
+    "定中",
+    "一个",
+    [
+     "定中",
+     [
+      "状中",
+      "非常",
+      "要好（的）"
+     ],
+     "朋友"
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-686",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他跑得比谁都快",
+  "tree": [
+   "主谓",
+   "他",
+   [
+    "中补",
+    "跑（得）",
+    [
+     "状中",
+     "比谁",
+     [
+      "状中",
+      "都",
+      "快"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-687",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：大家希望你早点儿好起来",
+  "tree": [
+   "主谓",
+   "大家",
+   [
+    "动宾",
+    "希望",
+    [
+     "主谓",
+     "你",
+     [
+      "状中",
+      "早点儿",
+      [
+       "中补",
+       "好",
+       "起来"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 5 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-688",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：姐姐买了一条颜色鲜艳的裙子",
+  "tree": [
+   "主谓",
+   "姐姐",
+   [
+    "动宾",
+    "买了",
+    [
+     "定中",
+     "一条",
+     [
+      "定中",
+      [
+       "主谓",
+       "颜色",
+       "鲜艳（的）"
+      ],
+      "裙子"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 5 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-689",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他不参加也好",
+  "tree": [
+   "主谓",
+   [
+    "主谓",
+    "他",
+    [
+     "状中",
+     "不",
+     "参加"
+    ]
+   ],
+   [
+    "状中",
+    "也",
+    "好"
+   ]
+  ],
+  "explain": "Câu này có 3 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-690",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：河内是一座历史悠久的城市",
+  "tree": [
+   "主谓",
+   "河内",
+   [
+    "动宾",
+    "是",
+    [
+     "定中",
+     "一座",
+     [
+      "定中",
+      [
+       "主谓",
+       "历史",
+       "悠久（的）"
+      ],
+      "城市"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 5 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-691",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：这本书我已经看了三遍",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "这本",
+    "书"
+   ],
+   [
+    "主谓",
+    "我",
+    [
+     "状中",
+     "已经",
+     [
+      "中补",
+      "看了",
+      "三遍"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-692",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：妹妹喜欢听奶奶的故事",
+  "tree": [
+   "主谓",
+   "妹妹",
+   [
+    "动宾",
+    "喜欢",
+    [
+     "动宾",
+     "听",
+     [
+      "定中",
+      "奶奶（的）",
+      "故事"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-693",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：提高学生的写作水平",
+  "tree": [
+   "动宾",
+   "提高",
+   [
+    "定中",
+    "学生（的）",
+    [
+     "定中",
+     "写作",
+     "水平"
+    ]
+   ]
+  ],
+  "explain": "Câu này có 3 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-694",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：爸爸骑车去市场买新鲜的蔬菜",
+  "tree": [
+   "主谓",
+   "爸爸",
+   [
+    "连谓",
+    [
+     "动宾",
+     "骑",
+     "车"
+    ],
+    [
+     "动宾",
+     "去",
+     "市场"
+    ],
+    [
+     "动宾",
+     "买",
+     [
+      "定中",
+      "新鲜（的）",
+      "蔬菜"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-695",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：门前的那棵老树昨晚被风吹倒了",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "门前（的）",
+    [
+     "定中",
+     "那棵",
+     [
+      "定中",
+      "老",
+      "树"
+     ]
+    ]
+   ],
+   [
+    "状中",
+    "昨晚",
+    [
+     "状中",
+     "被风",
+     [
+      "中补",
+      "吹",
+      "倒了"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-696",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：这个姑娘眼睛、鼻子和嘴巴都很好看",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "这个",
+    "姑娘"
+   ],
+   [
+    "主谓",
+    [
+     "联合",
+     "眼睛、",
+     "鼻子（和）",
+     "嘴巴"
+    ],
+    [
+     "状中",
+     "都",
+     [
+      "状中",
+      "很",
+      "好看"
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 4 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-697",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：我们班的班长前天买回了一台外国的新式电脑",
+  "tree": [
+   "主谓",
+   [
+    "定中",
+    "我们班（的）",
+    "班长"
+   ],
+   [
+    "状中",
+    "前天",
+    [
+     "动宾",
+     [
+      "中补",
+      "买",
+      "回了"
+     ],
+     [
+      "定中",
+      "一台",
+      [
+       "定中",
+       "外国（的）",
+       [
+        "定中",
+        "新式",
+        "电脑"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 6 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-698",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：他知道妹妹非常喜欢那本小说",
+  "tree": [
+   "主谓",
+   "他",
+   [
+    "动宾",
+    "知道",
+    [
+     "主谓",
+     "妹妹",
+     [
+      "状中",
+      "非常",
+      [
+       "动宾",
+       "喜欢",
+       [
+        "定中",
+        "那本",
+        "小说"
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "explain": "Câu này có 6 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-699",
+  "topic": "单句层次分析",
+  "type": "parse",
+  "question": "用层次分析法分析：班长小兰很热情",
+  "tree": [
+   "主谓",
+   [
+    "同位",
+    "班长",
+    "小兰"
+   ],
+   [
+    "状中",
+    "很",
+    "热情"
+   ]
+  ],
+  "explain": "Câu này có 2 tầng.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-700",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“那辆刚买的自行车被弟弟骑走了”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语三层，谓语三层",
+   "主语三层，谓语二层",
+   "主语二层，谓语三层",
+   "主语四层，谓语二层"
+  ],
+  "answer": "主语三层，谓语二层",
+  "explain": "Tầng 1: 那辆刚买的自行车｜被弟弟骑走了（主谓）\nTầng 2: 那辆｜刚买的自行车（定中）；被弟弟｜骑走了（状中）\nTầng 3: 刚买的｜自行车（定中）；骑｜走了（中补）\nTầng 4: 刚｜买的（状中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-701",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“我们班的班长小兰昨天买回了一台新电脑”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语三层，谓语四层",
+   "主语二层，谓语五层",
+   "主语二层，谓语四层",
+   "主语四层，谓语二层"
+  ],
+  "answer": "主语二层，谓语四层",
+  "explain": "Tầng 1: 我们班的班长小兰｜昨天买回了一台新电脑（主谓）\nTầng 2: 我们班的｜班长小兰（定中）；昨天｜买回了一台新电脑（状中）\nTầng 3: 班长｜小兰（同位）；买回了｜一台新电脑（动宾）\nTầng 4: 买｜回了（中补）；一台｜新电脑（定中）\nTầng 5: 新｜电脑（定中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-702",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“喜欢看武侠小说的同学都来了”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语一层，谓语四层",
+   "主语五层，谓语一层",
+   "主语四层，谓语一层",
+   "主语四层，谓语二层"
+  ],
+  "answer": "主语四层，谓语一层",
+  "explain": "Tầng 1: 喜欢看武侠小说的同学｜都来了（主谓）\nTầng 2: 喜欢看武侠小说的｜同学（定中）；都｜来了（状中）\nTầng 3: 喜欢｜看武侠小说的（动宾）\nTầng 4: 看｜武侠小说的（动宾）\nTầng 5: 武侠｜小说的（定中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-703",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“全班同学都已经写完了汉语作业”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语一层，谓语五层",
+   "主语一层，谓语四层",
+   "主语二层，谓语四层",
+   "主语四层，谓语一层"
+  ],
+  "answer": "主语一层，谓语四层",
+  "explain": "Tầng 1: 全班同学｜都已经写完了汉语作业（主谓）\nTầng 2: 全班｜同学（定中）；都｜已经写完了汉语作业（状中）\nTầng 3: 已经｜写完了汉语作业（状中）\nTầng 4: 写完了｜汉语作业（动宾）\nTầng 5: 写｜完了（中补）；汉语｜作业（定中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-704",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“奶奶的笑声那么温柔、那么好听”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语一层，谓语三层",
+   "主语一层，谓语二层",
+   "主语二层，谓语一层",
+   "主语二层，谓语二层"
+  ],
+  "answer": "主语一层，谓语二层",
+  "explain": "Tầng 1: 奶奶的笑声｜那么温柔、那么好听（主谓）\nTầng 2: 奶奶的｜笑声（定中）；那么温柔、｜那么好听（联合）\nTầng 3: 那么｜温柔、（状中）；那么｜好听（状中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-705",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“这种不透气的衣服真不舒服”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语三层，谓语三层",
+   "主语三层，谓语二层",
+   "主语二层，谓语三层",
+   "主语四层，谓语二层"
+  ],
+  "answer": "主语三层，谓语二层",
+  "explain": "Tầng 1: 这种不透气的衣服｜真不舒服（主谓）\nTầng 2: 这种｜不透气的衣服（定中）；真｜不舒服（状中）\nTầng 3: 不透气的｜衣服（定中）；不｜舒服（状中）\nTầng 4: 不｜透气的（状中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-706",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“门前的那棵老树昨晚被风吹倒了”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语三层，谓语三层",
+   "主语三层，谓语四层",
+   "主语四层，谓语三层",
+   "主语四层，谓语四层"
+  ],
+  "answer": "主语三层，谓语三层",
+  "explain": "Tầng 1: 门前的那棵老树｜昨晚被风吹倒了（主谓）\nTầng 2: 门前的｜那棵老树（定中）；昨晚｜被风吹倒了（状中）\nTầng 3: 那棵｜老树（定中）；被风｜吹倒了（状中）\nTầng 4: 老｜树（定中）；吹｜倒了（中补）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-707",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“这个姑娘眼睛、鼻子和嘴巴都很好看”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语一层，谓语三层",
+   "主语一层，谓语四层",
+   "主语三层，谓语一层",
+   "主语二层，谓语三层"
+  ],
+  "answer": "主语一层，谓语三层",
+  "explain": "Tầng 1: 这个姑娘｜眼睛、鼻子和嘴巴都很好看（主谓）\nTầng 2: 这个｜姑娘（定中）；眼睛、鼻子和嘴巴｜都很好看（主谓）\nTầng 3: 眼睛、｜鼻子和｜嘴巴（联合）；都｜很好看（状中）\nTầng 4: 很｜好看（状中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-708",
+  "topic": "数层次",
+  "type": "mcq",
+  "question": "“我们班的班长前天买回了一台外国的新式电脑”中，主语和谓语内部各有几层？___",
+  "options": [
+   "主语一层，谓语五层",
+   "主语一层，谓语六层",
+   "主语二层，谓语五层",
+   "主语五层，谓语一层"
+  ],
+  "answer": "主语一层，谓语五层",
+  "explain": "Tầng 1: 我们班的班长｜前天买回了一台外国的新式电脑（主谓）\nTầng 2: 我们班的｜班长（定中）；前天｜买回了一台外国的新式电脑（状中）\nTầng 3: 买回了｜一台外国的新式电脑（动宾）\nTầng 4: 买｜回了（中补）；一台｜外国的新式电脑（定中）\nTầng 5: 外国的｜新式电脑（定中）\nTầng 6: 新式｜电脑（定中）\nTrừ tầng 1 rồi đếm riêng bên trong chủ ngữ và vị ngữ.\n(Đếm theo cách của sách: cụm lượng từ, giới từ, phương vị không cắt tiếp.)",
+  "source": "Trang 13"
+ },
+ {
+  "id": "bai01-709",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "既不是名词性、也不是谓词性，而是加词性的短语是___短语。",
+  "options": [
+   "主谓",
+   "介词",
+   "动宾",
+   "联合"
+  ],
+  "answer": "介词",
+  "explain": "Cụm giới từ thường làm trạng ngữ, định ngữ nên thuộc loại 加词性.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-710",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，不属于加词性短语的是___。",
+  "options": [
+   "大房间",
+   "大规模",
+   "把车",
+   "高质量"
+  ],
+  "answer": "大房间",
+  "explain": "“大房间” là cụm danh từ tính; ba cụm kia thường chỉ làm trạng ngữ/định ngữ.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-711",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“一个修车的”是___短语。",
+  "options": [
+   "“的”字",
+   "介词",
+   "同位",
+   "定中"
+  ],
+  "answer": "定中",
+  "explain": "Tầng ngoài: 一个｜修车的, “一个” làm định ngữ cho cụm chữ “的”.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-712",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“花了两个钟头”和“睡了两个钟头”分别是___。",
+  "options": [
+   "中补短语、动宾短语",
+   "动宾短语、中补短语",
+   "都是中补短语",
+   "都是动宾短语"
+  ],
+  "answer": "动宾短语、中补短语",
+  "explain": "“把两个钟头花了” được → tân ngữ; “把两个钟头睡了” không được → bổ ngữ.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-713",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，不是兼语短语的是___。",
+  "options": [
+   "去食堂吃饭",
+   "有人敲门",
+   "派她出差",
+   "请他帮忙"
+  ],
+  "answer": "去食堂吃饭",
+  "explain": "“去食堂吃饭” là cụm liên vị: 去 và 吃 cùng một chủ thể.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-714",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，是动宾短语的是___。",
+  "options": [
+   "热情服务",
+   "热爱生活",
+   "生活幸福",
+   "走得很慢"
+  ],
+  "answer": "热爱生活",
+  "explain": "热爱 chi phối 生活.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-715",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，是动宾短语的是___。",
+  "options": [
+   "他回来了",
+   "盼望他回来",
+   "请他回来",
+   "跑回来"
+  ],
+  "answer": "盼望他回来",
+  "explain": "“盼望” mang tân ngữ là cụm chủ vị; “请他回来” là kiêm ngữ.",
+  "source": "Trang 20"
+ },
+ {
+  "id": "bai01-716",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“打开电脑写信发给老师”由___个谓词性部分连用而成。",
+  "options": [
+   "三",
+   "二",
+   "五",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "打开电脑｜写信｜发给老师.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-717",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "比况短语中，用来比喻的成分最常见的是___。",
+  "options": [
+   "副词",
+   "动词",
+   "名词",
+   "形容词"
+  ],
+  "answer": "名词",
+  "explain": "Danh từ là thường gặp, động từ và tính từ ít hơn.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-718",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“风平浪静”按功能分类属于___短语。",
+  "options": [
+   "介词性",
+   "加词性",
+   "名词性",
+   "谓词性"
+  ],
+  "answer": "谓词性",
+  "explain": "Hai cụm chủ vị liên hợp, vị ngữ là tính từ nên thuộc vị từ tính.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-719",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，结构类型与其他三个不同的是___。",
+  "options": [
+   "天亮",
+   "头疼",
+   "洗干净",
+   "花开"
+  ],
+  "answer": "洗干净",
+  "explain": "洗干净 là trung bổ; ba cụm kia là chủ vị.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-720",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，结构类型与其他三个不同的是___。",
+  "options": [
+   "慢慢走",
+   "新衣服",
+   "旧报纸",
+   "木头桌子"
+  ],
+  "answer": "慢慢走",
+  "explain": "慢慢走 là trạng trung; ba cụm kia là định trung.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-721",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，结构类型与其他三个不同的是___。",
+  "options": [
+   "写信",
+   "洗衣服",
+   "看书",
+   "看清"
+  ],
+  "answer": "看清",
+  "explain": "看清 là trung bổ; ba cụm kia là động tân.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-722",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，结构类型与其他三个不同的是___。",
+  "options": [
+   "我们学生",
+   "春秋两季",
+   "老师和学生",
+   "首都河内"
+  ],
+  "answer": "老师和学生",
+  "explain": "老师和学生 là liên hợp; ba cụm kia là đồng vị.",
+  "source": "Trang 5"
+ },
+ {
+  "id": "bai01-723",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，结构类型与其他三个不同的是___。",
+  "options": [
+   "上街买菜",
+   "又快又好",
+   "柴米油盐",
+   "讨论并通过"
+  ],
+  "answer": "上街买菜",
+  "explain": "上街买菜 là liên vị; ba cụm kia là liên hợp.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-724",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，结构类型与其他三个不同的是___。",
+  "options": [
+   "看三本",
+   "看三遍",
+   "跑得快",
+   "高兴极了"
+  ],
+  "answer": "看三本",
+  "explain": "看三本 là động tân; ba cụm kia là trung bổ.",
+  "source": "Trang 32"
+ },
+ {
+  "id": "bai01-725",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“有个弟弟很调皮”是___短语。",
+  "options": [
+   "主谓",
+   "兼语",
+   "动宾",
+   "连谓"
+  ],
+  "answer": "兼语",
+  "explain": "“弟弟” là tân ngữ của “有”, đồng thời là chủ ngữ của “很调皮”.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-726",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“希望你早点儿来”是___短语。",
+  "options": [
+   "主谓",
+   "兼语",
+   "动宾",
+   "连谓"
+  ],
+  "answer": "动宾",
+  "explain": "“你早点儿来” là cụm chủ vị làm tân ngữ; “希望” không có nghĩa sai khiến.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-727",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "“那座老桥”是___短语。",
+  "options": [
+   "主谓",
+   "同位",
+   "定中",
+   "联合"
+  ],
+  "answer": "定中",
+  "explain": "“那座” và “老” đều là định ngữ của “桥”.",
+  "source": "Trang 2"
+ },
+ {
+  "id": "bai01-728",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，是中补短语的是___。",
+  "options": [
+   "冷天",
+   "冻坏了",
+   "很冷",
+   "怕冷"
+  ],
+  "answer": "冻坏了",
+  "explain": "“坏” là kết quả của “冻”.",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-729",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，是方位短语的是___。",
+  "options": [
+   "三天前",
+   "前三天",
+   "前面的人",
+   "房子的前面"
+  ],
+  "answer": "三天前",
+  "explain": "Từ phương vị “前” đứng sau “三天”. “前三天” và “房子的前面” là định trung.",
+  "source": "Trang 6"
+ },
+ {
+  "id": "bai01-730",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，不是介词短语的是___。",
+  "options": [
+   "向海边",
+   "比昨天",
+   "被大雨",
+   "走向海边"
+  ],
+  "answer": "走向海边",
+  "explain": "“走向海边” có trung tâm là “走”, “向海边” làm bổ ngữ.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-731",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列短语中，加上句调也不能独立成句的是___。",
+  "options": [
+   "喝茶",
+   "很漂亮",
+   "性格开朗",
+   "性格的开朗"
+  ],
+  "answer": "性格的开朗",
+  "explain": "Cụm định trung có trung tâm là vị từ thường không tự thành câu (黏着短语).",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-732",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列句子中，含有“的”字短语的是___。",
+  "options": [
+   "他的确来过。",
+   "姐姐的衣服很漂亮。",
+   "穿红衣服的是我姐姐。",
+   "这是姐姐的书包。"
+  ],
+  "answer": "穿红衣服的是我姐姐。",
+  "explain": "“穿红衣服的” chỉ người, làm chủ ngữ. “姐姐的” chỉ là định ngữ.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-733",
+  "topic": "短语的结构类型",
+  "type": "mcq",
+  "question": "下列句子中，没有“所”字短语的是___。",
+  "options": [
+   "他在研究所工作。",
+   "他所说的是真的。",
+   "大家所关心的是价格。",
+   "这是我所知道的。"
+  ],
+  "answer": "他在研究所工作。",
+  "explain": "“研究所” là danh từ, “所” không phải trợ từ.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-734",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "“我和他的老师”有歧义，主要因为___不同。",
+  "options": [
+   "声调",
+   "结构关系",
+   "词类",
+   "语气"
+  ],
+  "answer": "结构关系",
+  "explain": "Định trung (thầy của tôi và nó) hoặc liên hợp (tôi, và thầy của nó).",
+  "source": "Trang 10"
+ },
+ {
+  "id": "bai01-735",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "下列短语中，没有歧义的是___。",
+  "options": [
+   "三个学校的老师",
+   "反对的是他",
+   "漂亮的围巾",
+   "进口香水"
+  ],
+  "answer": "漂亮的围巾",
+  "explain": "Ba cụm kia đều hiểu được hai cách.",
+  "source": "Trang 9"
+ },
+ {
+  "id": "bai01-736",
+  "topic": "多义短语",
+  "type": "mcq",
+  "question": "下列办法中，不能消除短语歧义的是___。",
+  "options": [
+   "利用上下文",
+   "增加实词",
+   "增加虚词",
+   "改变字体"
+  ],
+  "answer": "改变字体",
+  "explain": "Tài liệu nêu: thêm thực từ, thêm hư từ/đổi cấu trúc, trọng âm và ngắt giọng, ngữ cảnh.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-737",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "短语的功能类是根据它相当于哪类___的功能来定的。",
+  "options": [
+   "分句",
+   "句子",
+   "词",
+   "语素"
+  ],
+  "answer": "词",
+  "explain": "Bẫy hay gặp: đề đổi “词” thành “句子”.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-738",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "按构成要素是否凝固，短语可以分为___。",
+  "options": [
+   "单义短语和多义短语",
+   "固定短语和非固定短语",
+   "简单短语和复杂短语",
+   "自由短语和黏着短语"
+  ],
+  "answer": "固定短语和非固定短语",
+  "explain": "Mỗi tiêu chí cho một cách chia khác nhau.",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-739",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "按层次的多少，短语可以分为___。",
+  "options": [
+   "单义短语和多义短语",
+   "固定短语和非固定短语",
+   "简单短语和复杂短语",
+   "自由短语和黏着短语"
+  ],
+  "answer": "简单短语和复杂短语",
+  "explain": "一层短语 và 多层短语.",
+  "source": "Trang 1"
+ },
+ {
+  "id": "bai01-740",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "层次分析时，切分出来的两个部分必须___。",
+  "options": [
+   "字数相等",
+   "能搭配，合起来符合原意",
+   "都是单个的词",
+   "都是名词性的"
+  ],
+  "answer": "能搭配，合起来符合原意",
+  "explain": "Ba điều kiện: đơn vị ngữ pháp, có quan hệ, hợp nghĩa gốc.",
+  "source": "Trang 12"
+ },
+ {
+  "id": "bai01-741",
+  "topic": "短语的分析",
+  "type": "mcq",
+  "question": "下列说法中，不正确的是___。",
+  "options": [
+   "“所”字短语是名词性短语。",
+   "介词短语属于加词性短语。",
+   "所有短语加上句调都能独立成句。",
+   "所有短语都能充当更大短语的成分。"
+  ],
+  "answer": "所有短语加上句调都能独立成句。",
+  "explain": "Một số cụm như cụm chữ “所” không tự thành câu được.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-742",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“河内是①一座②历史悠久③城市④。”中，“的”的正确位置是___。",
+  "options": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": "③",
+  "explain": "“的” đứng giữa định ngữ và trung tâm ngữ danh từ.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-743",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“他①昨天②买③书④很有意思。”中，“的”的正确位置是___。",
+  "options": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": "③",
+  "explain": "“的” đứng giữa định ngữ và trung tâm ngữ danh từ.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-744",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“这是①一个②非常③重要④问题。”中，“的”的正确位置是___。",
+  "options": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": "④",
+  "explain": "“的” đứng giữa định ngữ và trung tâm ngữ danh từ.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-745",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“妈妈①做②饭③最④好吃。”中，“的”的正确位置是___。",
+  "options": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": "②",
+  "explain": "“的” đứng giữa định ngữ và trung tâm ngữ danh từ.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-746",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“他①提出②意见③很④有道理。”中，“的”的正确位置是___。",
+  "options": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": "②",
+  "explain": "“的” đứng giữa định ngữ và trung tâm ngữ danh từ.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-747",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“同学们①有计划②复习③语法④。”中，“地”的正确位置是___。",
+  "options": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "answer": "②",
+  "explain": "“有计划” làm trạng ngữ cho “复习”.",
+  "source": "Trang 27"
+ },
+ {
+  "id": "bai01-748",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，定语次序正确的是___。",
+  "options": [
+   "她那件新买的红色毛衣",
+   "新买的红色她那件毛衣",
+   "红色她那件新买的毛衣",
+   "红色新买的那件她毛衣"
+  ],
+  "answer": "她那件新买的红色毛衣",
+  "explain": "Sở hữu → chỉ định/số lượng → động từ → tính chất → trung tâm ngữ.",
+  "source": "Trang 25"
+ },
+ {
+  "id": "bai01-749",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，定语次序正确的是___。",
+  "options": [
+   "两位我们学校语文有经验的老师",
+   "我们学校两位有经验的语文老师",
+   "有经验的语文两位我们学校老师",
+   "语文我们学校两位有经验的老师"
+  ],
+  "answer": "我们学校两位有经验的语文老师",
+  "explain": "Sở hữu → số lượng → cụm động từ → thuộc tính.",
+  "source": "Trang 25"
+ },
+ {
+  "id": "bai01-750",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“一只大白鹅”的定语有___层。",
+  "options": [
+   "一",
+   "三",
+   "二",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "一只｜大｜白: ba định ngữ xếp tầng.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-751",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "“我同学的爸爸的朋友”的定语有___层（指修饰“朋友”的定语）。",
+  "options": [
+   "一",
+   "三",
+   "二",
+   "四"
+  ],
+  "answer": "一",
+  "explain": "Chỉ một định ngữ phức tạp “我同学的爸爸”, không phải nhiều định ngữ.",
+  "source": "Trang 25"
+ },
+ {
+  "id": "bai01-752",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列词语中，一般不充当描写性定语的是___。",
+  "options": [
+   "区别词",
+   "形容词重叠式",
+   "拟声词",
+   "状态形容词"
+  ],
+  "answer": "区别词",
+  "explain": "区别词 dùng để phân loại nên là định ngữ hạn chế.",
+  "source": "Trang 22"
+ },
+ {
+  "id": "bai01-753",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，□处必须加“的”的是___。",
+  "options": [
+   "中国□朋友",
+   "我写□信",
+   "新□书",
+   "木头□桌子"
+  ],
+  "answer": "我写□信",
+  "explain": "Cụm chủ vị làm định ngữ phải có “的”.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-754",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，□处必须加“的”的是___。",
+  "options": [
+   "感谢□信",
+   "新□课本",
+   "水□深度",
+   "红□花"
+  ],
+  "answer": "水□深度",
+  "explain": "Danh từ đơn âm tiết làm định ngữ thường phải có “的”.",
+  "source": "Trang 23"
+ },
+ {
+  "id": "bai01-755",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“他昨天在家里认真地写完了作业。”的状语有___层。",
+  "options": [
+   "一",
+   "三",
+   "二",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "昨天｜在家里｜认真地.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-756",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“我们都已经把房间打扫干净了。”的状语有___层。",
+  "options": [
+   "一",
+   "三",
+   "二",
+   "四"
+  ],
+  "answer": "三",
+  "explain": "都｜已经｜把房间.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-757",
+  "topic": "状语",
+  "type": "mcq",
+  "question": "“孩子们常常高高兴兴地把作业做完。”中的描写性状语是___。",
+  "options": [
+   "做完",
+   "常常",
+   "把作业",
+   "高高兴兴"
+  ],
+  "answer": "高高兴兴",
+  "explain": "“常常” và “把作业” là trạng ngữ hạn chế.",
+  "source": "Trang 26"
+ },
+ {
+  "id": "bai01-758",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "下列句子中，“今天”不是主语的是___。",
+  "options": [
+   "今天很冷。",
+   "今天我们考试。",
+   "今天星期五。",
+   "今天是中秋节。"
+  ],
+  "answer": "今天我们考试。",
+  "explain": "Câu này “我们” là chủ ngữ, “今天” là trạng ngữ đầu câu.",
+  "source": "Trang 16"
+ },
+ {
+  "id": "bai01-759",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "下列句子中，主语的构成材料与其他三句不同的是___。",
+  "options": [
+   "他起得很早。",
+   "我朋友来了。",
+   "早起对身体好。",
+   "这张桌子坏了。"
+  ],
+  "answer": "早起对身体好。",
+  "explain": "“早起” là chủ ngữ vị từ tính; ba câu kia là danh từ tính.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-760",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“他劝我去也是好意。”的主语是___短语。",
+  "options": [
+   "主谓",
+   "动宾",
+   "同位",
+   "连谓"
+  ],
+  "answer": "主谓",
+  "explain": "Chủ ngữ là “他劝我去”: tầng ngoài 他｜劝我去 là chủ vị, bên trong mới có kiêm ngữ.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-761",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“请他作报告不容易。”的主语是___短语。",
+  "options": [
+   "主谓",
+   "兼语",
+   "动宾",
+   "连谓"
+  ],
+  "answer": "兼语",
+  "explain": "“他” là kiêm ngữ của “请” và “作报告”.",
+  "source": "Trang 17"
+ },
+ {
+  "id": "bai01-762",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“这种花到处都有。”的主语是___主语。",
+  "options": [
+   "中性",
+   "受事",
+   "施事",
+   "谓词性"
+  ],
+  "answer": "中性",
+  "explain": "“有” không phải động từ hành động nên chủ ngữ là trung tính.",
+  "source": "Trang 19"
+ },
+ {
+  "id": "bai01-763",
+  "topic": "主语",
+  "type": "mcq",
+  "question": "“报告交上去了。”的主语是___主语。",
+  "options": [
+   "中性",
+   "受事",
+   "施事",
+   "谓词性"
+  ],
+  "answer": "受事",
+  "explain": "Báo cáo là thứ được nộp.",
+  "source": "Trang 18"
+ },
+ {
+  "id": "bai01-764",
+  "topic": "谓语",
+  "type": "mcq",
+  "question": "“这么多饭你吃得完吃不完？”中，“吃得完吃不完”是___短语。",
+  "options": [
+   "同位",
+   "状中",
+   "联合",
+   "连谓"
+  ],
+  "answer": "联合",
+  "explain": "Khẳng định và phủ định đặt cạnh nhau: sách gọi là 正反联合短语.",
+  "source": "Trang 3"
+ },
+ {
+  "id": "bai01-765",
+  "topic": "谓语",
+  "type": "mcq",
+  "question": "“她的声音那么温柔，那么好听。”的谓语是___短语。",
+  "options": [
+   "中补",
+   "兼语",
+   "联合",
+   "连谓"
+  ],
+  "answer": "联合",
+  "explain": "Hai cụm trạng trung ngang hàng.",
+  "source": "Trang 4"
+ },
+ {
+  "id": "bai01-766",
+  "topic": "谓语",
+  "type": "mcq",
+  "question": "“她拆开包裹看了看。”的谓语是___短语。",
+  "options": [
+   "兼语",
+   "动宾",
+   "联合",
+   "连谓"
+  ],
+  "answer": "连谓",
+  "explain": "Hai hành động nối tiếp của cùng một người.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-767",
+  "topic": "谓语",
+  "type": "mcq",
+  "question": "“我有个朋友在北京上学。”的谓语是___短语。",
+  "options": [
+   "兼语",
+   "同位",
+   "联合",
+   "连谓"
+  ],
+  "answer": "兼语",
+  "explain": "Kiêm ngữ loại “有”: 有个朋友｜朋友在北京上学.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "bai01-768",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“他在喂猫。”的宾语是___宾语。",
+  "options": [
+   "中性",
+   "受事",
+   "施事",
+   "谓词性"
+  ],
+  "answer": "受事",
+  "explain": "Mèo là đối tượng được cho ăn.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-769",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“她考了九十分。”的宾语是___宾语。",
+  "options": [
+   "中性",
+   "受事",
+   "施事",
+   "谓词性"
+  ],
+  "answer": "中性",
+  "explain": "“九十分” là kết quả, không phải thi thể hay thụ thể.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-770",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“一张床睡两个人。”的宾语是___宾语。",
+  "options": [
+   "中性",
+   "受事",
+   "施事",
+   "谓词性"
+  ],
+  "answer": "施事",
+  "explain": "Hai người là người ngủ, giống “一锅饭吃十个人”.",
+  "source": "Trang 21"
+ },
+ {
+  "id": "bai01-771",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“他们搬到城里去了。”的补语有___层。",
+  "options": [
+   "一",
+   "三",
+   "两",
+   "四"
+  ],
+  "answer": "两",
+  "explain": "“到城里” và “去” là hai bổ ngữ.",
+  "source": "Trang 33"
+ },
+ {
+  "id": "bai01-772",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“我听到一个好消息。”中的“到”是___补语。",
+  "options": [
+   "可能",
+   "程度",
+   "结果",
+   "趋向"
+  ],
+  "answer": "结果",
+  "explain": "Nghe được: kết quả của “听”.",
+  "source": "Trang 28"
+ },
+ {
+  "id": "bai01-773",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“这么难的字，你写得好写不好？”中的补语是___补语。",
+  "options": [
+   "可能",
+   "情态",
+   "程度",
+   "结果"
+  ],
+  "answer": "可能",
+  "explain": "Hỏi có viết được không. Dạng phủ định “写不好” cho biết đây là bổ ngữ khả năng.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-774",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "“菜辣得大家直流眼泪。”中的补语是___补语。",
+  "options": [
+   "可能",
+   "情态",
+   "程度",
+   "结果"
+  ],
+  "answer": "情态",
+  "explain": "Cụm chủ vị sau “得” miêu tả trạng thái.",
+  "source": "Trang 29"
+ },
+ {
+  "id": "bai01-775",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "下列句子中，补语类型与其他三句不同的是___。",
+  "options": [
+   "他跑得很快。",
+   "她唱得很好听。",
+   "屋子收拾得很整齐。",
+   "这个箱子他搬得动。"
+  ],
+  "answer": "这个箱子他搬得动。",
+  "explain": "搬得动 là bổ ngữ khả năng; ba câu kia là bổ ngữ tình thái.",
+  "source": "Trang 31"
+ },
+ {
+  "id": "bai01-776",
+  "topic": "补语",
+  "type": "mcq",
+  "question": "下列短语中，补语类型与其他三个不同的是___。",
+  "options": [
+   "写错",
+   "听懂",
+   "打破",
+   "走进来"
+  ],
+  "answer": "走进来",
+  "explain": "走进来 là bổ ngữ xu hướng; ba cụm kia là bổ ngữ kết quả.",
+  "source": "Trang 30"
+ },
+ {
+  "id": "bai01-777",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "补语中心语可以由___充当。",
+  "options": [
+   "动词、形容词或谓词性短语",
+   "只有动词",
+   "只有名词",
+   "只有形容词"
+  ],
+  "answer": "动词、形容词或谓词性短语",
+  "explain": "Đề hay gài đáp án “只能是……”.",
+  "source": "Trang 34"
+ },
+ {
+  "id": "bai01-778",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“哗哗，下雨了。”和“哗哗！下雨了。”中的“哗哗”分别是___。",
+  "options": [
+   "拟声词句、拟声语",
+   "拟声语、拟声词句",
+   "都是拟声词句",
+   "都是拟声语"
+  ],
+  "answer": "拟声语、拟声词句",
+  "explain": "Dấu phẩy: thành phần độc lập trong câu. Dấu chấm than: câu độc lập.",
+  "source": "Trang 36"
+ },
+ {
+  "id": "bai01-779",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "“小兰同学，请进来。”中的“小兰同学”是___。",
+  "options": [
+   "主语",
+   "感叹语",
+   "插入语",
+   "称呼语"
+  ],
+  "answer": "称呼语",
+  "explain": "Dùng để gọi, không phải chủ ngữ.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "bai01-780",
+  "topic": "中心语和独立语",
+  "type": "mcq",
+  "question": "短语有___种配对成分，句子比短语多一种独立语。",
+  "options": [
+   "七",
+   "九",
+   "八",
+   "六"
+  ],
+  "answer": "八",
+  "explain": "Câu có chín: tám thành phần đi đôi và thành phần độc lập.",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-781",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“啊！”是___。",
+  "options": [
+   "主谓句",
+   "叹词句",
+   "名词性非主谓句",
+   "形容词性非主谓句"
+  ],
+  "answer": "叹词句",
+  "explain": "Do thán từ tạo thành, thuộc câu phi chủ vị.",
+  "source": "Trang 45"
+ },
+ {
+  "id": "bai01-782",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "下列各项中，不是名词谓语句的条件的是___。",
+  "options": [
+   "多用于书面语",
+   "多说明时间、天气、年龄等",
+   "限于短句",
+   "限于肯定句"
+  ],
+  "answer": "多用于书面语",
+  "explain": "Câu vị ngữ danh từ dùng trong khẩu ngữ.",
+  "source": "Trang 44"
+ },
+ {
+  "id": "bai01-783",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“三个人一人一本书。”按小谓语的词性，应归入___。",
+  "options": [
+   "动词谓语句",
+   "名词谓语句",
+   "形容词谓语句",
+   "非主谓句"
+  ],
+  "answer": "名词谓语句",
+  "explain": "Là câu vị ngữ chủ vị, tiểu vị ngữ “一本书” mang tính danh từ.",
+  "source": "Trang 47"
+ },
+ {
+  "id": "bai01-784",
+  "topic": "其他句式",
+  "type": "mcq",
+  "question": "“这孩子，大家都很疼他。”中，复指大主语的成分是___。",
+  "options": [
+   "他",
+   "大家",
+   "疼",
+   "都"
+  ],
+  "answer": "他",
+  "explain": "“他” chỉ lại “这孩子”: loại thứ tư của câu vị ngữ chủ vị.",
+  "source": "Trang 47"
+ },
+ {
+  "id": "bai01-785",
+  "topic": "“被”字句",
+  "type": "mcq",
+  "question": "“被结婚”“被开心”这类新用法带有___的意味。",
+  "options": [
+   "推测、怀疑",
+   "满意、感谢",
+   "虚假、被迫",
+   "请求、商量"
+  ],
+  "answer": "虚假、被迫",
+  "explain": "Phá vỡ điều kiện của câu “被” truyền thống, vẫn mang nghĩa không như ý.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "bai01-786",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“谁都没来吗？”是___。",
+  "options": [
+   "是非问",
+   "正反问",
+   "特指问",
+   "选择问"
+  ],
+  "answer": "是非问",
+  "explain": "“谁” dùng nhậm chỉ, không để hỏi; cuối câu có “吗”.",
+  "source": "Trang 59"
+ },
+ {
+  "id": "bai01-787",
+  "topic": "短语的分析",
+  "type": "tf",
+  "question": "短语的功能类是凭它相当于哪类句子的功能决定的。",
+  "answer": "错",
+  "explain": "Phải là “哪类词”.",
+  "source": "Trang 8"
+ },
+ {
+  "id": "bai01-788",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "介词短语作定语时，后面一定要加“的”。",
+  "answer": "对",
+  "explain": "Ví dụ: 对曹操的评价, 朝东的门.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-789",
+  "topic": "短语的结构类型",
+  "type": "tf",
+  "question": "比况短语中，用来比喻的成分以动词为常。",
+  "answer": "错",
+  "explain": "Danh từ mới là thường gặp.",
+  "source": "Trang 7"
+ },
+ {
+  "id": "bai01-790",
+  "topic": "定语",
+  "type": "tf",
+  "question": "单音节名词作定语时，都可以直接修饰中心语，不用“的”。",
+  "answer": "错",
+  "explain": "Một số bắt buộc có “的”: 人的性格, 水的深度.",
+  "source": "Trang 23"
+ },
+ {
+  "id": "bai01-791",
+  "topic": "定语",
+  "type": "tf",
+  "question": "短语作定语时，一般要加“的”。",
+  "answer": "对",
+  "explain": "Ví dụ: 有抱负的青年, 质量好的产品.",
+  "source": "Trang 24"
+ },
+ {
+  "id": "bai01-792",
+  "topic": "句型",
+  "type": "tf",
+  "question": "语气不同，句型也就不同。",
+  "answer": "错",
+  "explain": "Ngữ khí quyết định 句类, không quyết định 句型.",
+  "source": "Trang 63"
  }
 ]
