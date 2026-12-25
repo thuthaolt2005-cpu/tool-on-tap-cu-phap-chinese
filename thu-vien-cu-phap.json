@@ -8834,5 +8834,330 @@
   ],
   "explain": "Câu rút gọn quan hệ giả thiết.",
   "source": "Trang 99"
+ },
+ {
+  "id": "bai01-615",
+  "topic": "析句法",
+  "type": "short",
+  "question": "层次分析法和句子成分分析法有什么不同？",
+  "answer": "1. 充当成分的单位：层次分析法认为词和短语都可以充当句法成分；成分分析法不让某些短语整体充当成分，要找出中心词（如名词性偏正短语不能作主语、宾语，动词性短语不能作谓语）。\n2. 切分方式：层次分析法逐层切分，尽量一分为二；成分分析法找出主语、谓语等，一个句子一次分成多个成分。\n3. 长处和短处：层次分析法能反映结构的层次，但不便于说明句型和检查病句；成分分析法便于归纳句型、找病句，但看不出层次，长句容易被分得很零碎。\n例如“甲班同学都来了”：层次分析法的主语是“甲班同学”，成分分析法的主语是“同学”。",
+  "explain": "Mẹo nhận biết: cụm từ có được làm nguyên một thành phần hay không.",
+  "source": "Trang 38"
+ },
+ {
+  "id": "bai01-616",
+  "topic": "析句法",
+  "type": "term",
+  "question": "名词解释：句子成分分析法",
+  "answer": "从句子里找出主语、谓语、宾语、定语、状语、补语等成分的析句方法，简称成分分析法。它重视中心词，某些短语不能整体充当成分，要分解开来。例如“甲班同学都来了”，主语是中心词“同学”，“甲班”是定语。",
+  "explain": "Còn gọi tắt là 成分分析法.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "bai01-617",
+  "topic": "析句法",
+  "type": "mcq",
+  "question": "用中期的句子成分分析法分析“我们班的学生都来了”，主语是___。",
+  "options": [
+   "学生",
+   "我们",
+   "我们班",
+   "我们班的学生"
+  ],
+  "answer": "学生",
+  "explain": "Phương pháp này phải tìm trung tâm từ; “我们班的” là định ngữ.",
+  "source": "Trang 39"
+ },
+ {
+  "id": "bai01-618",
+  "topic": "析句法",
+  "type": "mcq",
+  "question": "用层次分析法分析“我们班的学生都来了”，主语是___。",
+  "options": [
+   "学生",
+   "我们",
+   "我们班",
+   "我们班的学生"
+  ],
+  "answer": "我们班的学生",
+  "explain": "Phân tích tầng bậc cho cả cụm làm chủ ngữ.",
+  "source": "Trang 39"
+ },
+ {
+  "id": "bai01-619",
+  "topic": "析句法",
+  "type": "tf",
+  "question": "层次分析法认为，短语和词一样可以充当句法成分。",
+  "answer": "对",
+  "explain": "Đây là đặc điểm phân biệt với 成分分析法.",
+  "source": "Trang 38"
+ },
+ {
+  "id": "bai01-620",
+  "topic": "析句法",
+  "type": "tf",
+  "question": "句子成分分析法最能反映语言结构的层次性。",
+  "answer": "错",
+  "explain": "Đó là ưu điểm của 层次分析法.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "bai01-621",
+  "topic": "析句法",
+  "type": "classify",
+  "question": "判断下列说法属于哪一种析句法。",
+  "options": [
+   "层次分析法",
+   "成分分析法"
+  ],
+  "items": [
+   {
+    "text": "逐层切分，尽量一分为二",
+    "answer": "层次分析法"
+   },
+   {
+    "text": "要找出中心词",
+    "answer": "成分分析法"
+   },
+   {
+    "text": "各种短语都能充当句法成分",
+    "answer": "层次分析法"
+   },
+   {
+    "text": "便于归纳句型、找病句",
+    "answer": "成分分析法"
+   }
+  ],
+  "explain": "Một bên nhìn tầng bậc, một bên nhìn trung tâm từ.",
+  "source": "Trang 38"
+ },
+ {
+  "id": "bai01-622",
+  "topic": "句型",
+  "type": "short",
+  "question": "哪些因素不影响句型？",
+  "answer": "1. 语气词的有无：“你去吗？”和“你去。”都是主谓句。\n2. 倒装与否：“怎么了，你？”和“你怎么了？”都是主谓句。\n3. 省略与否：“（谁去？）我。”仍按主谓句分析。\n4. 独立成分的有无：“看来快下雨了”和“快下雨了”都是非主谓句。",
+  "explain": "Kiểu câu do cấu trúc và thành phần chính quyết định. Phần đầu ở trang 63, ý cuối ở trang 64.",
+  "source": "Trang 63"
+ },
+ {
+  "id": "bai01-623",
+  "topic": "句型",
+  "type": "tf",
+  "question": "“真好看啊，这件衣服！”是倒装句，所以不是主谓句。",
+  "answer": "错",
+  "explain": "Đảo trật tự không làm đổi kiểu câu: vẫn là câu chủ vị.",
+  "source": "Trang 63"
+ },
+ {
+  "id": "bai01-624",
+  "topic": "句型",
+  "type": "tf",
+  "question": "“看来要下雪了”和“要下雪了”句型相同。",
+  "answer": "对",
+  "explain": "Thành phần độc lập “看来” không ảnh hưởng đến kiểu câu; cả hai là câu phi chủ vị.",
+  "source": "Trang 64"
+ },
+ {
+  "id": "bai01-625",
+  "topic": "句型",
+  "type": "mcq",
+  "question": "“你去吗？”“你去。”“你去吧！”三句的___。",
+  "options": [
+   "句类不同，句型相同",
+   "句类和句型都不同",
+   "句类和句型都相同",
+   "句类相同，句型不同"
+  ],
+  "answer": "句类不同，句型相同",
+  "explain": "Khác ngữ khí nên khác 句类, nhưng đều là câu chủ vị có vị ngữ động từ.",
+  "source": "Trang 63"
+ },
+ {
+  "id": "bai01-626",
+  "topic": "宾语",
+  "type": "classify",
+  "question": "判断下列谓宾动词的小类。",
+  "options": [
+   "真谓宾动词",
+   "准谓宾动词"
+  ],
+  "items": [
+   {
+    "text": "打算",
+    "answer": "真谓宾动词"
+   },
+   {
+    "text": "进行",
+    "answer": "准谓宾动词"
+   },
+   {
+    "text": "认为",
+    "answer": "真谓宾动词"
+   },
+   {
+    "text": "加以",
+    "answer": "准谓宾动词"
+   },
+   {
+    "text": "主张",
+    "answer": "真谓宾动词"
+   },
+   {
+    "text": "给以",
+    "answer": "准谓宾动词"
+   }
+  ],
+  "explain": "真: mang được cụm động tân, trạng trung (打算认真学). 准: chỉ mang cụm định trung có trung tâm là vị từ (进行认真的调查).",
+  "source": "Trang 22"
+ },
+ {
+  "id": "bai01-627",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "下列短语中，正确的是___。",
+  "options": [
+   "进行讨论问题",
+   "进行详细地讨论",
+   "进行详细的讨论",
+   "进行问题"
+  ],
+  "answer": "进行详细的讨论",
+  "explain": "“进行” là 准谓宾动词: chỉ đi với cụm định trung (dùng “的”), không đi với cụm trạng trung hay động tân.",
+  "source": "Trang 22"
+ },
+ {
+  "id": "bai01-628",
+  "topic": "宾语",
+  "type": "mcq",
+  "question": "“值得认真（ ）研究”中应填___。",
+  "options": [
+   "了",
+   "地",
+   "得",
+   "的"
+  ],
+  "answer": "地",
+  "explain": "“值得” là 真谓宾动词, đi với cụm trạng trung nên dùng “地”.",
+  "source": "Trang 22"
+ },
+ {
+  "id": "bai01-629",
+  "topic": "宾语",
+  "type": "tf",
+  "question": "“开始”既能说“开始了新的变化”，也能说“开始有了变化”。",
+  "answer": "对",
+  "explain": "“开始” là 真准谓宾动词, mang được cả hai loại tân ngữ.",
+  "source": "Trang 22"
+ },
+ {
+  "id": "bai01-630",
+  "topic": "定语",
+  "type": "mcq",
+  "question": "下列短语中，定语和中心语所指内容相同（同一性定语）的是___。",
+  "options": [
+   "一条重要的消息",
+   "他昨天听到的消息",
+   "他考上大学的消息",
+   "报纸上的消息"
+  ],
+  "answer": "他考上大学的消息",
+  "explain": "Nội dung của tin chính là “他考上大学”.",
+  "source": "Trang 23"
+ },
+ {
+  "id": "bai01-631",
+  "topic": "定语",
+  "type": "tf",
+  "question": "同一性定语后面的“的”换成“这个”，整个短语就变成同位短语。",
+  "answer": "对",
+  "explain": "Ví dụ: 怎样学好外语的问题 → 怎样学好外语这个问题.",
+  "source": "Trang 23"
+ },
+ {
+  "id": "bai01-632",
+  "topic": "句类和变式句",
+  "type": "classify",
+  "question": "判断陈述句中语气词的作用。",
+  "options": [
+   "表示新情况出现",
+   "确认本来如此",
+   "显而易见，不必多说",
+   "略带夸张"
+  ],
+  "items": [
+   {
+    "text": "下雪了。",
+    "answer": "表示新情况出现"
+   },
+   {
+    "text": "他不会骗你的。",
+    "answer": "确认本来如此"
+   },
+   {
+    "text": "他还是个孩子嘛。",
+    "answer": "显而易见，不必多说"
+   },
+   {
+    "text": "这儿的人可多着呢。",
+    "answer": "略带夸张"
+   }
+  ],
+  "explain": "了: tình hình mới; 的: xác nhận; 嘛: hiển nhiên; 呢: hơi khoa trương.",
+  "source": "Trang 57"
+ },
+ {
+  "id": "bai01-633",
+  "topic": "句类和变式句",
+  "type": "mcq",
+  "question": "“他第一次做饭嘛。”中的“嘛”表示___。",
+  "options": [
+   "命令对方",
+   "提出疑问",
+   "新情况出现",
+   "显而易见，不必多说"
+  ],
+  "answer": "显而易见，不必多说",
+  "explain": "“嘛” cho biết lý lẽ rõ ràng, khỏi cần nói nhiều.",
+  "source": "Trang 57"
+ },
+ {
+  "id": "bai01-634",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“他一方面想出国，但另一方面又舍不得家人。”是___混合复句。",
+  "options": [
+   "因果、转折",
+   "并列、转折",
+   "条件、转折",
+   "递进、转折"
+  ],
+  "answer": "并列、转折",
+  "explain": "“一方面……另一方面……” là song song, thêm “但” thành có cả chuyển ngoặt.",
+  "source": "Trang 95"
+ },
+ {
+  "id": "bai01-635",
+  "topic": "偏正复句",
+  "type": "mcq",
+  "question": "“他不但没生气，却反而笑了。”是___混合复句。",
+  "options": [
+   "假设、转折",
+   "因果、转折",
+   "并列、转折",
+   "递进、转折"
+  ],
+  "answer": "递进、转折",
+  "explain": "“不但……反而……” là tăng tiến, thêm “却” mang tính chuyển ngoặt.",
+  "source": "Trang 95"
+ },
+ {
+  "id": "bai01-636",
+  "topic": "偏正复句",
+  "type": "tf",
+  "question": "并列、递进、条件等复句的后一分句加上“但”或“却”，可以带有转折的性质。",
+  "answer": "对",
+  "explain": "Gọi là câu phức quan hệ hỗn hợp (混合关系复句).",
+  "source": "Trang 95"
  }
 ]
